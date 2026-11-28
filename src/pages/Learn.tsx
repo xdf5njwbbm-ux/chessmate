@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { AudioLines, CheckCircle2, ClipboardCheck, Library, Lock, MessagesSquare, Mic, Smile } from "lucide-react";
+import { AudioLines, CheckCircle2, ClipboardCheck, Library, Lock, MessagesSquare, Mic, Shuffle, Smile } from "lucide-react";
 import { api } from "../lib/api";
 import type { Curriculum, Level } from "../lib/types";
 import { Button, Chip, PageHeader, PageLoader, Progress, Segmented } from "../components/ui";
@@ -48,6 +48,7 @@ export default function Learn() {
         {[
           { to: "/practice/roleplay", Icon: AudioLines, title: "Real conversations · Разговор", body: "Role-play with a Russian speaker · 20 situations · corrections" },
           { to: "/learn/how-are-you", Icon: Smile, title: "How are you? · Как дела?", body: "200 phrases · answers + quick lines for walking by · audio, flashcards, quiz, simulators" },
+          { to: "/practice/match", Icon: Shuffle, title: "Word Match · Подбери пару", body: "Match 4 English words to their Russian · A1–B2 · score & streaks" },
           { to: "/practice/talk", Icon: MessagesSquare, title: "Conversations", body: "112 everyday questions · answer, listen, repeat" },
           { to: "/practice", Icon: Mic, title: "Practice", body: "Reviews, listening, speaking, guided chats" },
           { to: "/vocabulary", Icon: Library, title: "Vocabulary", body: "Every word you've met, searchable" },

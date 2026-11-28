@@ -21,7 +21,7 @@ const MORE = [
 ];
 
 /** Screens where the mobile bottom bar would steal space from the board or the exercise. */
-const IMMERSIVE = [/^\/game\//, /^\/play\/computer/, /^\/play\/blindfold/, /^\/learn\/lesson\//, /^\/learn\/test\//, /^\/practice\/(review|listening|pronunciation|conversation|phrases)/, /^\/analysis\//, /^\/welcome/];
+const IMMERSIVE = [/^\/game\//, /^\/play\/computer/, /^\/play\/blindfold/, /^\/learn\/lesson\//, /^\/learn\/test\//, /^\/practice\/(review|listening|pronunciation|conversation|phrases|match)/, /^\/analysis\//, /^\/welcome/];
 
 function Badge({ n }: { n: number }) {
   if (n <= 0) return null;

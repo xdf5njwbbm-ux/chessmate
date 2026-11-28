@@ -22,6 +22,7 @@ const TestPage = lazy(() => import("./pages/Test"));
 const Practice = lazy(() => import("./pages/Practice"));
 const Review = lazy(() => import("./pages/Review"));
 const Listening = lazy(() => import("./pages/Listening"));
+const WordMatch = lazy(() => import("./pages/WordMatch"));
 const Pronunciation = lazy(() => import("./pages/Pronunciation"));
 const Conversation = lazy(() => import("./pages/Conversation"));
 const Talk = lazy(() => import("./pages/Talk"));
@@ -102,6 +103,7 @@ export default function App() {
                 <Route path="/practice" element={lazyPage(<Practice />)} />
                 <Route path="/practice/review" element={lazyPage(<Review />)} />
                 <Route path="/practice/listening" element={lazyPage(<Listening />)} />
+                <Route path="/practice/match" element={lazyPage(<WordMatch />)} />
                 <Route path="/practice/pronunciation" element={lazyPage(<Pronunciation />)} />
                 <Route path="/practice/pronunciation/:id" element={lazyPage(<Pronunciation />)} />
                 <Route path="/practice/conversation" element={lazyPage(<Conversation />)} />
