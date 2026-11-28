@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight, Check, Layers, ListChecks, MessagesSquare, Mic, Search, Square, Star, TriangleAlert, X } from "lucide-react";
+import { ArrowRight, Check, Footprints, Layers, ListChecks, MessagesSquare, Mic, Search, Square, Star, Timer, TimerOff, TriangleAlert, X } from "lucide-react";
 import { api } from "../lib/api";
 import { canRecognize, listen, type Listening } from "../lib/speech";
 import { normalizeRu, similarity } from "../lib/russian";
 import { loadSave, writeSave } from "../lib/saved";
-import { ASK_BACK, CATEGORIES, PHRASES, SITUATIONS, TONES, forSpeaker, reaction, sayForm, type KdLevel, type KdPhrase, type Situation, type Tone } from "../lib/kakDela";
+import { ASK_BACK, CATEGORIES, PARTS, PASSERS, PHRASES, SITUATIONS, TONES, asksBack, forSpeaker, partOf, passOptions, reaction, roleOf, sayForm, type KdLevel, type KdPhrase, type PassStep, type Passer, type Situation, type Tone } from "../lib/kakDela";
 import { useSession } from "../state/session";
 import { useToast } from "../state/toast";
 import { AudioButtons, SpeakPractice, useSay } from "../components/Audio";
@@ -51,20 +51,23 @@ function useKdProgress() {
 
 // ---------------------------------------------------------------- page
 
-type Mode = null | { kind: "listen" | "cards" | "quiz" | "sim"; deck: KdPhrase[] };
+type Mode = null | { kind: "listen" | "cards" | "quiz" | "sim" | "walk"; deck: KdPhrase[] };
 const LEVELS: KdLevel[] = ["A1", "A2", "B1", "B2"];
 
 /**
- * "Как дела?" — a course on answering "How are you?": 100 real answers in 10
- * categories, each with audio (normal and slow), its tone and who it's for,
- * gender forms, favourites, speaking practice, flashcards, quizzes and a
- * simulator where different people ask how you are.
+ * "Как дела?" — 200 phrases in 20 categories: 100 real answers to "How are
+ * you?" and 100 quick lines for walking past someone (hi, how are you, what's
+ * up, I'm great, I'm good, and you?, bye, gotta run). Each has audio (normal
+ * and slow), its tone and who it's for, gender and ты/вы forms, favourites and
+ * speaking practice — plus flashcards, quizzes, a conversation simulator and a
+ * timed "walking by" drill.
  */
 export default function KakDela() {
   const { profile } = useSession();
   const forms = (profile?.ru_forms ?? "m") as "m" | "f";
   const prog = useKdProgress();
   const [mode, setMode] = useState<Mode>(null);
+  const [part, setPart] = useState<"all" | "1" | "2">("all");
   const [cat, setCat] = useState<number | null>(null);
   const [level, setLevel] = useState<"all" | KdLevel>("all");
   const [tone, setTone] = useState<Tone | null>(null);
@@ -75,6 +78,7 @@ export default function KakDela() {
     const s = normalizeRu(q).trim();
     const sEn = q.trim().toLowerCase();
     return PHRASES.filter((x) =>
+      (part === "all" || partOf(x) === Number(part)) &&
       (cat == null || x.cat === cat) &&
       (level === "all" || x.level === level) &&
       (!tone || x.tone === tone) &&
@@ -82,13 +86,14 @@ export default function KakDela() {
       (only !== "struggling" || struggling(prog.data.s[x.n])) &&
       (!q.trim() || normalizeRu(x.ru).includes(s) || x.en.toLowerCase().includes(sEn) || x.note.toLowerCase().includes(sEn)),
     );
-  }, [cat, level, tone, only, q, prog.data]);
+  }, [part, cat, level, tone, only, q, prog.data]);
 
   if (mode) {
     const exit = () => setMode(null);
     if (mode.kind === "listen") return <ListenRepeat deck={mode.deck} forms={forms} onMark={prog.mark} onExit={exit} />;
     if (mode.kind === "cards") return <Flashcards deck={mode.deck} forms={forms} onMark={prog.mark} onExit={exit} />;
     if (mode.kind === "quiz") return <Quiz deck={mode.deck} forms={forms} onMark={prog.mark} onExit={exit} />;
+    if (mode.kind === "walk") return <WalkingBy forms={forms} level={(profile?.ru_level ?? "A1") as KdLevel} onMark={prog.mark} onExit={exit} />;
     return <Simulator forms={forms} level={(profile?.ru_level ?? "A1") as KdLevel} onMark={prog.mark} onExit={exit} />;
   }
 
@@ -98,11 +103,16 @@ export default function KakDela() {
   const nStruggling = PHRASES.filter((x) => struggling(stats[x.n])).length;
   const mine = forSpeaker(shown, forms);
   const shuffle = <T,>(a: T[]) => [...a].sort(() => Math.random() - 0.5);
-  const filtered = cat != null || level !== "all" || tone || only || q.trim();
+  const filtered = part !== "all" || cat != null || level !== "all" || tone || only || q.trim();
+  const cats = CATEGORIES.filter((c) => part === "all" || c.part === Number(part));
+  const pickPart = (v: "all" | "1" | "2") => {
+    setPart(v);
+    if (cat != null && v !== "all" && CATEGORIES.find((c) => c.id === cat)?.part !== Number(v)) setCat(null);
+  };
 
   return (
     <div>
-      <PageHeader back="/learn" title="How are you? · Как дела?" subtitle="100 answers Russians really use, in 10 categories — with audio, speaking practice, flashcards, quizzes and a conversation simulator." />
+      <PageHeader back="/learn" title="How are you? · Как дела?" subtitle="200 phrases Russians really use: 100 answers to «Как дела?» and 100 quick lines for walking past someone — with audio, speaking practice, flashcards, quizzes and two simulators." />
 
       <div className="card p-4">
         <div className="text-[11px] font-semibold uppercase tracking-wider text-mist">Then ask back — every time</div>
@@ -116,7 +126,16 @@ export default function KakDela() {
         </div>
       </div>
 
-      <div className="mt-4 grid grid-cols-2 gap-2 md:grid-cols-4">
+      <button onClick={() => setMode({ kind: "walk", deck: [] })} className="card card-hover mt-4 flex w-full items-center gap-4 p-4 text-left" data-mode="walk">
+        <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-accent/15"><Footprints className="size-5 text-accent" /></span>
+        <span className="min-w-0 flex-1">
+          <span className="flex items-center gap-2 font-semibold">Walking by <span className="rounded-md bg-gold/15 px-1.5 py-0.5 text-[11px] font-bold text-gold">NEW</span></span>
+          <span className="mt-0.5 block text-sm text-mist">Someone passes and says «Привет! Как дела?» — answer, ask back and say bye before they're gone.</span>
+        </span>
+        <ArrowRight className="size-5 shrink-0 text-mist" />
+      </button>
+
+      <div className="mt-2 grid grid-cols-2 gap-2 md:grid-cols-4">
         <ModeTile Icon={MessagesSquare} title="Conversation" body="Someone asks «Как дела?» — you answer" onClick={() => setMode({ kind: "sim", deck: [] })} />
         <ModeTile Icon={Mic} title="Listen & repeat" body="Hear it, say it, see which words were off" onClick={() => setMode({ kind: "listen", deck: shuffle(mine).slice(0, 15) })} disabled={!mine.length} />
         <ModeTile Icon={Layers} title="Flashcards" body="See the English, remember the Russian" onClick={() => setMode({ kind: "cards", deck: shuffle(mine).slice(0, 20) })} disabled={!mine.length} />
@@ -125,7 +144,7 @@ export default function KakDela() {
       <p className="mt-2 text-xs text-mist">{filtered ? `Listen & repeat, flashcards and the quiz use the ${mine.length} phrase${mine.length === 1 ? "" : "s"} you've filtered.` : "Practice uses the phrases you'd say yourself — filter below to focus on some."}</p>
 
       <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-mist">
-        <span className="flex min-w-[200px] flex-1 items-center gap-2"><Progress value={practised} /> <span className="shrink-0">{practised}/100 practised</span></span>
+        <span className="flex min-w-[200px] flex-1 items-center gap-2"><Progress value={(practised / PHRASES.length) * 100} /> <span className="shrink-0">{practised}/{PHRASES.length} practised</span></span>
         <span>{nMastered} mastered</span>
         <button className={`font-semibold ${only === "struggling" ? "text-white" : "text-[#ffb3b3]"}`} onClick={() => setOnly(only === "struggling" ? null : "struggling")} disabled={!nStruggling}>
           <TriangleAlert className="mr-1 inline size-3.5" />{nStruggling} to work on
@@ -135,11 +154,15 @@ export default function KakDela() {
         </button>
       </div>
 
-      <div className="mt-5 flex flex-wrap items-center gap-2">
+      <div className="mt-5">
+        <Segmented value={part} onChange={pickPart} options={[{ v: "all", l: "All 200" }, ...PARTS.map((pt) => ({ v: String(pt.id) as "1" | "2", l: pt.title }))]} />
+        {part !== "all" && <p className="mt-2 text-sm text-mist"><span className="ru text-fog">{PARTS[Number(part) - 1].ru}:</span> {PARTS[Number(part) - 1].blurb}</p>}
+      </div>
+      <div className="mt-3 flex flex-wrap items-center gap-2">
         <Segmented value={level} onChange={setLevel} options={[{ v: "all", l: "All" }, ...LEVELS.map((l) => ({ v: l, l }))]} />
         <div className="relative min-w-[180px] flex-1">
           <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-mist" />
-          <input className="field !py-2.5 pl-9" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search — устал, busy, романтика…" />
+          <input className="field !py-2.5 pl-9" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search — устал, bye, а ты, busy…" />
         </div>
       </div>
       <div className="no-scrollbar mt-3 flex gap-1.5 overflow-x-auto pb-1">
@@ -147,16 +170,25 @@ export default function KakDela() {
         {(Object.keys(TONES) as Tone[]).map((t) => <Chip key={t} on={tone === t} onClick={() => setTone(tone === t ? null : t)}>{TONES[t].label}</Chip>)}
       </div>
       <div className="no-scrollbar mt-2 flex gap-1.5 overflow-x-auto pb-1">
-        <Chip on={cat == null} onClick={() => setCat(null)}>All 10 categories</Chip>
-        {CATEGORIES.map((c) => <Chip key={c.id} on={cat === c.id} onClick={() => setCat(cat === c.id ? null : c.id)}>{c.id}. {c.title}</Chip>)}
+        <Chip on={cat == null} onClick={() => setCat(null)}>All {cats.length} categories</Chip>
+        {cats.map((c) => <Chip key={c.id} on={cat === c.id} onClick={() => setCat(cat === c.id ? null : c.id)}>{c.id}. {c.title}</Chip>)}
       </div>
       {tone && <p className="mt-2 text-sm text-mist"><b className="text-fog">{TONES[tone].label}:</b> {TONES[tone].who}</p>}
 
-      {CATEGORIES.map((c) => {
+      {cats.map((c) => {
         const xs = shown.filter((x) => x.cat === c.id);
         if (!xs.length) return null;
+        const firstOfPart = part === "all" && cats.find((k) => k.part === c.part && shown.some((x) => x.cat === k.id))?.id === c.id;
+        const pt = PARTS[c.part - 1];
         return (
           <section key={c.id} className="mt-7" data-category={c.id}>
+            {firstOfPart && (
+              <div className="mb-5 mt-10 border-t border-white/[0.08] pt-5 first:mt-0" data-part={pt.id}>
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-mist">Part {pt.id}</div>
+                <div className="font-display text-2xl font-semibold">{pt.title} <span className="ru font-normal text-mist">· {pt.ru}</span></div>
+                <p className="text-sm text-mist">{pt.blurb}</p>
+              </div>
+            )}
             <h2 className="font-display text-xl font-semibold">{c.id}. {c.title} <span className="ru font-normal text-mist">· {c.ru}</span></h2>
             <p className="mb-3 text-sm text-mist">{c.blurb}</p>
             <div className="grid gap-2">
@@ -189,6 +221,9 @@ function WhoTags({ x }: { x: KdPhrase }) {
     <>
       {x.speaker && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog">{x.speaker === "m" ? "♂ said by a man" : "♀ said by a woman"}</span>}
       {x.toMan && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog">to a woman</span>}
+      {x.vy === true && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog" title="For anyone you call вы">вы · polite</span>}
+      {x.vy === false && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog" title="For anyone you call ты">ты · friends</span>}
+      {x.addressee === "m" && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog">to a man</span>}
     </>
   );
 }
@@ -374,8 +409,9 @@ function buildQuiz(deck: KdPhrase[], forms: "m" | "f"): QuizQ[] {
       out.push({ kind, x: y, prompt: woman ? "A woman says:" : "A man says:", show: words(y.ru).map((w, j) => (j === idx ? "___" : w)).join(" "), options: pick([a[idx], b[idx]], 2), answer: a[idx], ruOptions: true });
     } else {
       const boss = Math.random() < 0.5;
-      const good = all.filter((y) => (boss ? y.tone === "formal" || y.tone === "neutral" : y.tone === "romantic"));
-      const bad = all.filter((y) => (boss ? y.tone === "romantic" || y.tone === "funny" || y.tone === "casual" : y.tone === "formal" || y.tone === "funny"));
+      const answers = all.filter((y) => roleOf(y) === "answer" && y.vy !== false);
+      const good = answers.filter((y) => (boss ? y.tone === "formal" || y.tone === "neutral" : y.tone === "romantic"));
+      const bad = answers.filter((y) => (boss ? y.tone === "romantic" || y.tone === "funny" || y.tone === "casual" : y.tone === "formal" || y.tone === "funny"));
       const right = good[Math.floor(Math.random() * good.length)];
       const opts = [sayForm(right, forms), ...pick(bad, 3).map((y) => sayForm(y, forms))];
       out.push({ kind, x: right, prompt: boss ? "Your boss asks «Как ваши дела?» Which answer fits?" : "Your girlfriend asks «Как ты?» Which answer is romantic?", options: pick(opts, 4), answer: sayForm(right, forms), ruOptions: true });
@@ -442,7 +478,8 @@ function Quiz({ deck, forms, onMark, onExit }: { deck: KdPhrase[]; forms: "m" | 
 const UP_TO: Record<KdLevel, KdLevel[]> = { A1: ["A1", "A2"], A2: ["A1", "A2", "B1"], B1: LEVELS, B2: LEVELS };
 
 function optionsFor(s: Situation, forms: "m" | "f", level: KdLevel): KdPhrase[] {
-  const pool = forSpeaker(PHRASES, forms).filter((x) => UP_TO[level].includes(x.level));
+  // plain answers only — the simulator has its own ask-back step
+  const pool = forSpeaker(PHRASES, forms).filter((x) => roleOf(x) === "answer" && UP_TO[level].includes(x.level));
   const fits = pool.filter((x) => s.good.includes(x.tone));
   const best = s.best ? fits.filter((x) => s.best!.includes(x.cat)) : [];
   const badTones = Object.keys(s.bad) as Tone[];
@@ -597,6 +634,227 @@ function Simulator({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
             <Button onClick={() => setI(i + 1)}>{i < order.length - 1 ? "Next person" : "Finish"} <ArrowRight className="size-4" /></Button>
           </div>
         </>
+      )}
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------- walking by
+
+const WALK_ROUNDS = 6;
+type Bubble = { me: boolean; ru: string; en?: string };
+type WalkOpt = { x: KdPhrase; why: string | null };
+
+const STEP_HINT: Record<PassStep, string> = {
+  reply: "They asked how you are — answer, and ask back.",
+  bye: "They're walking off — say bye.",
+  late: "You're running late! Keep walking — politely.",
+};
+
+/**
+ * "Walking by": people pass you one after another. Each says hi and asks how
+ * you are — answer (best: answer and ask back in one breath), then either say
+ * bye as they walk off, or politely keep moving when they want to chat and
+ * you're late. Optional timer: reply before they've walked past.
+ */
+function WalkingBy({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: KdLevel; onMark: (n: number, ok: boolean) => void; onExit: () => void }) {
+  const say = useSay();
+  const toast = useToast();
+  const secs = level === "A1" || level === "A2" ? 10 : 7;
+  const [people] = useState(() => pick(PASSERS, WALK_ROUNDS));
+  const [i, setI] = useState(0);
+  const [step, setStep] = useState<PassStep>("reply");
+  const [then, setThen] = useState<"bye" | "late">("bye");
+  const [chat, setChat] = useState<Bubble[]>([]);
+  const [opts, setOpts] = useState<WalkOpt[]>([]);
+  const [picked, setPicked] = useState<WalkOpt | null>(null);
+  const [timedOut, setTimedOut] = useState(false);
+  const [roundOver, setRoundOver] = useState(false);
+  const [timerOn, setTimerOn] = useState(true);
+  const [deadline, setDeadline] = useState<number | null>(null);
+  const [left, setLeft] = useState(1);
+  const [rec, setRec] = useState<Listening | null>(null);
+  const [heard, setHeard] = useState("");
+  const [score, setScore] = useState({ right: 0, total: 0, askedBack: 0 });
+  const who: Passer | undefined = people[i];
+
+  const startStep = (s: PassStep, p: Passer, line: { ru: string; en: string }, before: Bubble[] = []) => {
+    setStep(s);
+    setOpts(passOptions(s, p, forms));
+    setPicked(null);
+    setTimedOut(false);
+    setChat([...before, { me: false, ru: line.ru, en: line.en }]);
+    setLeft(1);
+    setDeadline(Date.now() + secs * 1000 + 600);
+    setTimeout(() => say(line.ru), 350);
+  };
+
+  useEffect(() => {
+    if (!who) return;
+    setThen(Math.random() < 0.4 ? "late" : "bye");
+    setRoundOver(false);
+    setHeard("");
+    startStep("reply", who, who.open);
+  }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // the clock: they keep walking while you think
+  useEffect(() => {
+    if (!timerOn || picked || timedOut || rec || deadline == null) return;
+    const id = setInterval(() => {
+      const ms = deadline - Date.now();
+      setLeft(Math.max(0, Math.min(1, ms / (secs * 1000))));
+      if (ms <= 0) {
+        clearInterval(id);
+        setTimedOut(true);
+        setRoundOver(true);
+        const fit = opts.find((o) => !o.why);
+        if (fit) onMark(fit.x.n, false);
+        setScore((sc) => ({ ...sc, total: sc.total + 1 }));
+      }
+    }, 100);
+    return () => clearInterval(id);
+  }, [deadline, timerOn, picked, timedOut, rec]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (!who) {
+    return (
+      <Done
+        title={score.right === score.total ? "Как по маслу!" : "Хорошо прошлись!"}
+        body={`${score.right} of ${score.total} replies fit the person and the moment — and you asked back ${score.askedBack} time${score.askedBack === 1 ? "" : "s"}. Lines you missed are marked "work on this".`}
+        onExit={onExit}
+      />
+    );
+  }
+
+  const choose = (o: WalkOpt) => {
+    if (picked || timedOut) return;
+    rec?.stop();
+    setPicked(o);
+    // when you're late and say so nicely, they let you go
+    const close = step === "late" && !o.why ? (who.vy ? { ru: "Конечно, бегите!", en: "Of course — go!" } : { ru: "Ладно, беги!", en: "OK, go!" }) : null;
+    setChat((c) => [...c, { me: true, ru: o.x.ru, en: o.x.en }, ...(close ? [{ me: false, ...close }] : [])]);
+    if (close) setTimeout(() => say(close.ru), 700);
+    onMark(o.x.n, !o.why);
+    setScore((sc) => ({ right: sc.right + (o.why ? 0 : 1), total: sc.total + 1, askedBack: sc.askedBack + (!o.why && asksBack(o.x) ? 1 : 0) }));
+    if (step !== "reply") setRoundOver(true);
+  };
+
+  const advance = () => {
+    // their next line: their answer if you asked back, a quick reaction if you just answered, then bye — or a chat you've no time for
+    const fit = picked && !picked.why;
+    const lead = fit && asksBack(picked.x) ? who.back : fit ? (who.vy ? { ru: "Вот и хорошо!", en: "That's good!" } : { ru: "Ну и хорошо!", en: "Good!" }) : null;
+    const next = then === "bye" ? who.bye : who.chat;
+    startStep(then, who, lead ? { ru: `${lead.ru} ${next.ru}`, en: `${lead.en} ${next.en}` } : next, chat);
+  };
+
+  const mic = async () => {
+    if (rec) return rec.stop();
+    try {
+      const l = listen(setHeard);
+      setRec(l);
+      const r = await l.result;
+      setRec(null);
+      if (!r.transcript) {
+        if (deadline) setDeadline(Date.now() + left * secs * 1000);
+        return toast({ title: "Nothing came through — try again, or tap a line." });
+      }
+      const scored = opts.map((o) => ({ o, sc: similarity(normalizeRu(o.x.ru), normalizeRu(r.transcript)) })).sort((a, b) => b.sc - a.sc);
+      if (scored[0] && scored[0].sc >= 0.45) choose(scored[0].o);
+      else {
+        if (deadline) setDeadline(Date.now() + left * secs * 1000);
+        toast({ title: `We heard «${r.transcript}»`, body: "Say one of the lines below, or tap it." });
+      }
+    } catch (e) {
+      setRec(null);
+      toast({ title: (e as Error).message, tone: "error" });
+    }
+  };
+
+  const fitOpt = opts.find((o) => !o.why);
+  const askBack = who.vy ? "«а у вас?»" : "«а ты?»";
+  const verdict = picked
+    ? !picked.why
+      ? step === "reply"
+        ? asksBack(picked.x) ? { good: true, head: "Perfect walk-by reply.", body: "You answered and asked back in one breath." } : { good: true, head: "Natural.", body: `Next time add ${askBack} — asking back is half the exchange.` }
+        : { good: true, head: "Natural here.", body: `${TONES[picked.x.tone].label}: ${TONES[picked.x.tone].who}` }
+      : { good: false, head: "Hmm — not quite.", body: picked.why }
+    : null;
+
+  return (
+    <div className="mx-auto max-w-2xl">
+      <Header title="Walking by" i={i} n={people.length} onExit={onExit} />
+      <div className="flex items-center gap-2">
+        <div className="min-w-0 flex-1 text-sm text-mist">{who.who}{who.vy ? " — you call them вы" : " — you're on ты terms"}</div>
+        <button className="flex shrink-0 items-center gap-1 rounded-lg px-2 py-1 text-xs text-mist hover:bg-white/5" onClick={() => { setTimerOn(!timerOn); if (!timerOn) setDeadline(Date.now() + secs * 1000); }} aria-pressed={timerOn}>
+          {timerOn ? <Timer className="size-4" /> : <TimerOff className="size-4" />} {timerOn ? `${secs}s timer` : "No timer"}
+        </button>
+      </div>
+      {timerOn && !roundOver && !picked && <Progress className="mt-2" value={left * 100} tone={left < 0.35 ? "gold" : "accent"} />}
+
+      <div className="mt-3 grid gap-2" data-walk={who.id}>
+        {chat.map((b, k) => b.me ? (
+          <div key={k} className="ml-auto max-w-[85%] rounded-2xl bg-accent/15 px-4 py-3">
+            <div className="ru text-lg">{b.ru}</div>
+            {b.en && <div className="text-sm text-mist">{b.en}</div>}
+          </div>
+        ) : (
+          <div key={k} className="max-w-[90%] rounded-2xl bg-white/[0.05] px-4 py-3">
+            <div className="ru text-[11px] text-mist">{who.whoRu}</div>
+            <div className="flex items-start gap-2"><div className="ru flex-1 text-lg">{b.ru}</div><AudioButtons text={b.ru} compact /></div>
+            {b.en && <div className="text-sm text-mist">{b.en}</div>}
+          </div>
+        ))}
+      </div>
+
+      {!picked && !timedOut && (
+        <div className="mt-5">
+          <div className="text-sm font-semibold">{STEP_HINT[step]}</div>
+          <div className="mt-2 grid gap-2">
+            {opts.map((o) => (
+              <button key={o.x.n} onClick={() => choose(o)} className="rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3 text-left hover:border-white/20">
+                <span className="ru text-lg">{o.x.ru}</span>
+              </button>
+            ))}
+          </div>
+          {canRecognize() && (
+            <div className="mt-3 flex items-center gap-3">
+              <Button variant={rec ? "danger" : "secondary"} onClick={mic}>{rec ? <><Square className="size-4 fill-white" /> Stop</> : <><Mic className="size-4" /> Say it</>}</Button>
+              {rec && <span className="ru truncate text-mist">{heard || "…"}</span>}
+            </div>
+          )}
+        </div>
+      )}
+
+      {timedOut && (
+        <div className="mt-4 rounded-xl bg-gold/10 px-4 py-3 text-sm">
+          <b className="text-gold">Too slow — {who.whoRu} has walked past!</b>
+          {fitOpt && (
+            <div className="mt-2 flex items-start gap-2">
+              <div className="min-w-0 flex-1"><span className="text-fog">This would have worked:</span> <span className="ru text-lg">{fitOpt.x.ru}</span> <span className="text-mist">— {fitOpt.x.en}</span></div>
+              <AudioButtons text={fitOpt.x.ru} compact />
+            </div>
+          )}
+        </div>
+      )}
+
+      {verdict && picked && (
+        <div className={`mt-3 rounded-xl px-4 py-3 text-sm ${verdict.good ? "bg-accent/10" : "bg-gold/10"}`}>
+          <b className={verdict.good ? "text-accent-soft" : "text-gold"}>{verdict.head}</b> <span className="text-fog">{verdict.body}</span>
+          {!verdict.good && fitOpt && (
+            <div className="mt-2 flex items-start gap-2">
+              <div className="min-w-0 flex-1"><span className="text-fog">This one fits:</span> <span className="ru text-lg">{fitOpt.x.ru}</span> <span className="text-mist">— {fitOpt.x.en}</span></div>
+              <AudioButtons text={fitOpt.x.ru} compact />
+            </div>
+          )}
+          <p className="mt-1 text-fog">{picked.x.note}</p>
+        </div>
+      )}
+
+      {(picked || timedOut) && (
+        <div className="mt-5 flex justify-end">
+          {roundOver
+            ? <Button onClick={() => setI(i + 1)}>{i < people.length - 1 ? "Next person" : "Finish"} <ArrowRight className="size-4" /></Button>
+            : <Button onClick={advance}>Continue <ArrowRight className="size-4" /></Button>}
+        </div>
       )}
     </div>
   );

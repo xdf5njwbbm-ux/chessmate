@@ -47,7 +47,7 @@ export default function Learn() {
       <div className="mb-6 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
         {[
           { to: "/practice/roleplay", Icon: AudioLines, title: "Real conversations · Разговор", body: "Role-play with a Russian speaker · 20 situations · corrections" },
-          { to: "/learn/how-are-you", Icon: Smile, title: "How are you? · Как дела?", body: "100 real answers · audio, flashcards, quiz, simulator" },
+          { to: "/learn/how-are-you", Icon: Smile, title: "How are you? · Как дела?", body: "200 phrases · answers + quick lines for walking by · audio, flashcards, quiz, simulators" },
           { to: "/practice/talk", Icon: MessagesSquare, title: "Conversations", body: "112 everyday questions · answer, listen, repeat" },
           { to: "/practice", Icon: Mic, title: "Practice", body: "Reviews, listening, speaking, guided chats" },
           { to: "/vocabulary", Icon: Library, title: "Vocabulary", body: "Every word you've met, searchable" },
