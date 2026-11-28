@@ -12,15 +12,17 @@
     "content:check": "node scripts/build-content.mjs --check",
     "test:chess": "node --experimental-strip-types --no-warnings supabase/functions/game/logic.test.ts",
     "test:phrases": "node --experimental-strip-types --no-warnings src/lib/movePhrases.test.ts",
-    "test": "npm run content:check && npm run test:chess && npm run test:phrases && npm run test:blindfold && npm run test:questions && npm run test:talk && npm run test:kakdela && npm run test:roleplay",
+    "test": "npm run content:check && npm run test:chess && npm run test:phrases && npm run test:blindfold && npm run test:questions && npm run test:talk && npm run test:kakdela && npm run test:roleplay && npm run test:match",
     "test:blindfold": "node --experimental-strip-types --no-warnings src/lib/blindfold.test.ts",
     "test:questions": "node --experimental-strip-types --no-warnings src/lib/moveQuestions.test.ts",
     "test:talk": "node --experimental-strip-types --no-warnings src/lib/talk.test.ts",
     "test:kakdela": "node --experimental-strip-types --no-warnings src/lib/kakDela.test.ts",
-    "test:roleplay": "node --experimental-strip-types --no-warnings src/lib/roleplay/roleplay.test.ts"
+    "test:roleplay": "node --experimental-strip-types --no-warnings src/lib/roleplay/roleplay.test.ts",
+    "test:match": "node --experimental-strip-types --no-warnings src/lib/wordMatch.test.ts"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/montserrat": "^5.3.0",
     "@fontsource-variable/source-serif-4": "^5.3.1",
     "@supabase/supabase-js": "^2.119.2",
     "chess.js": "^1.4.0",

@@ -1,5 +1,29 @@
 @import "tailwindcss";
 
+/*
+ * Russian is set in Montserrat: geometric, round and open, with large lowercase letters and
+ * proper stress-mark (◌́) placement. "RCA Cyrillic" covers only Cyrillic letters and the
+ * stress mark, so it can sit first in every font stack: Russian words anywhere on the site
+ * (even inside English headings and buttons) use Montserrat, while English keeps Inter and
+ * Source Serif. It points at the same file Fontsource registers, so it downloads once.
+ */
+@font-face {
+  font-family: "RCA Cyrillic";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("@fontsource-variable/montserrat/files/montserrat-cyrillic-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "RCA Cyrillic";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("@fontsource-variable/montserrat/files/montserrat-cyrillic-wght-italic.woff2") format("woff2-variations");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
 @theme {
   --color-ink-950: #09090a;
   --color-ink-900: #0f0f11;
@@ -22,8 +46,10 @@
   --color-danger: #ef5b5b;
   --color-warn: #e8a54b;
 
-  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Source Serif 4 Variable", "Source Serif 4", "PT Serif", Georgia, serif;
+  --font-sans: "RCA Cyrillic", "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "RCA Cyrillic", "Source Serif 4 Variable", "Source Serif 4", "PT Serif", Georgia, serif;
+  /* Whole Russian lines (punctuation and digits too), so a sentence never mixes typefaces. */
+  --font-ru: "Montserrat Variable", "Montserrat", "RCA Cyrillic", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --animate-sheet-in: sheet-in 0.32s cubic-bezier(0.2, 0.9, 0.25, 1) both;
   --animate-fade-in: fade-in 0.25s ease-out both;
@@ -31,6 +57,26 @@
   --animate-pop: pop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1) both;
   --animate-shimmer: shimmer 1.6s linear infinite;
   --animate-pulse-ring: pulse-ring 1.6s ease-out infinite;
+  --animate-shake: shake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  --animate-match: match 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  --animate-float-up: float-up 0.95s ease-out both;
+
+  @keyframes shake {
+    10%, 90% { transform: translateX(-1px); }
+    20%, 80% { transform: translateX(3px); }
+    30%, 50%, 70% { transform: translateX(-5px); }
+    40%, 60% { transform: translateX(5px); }
+  }
+  @keyframes match {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.06); }
+    100% { transform: scale(1); }
+  }
+  @keyframes float-up {
+    0% { opacity: 0; transform: translateY(6px) scale(0.85); }
+    18% { opacity: 1; transform: translateY(0) scale(1.08); }
+    100% { opacity: 0; transform: translateY(-34px) scale(1); }
+  }
 
   @keyframes sheet-in {
     from { transform: translateY(100%); }
@@ -100,7 +146,7 @@
   .no-scrollbar::-webkit-scrollbar { display: none; }
   .no-scrollbar { scrollbar-width: none; }
 
-  .ru { font-family: var(--font-display); letter-spacing: -0.005em; }
+  .ru { font-family: var(--font-ru); letter-spacing: 0; font-feature-settings: "kern" 1; }
 
   .card {
     background: var(--color-ink-850);

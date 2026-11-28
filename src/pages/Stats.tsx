@@ -10,6 +10,7 @@ import { useLearner, useSession } from "../state/session";
 import { loadSave } from "../lib/saved";
 import { convoSummary } from "../lib/roleplay/progress";
 import type { Memory } from "../lib/roleplay/engine";
+import { WM_SLOT, accuracy, fmtTime, levelAt, mastered, struggling, type WmSave } from "../lib/wordMatch";
 import { Button, EmptyState, Initials, PageHeader, PageLoader, Progress, SectionTitle, Segmented, Stat } from "../components/ui";
 
 export default function Stats() {
@@ -200,6 +201,7 @@ function RussianTab() {
         <Stat label="Reviews due" value={r.due_reviews} />
       </div>
       <ConversationProgress />
+      <WordMatchProgress />
       <SectionTitle>Progress by level</SectionTitle>
       <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
         {c.levels.map((lv) => {
@@ -219,6 +221,29 @@ function RussianTab() {
         })}
       </div>
     </div>
+  );
+}
+
+/** Word Match rounds, kept on this device. */
+function WordMatchProgress() {
+  const navigate = useNavigate();
+  const { uid } = useSession();
+  const s = loadSave<WmSave>(uid, WM_SLOT);
+  const words = Object.values(s?.words ?? {});
+  return (
+    <>
+      <SectionTitle right={<Button size="sm" variant="secondary" onClick={() => navigate("/practice/match")}>Play</Button>}>Word Match</SectionTitle>
+      {!s?.rounds ? (
+        <div className="card p-5 text-sm text-mist">No rounds yet. Match four English words to their Russian translations — it starts with beginner words and gets harder as you improve.</div>
+      ) : (
+        <div className="card grid grid-cols-2 gap-5 p-5 md:grid-cols-4" data-wm-progress>
+          <Stat label="Auto level" value={levelAt(s.diff)} sub={`${s.rounds} round${s.rounds === 1 ? "" : "s"} · ${s.perfect} perfect`} />
+          <Stat label="Accuracy" value={`${accuracy(s.correct, s.mistakes)}%`} sub={`best time ${s.bestMs == null ? "—" : fmtTime(s.bestMs)}`} />
+          <Stat label="Words mastered" value={words.filter(mastered).length} sub={`${words.filter(struggling).length} tricky`} tone="accent" />
+          <Stat label="Score" value={s.score.toLocaleString()} sub={`best streak ${s.bestStreak}`} tone="gold" />
+        </div>
+      )}
+    </>
   );
 }
 
