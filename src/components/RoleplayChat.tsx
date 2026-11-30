@@ -122,7 +122,7 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
         {busy && <div className="w-16 rounded-2xl bg-white/[0.05] px-3 py-2 text-mist"><span className="animate-pulse">•••</span></div>}
         {inGame && s.queued.length > 0 && (
           <div className="flex items-center justify-between gap-2 text-xs text-faint">
-            <span>{partner.name.ru} will answer after the next move.</span>
+            <span>{partner.name.ru} will ask again {(s.wait ?? 1) >= 2 ? `in ${s.wait} moves` : "after the next move"}.</span>
             <button className="font-semibold text-accent-soft" onClick={flush}>Now</button>
           </div>
         )}

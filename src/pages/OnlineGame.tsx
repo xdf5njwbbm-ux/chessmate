@@ -1,11 +1,12 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { Chess, type Move } from "chess.js";
-import { BarChart3, EyeOff, Ellipsis, Flag, Handshake, MessageSquare, RotateCcw, Send, ShieldAlert, Swords, UserRound, X } from "lucide-react";
+import { BarChart3, EyeOff, Ellipsis, Flag, Handshake, Headphones, MessageSquare, RotateCcw, Send, ShieldAlert, Swords, UserRound, X } from "lucide-react";
 import { api, gameAction, type GameActionError } from "../lib/api";
 import { supabase } from "../lib/supabase";
 import { REPORT_REASONS, TERMINATION, tcLabel } from "../lib/constants";
 import { ratingText } from "../lib/format";
+import { useGameStory, type StoryLine } from "../lib/gameStory";
 import { CHAT_PHRASES, describeMove, type MoveCard } from "../lib/movePhrases";
 import type { Game, GameMessage, Level, Mini } from "../lib/types";
 
@@ -25,6 +26,8 @@ import { AudioButtons } from "../components/Audio";
 import { BackButton, Button, Confirm, EmptyState, FullScreenLoader, Segmented, Sheet, Spinner, Toggle } from "../components/ui";
 
 type Color = "w" | "b";
+
+const StoryReplay = lazy(() => import("../components/StoryReplay"));
 
 export default function OnlineGame() {
   const { id } = useParams();
@@ -159,6 +162,8 @@ export default function OnlineGame() {
   // blindfold: pieces hidden, announcements, reveal tracking; stats saved once when a game you played here ends
   const blind = !!game?.blindfold && !!myColor;
   const bf = useBlindfold({ moves: replay, myColor: myColor ?? "w", over: !isActive, ruLevel: level, gameKey: game?.id ?? "none" });
+  // the conversation with your Russian partner during this game, to replay at the end
+  const story = useGameStory(uid, "online", game && myColor ? game.id : null, isActive && learner && !blind);
   const sawActive = useRef<string | null>(null);
   const blindSaved = useRef<string | null>(null);
   if (isActive && game) sawActive.current = game.id;
@@ -312,7 +317,7 @@ export default function OnlineGame() {
             {ply < 2 && <p className="mt-2 text-xs text-faint">The clock starts after both sides have moved. Either player can abort before that.</p>}
           </div>
         ) : (
-          <GameOver game={game} myColor={myColor} opp={opp ?? null} oppId={oppId} />
+          <GameOver game={game} myColor={myColor} opp={opp ?? null} oppId={oppId} story={learner ? story : []} />
         )}
       </div>
 
@@ -361,11 +366,12 @@ export default function OnlineGame() {
   );
 }
 
-function GameOver({ game, myColor, opp, oppId }: { game: Game; myColor: Color | null; opp: Mini | null; oppId: string | null }) {
+function GameOver({ game, myColor, opp, oppId, story }: { game: Game; myColor: Color | null; opp: Mini | null; oppId: string | null; story: StoryLine[] }) {
   const navigate = useNavigate();
   const toast = useToast();
   const { uid, profile } = useSession();
   const [busy, setBusy] = useState<string | null>(null);
+  const [storyOpen, setStoryOpen] = useState(false);
   const aborted = game.status === "aborted";
   const won = (game.result === "1-0" && myColor === "w") || (game.result === "0-1" && myColor === "b");
   const draw = game.result === "1/2-1/2";
@@ -417,6 +423,7 @@ function GameOver({ game, myColor, opp, oppId }: { game: Game; myColor: Color | 
       </div>
       <div className="grid grid-cols-1 gap-2 border-t border-white/[0.06] p-3 sm:grid-cols-2">
         {!aborted && <Button variant="secondary" onClick={() => navigate(`/analysis/${game.id}`)}><BarChart3 className="size-4" /> Analyze</Button>}
+        {story.some((l) => l.who === "me") && <Button variant="secondary" onClick={() => setStoryOpen(true)}><Headphones className="size-4" /> Listen to the conversation</Button>}
         {opp && (fromOpp ? (
           <div className="flex items-center gap-2 rounded-xl bg-accent/10 p-2 pl-3 sm:col-span-2">
             <span className="flex-1 text-sm font-medium">{name} wants a rematch</span>
@@ -429,6 +436,11 @@ function GameOver({ game, myColor, opp, oppId }: { game: Game; myColor: Color | 
           <Button loading={busy === "offer"} onClick={() => rematch("offer")}><RotateCcw className="size-4" /> Rematch</Button>
         ))}
       </div>
+      {storyOpen && (
+        <Suspense fallback={null}>
+          <StoryReplay lines={story} onClose={() => setStoryOpen(false)} />
+        </Suspense>
+      )}
     </div>
   );
 }

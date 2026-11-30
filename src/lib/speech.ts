@@ -28,8 +28,21 @@ export function onSpeaking(l: Listener) {
 let audioEl: HTMLAudioElement | null = null;
 let wordTimer: ReturnType<typeof setInterval> | null = null;
 const blobCache = new Map<string, string>();
+/** Bumped by every stop: a clip that finishes loading after it was stopped never plays. */
+let token = 0;
+/** Ends the clip or utterance in progress, so whoever awaits speak() carries on. */
+let settle: (() => void) | null = null;
+/** Speed the neural clip in progress was generated at (playbackRate is relative to it). */
+let clipBase = 1;
+
+// One audio element for every neural clip. iPhones only let an element play
+// on its own once it has played after a tap, so reusing it lets a sequence of
+// lines (the conversation replay) keep playing without a tap per line.
+let shared: HTMLAudioElement | null = null;
+const player = () => (shared ??= new Audio());
 
 export function stopSpeaking() {
+  token++;
   if (wordTimer) clearInterval(wordTimer);
   wordTimer = null;
   if (audioEl) {
@@ -37,7 +50,52 @@ export function stopSpeaking() {
     audioEl = null;
   }
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  const done = settle;
+  settle = null;
+  done?.();
   emit({ text: null, word: -1 });
+}
+
+let silence: string | null = null;
+/**
+ * Call straight from a tap before playing several lines in a row: it unlocks
+ * the audio element and the device voice, which iPhones otherwise block for
+ * anything that starts after a network request rather than a tap.
+ */
+export function unlockAudio() {
+  try {
+    if (!audioEl) {
+      silence ??= URL.createObjectURL(new Blob([encodeWav(new Float32Array(800), 8000)], { type: "audio/wav" }));
+      const a = player();
+      a.src = silence;
+      a.play().catch(() => {});
+    }
+  } catch {
+    /* no audio element */
+  }
+  try {
+    if ("speechSynthesis" in window && !window.speechSynthesis.speaking) {
+      const u = new SpeechSynthesisUtterance(" ");
+      u.volume = 0;
+      window.speechSynthesis.speak(u);
+    }
+  } catch {
+    /* no device voice */
+  }
+}
+
+/**
+ * Changes the speed of the neural clip that's playing right now. Returns false
+ * when nothing is playing that way (a device voice can't change speed
+ * mid-sentence), so the caller can restart the line instead.
+ */
+export function setLiveSpeed(speed: number): boolean {
+  const a = audioEl;
+  if (!a || a !== shared || a.paused) return false;
+  const r = speed / clipBase;
+  a.defaultPlaybackRate = r;
+  a.playbackRate = r;
+  return true;
 }
 
 // ---------------------------------------------------------------- device voices
@@ -73,16 +131,24 @@ export async function deviceVoiceNames() {
 }
 
 // ---------------------------------------------------------------- speak
-export type SpeakOptions = { rate?: number; voice?: Voice; userRate?: number };
+export type SpeakOptions = {
+  rate?: number;
+  voice?: Voice;
+  userRate?: number;
+  /** An exact speed (0.5–2) that overrides rate and userRate: the conversation replay. */
+  speed?: number;
+};
 
 /**
  * Speaks Russian text. `rate` is 1, 0.75 or 0.5 (playback speed); `userRate`
- * is the learner's preferred base speed from Settings.
+ * is the learner's preferred base speed from Settings. Resolves when the line
+ * has finished or was stopped.
  */
 export async function speak(text: string, o: SpeakOptions = {}): Promise<void> {
   const clean = plain(text).trim();
   if (!clean) return;
   stopSpeaking();
+  const my = token;
   const rate = o.rate ?? 1;
   const voice = o.voice ?? "female";
   const words = clean.split(/\s+/);
@@ -90,8 +156,18 @@ export async function speak(text: string, o: SpeakOptions = {}): Promise<void> {
 
   if (status.tts) {
     try {
-      const eff = rate * (o.userRate ?? 1);
-      const rateKey = eff <= 0.6 ? "0.5" : eff < 0.9 ? "0.75" : "1";
+      let rateKey: "0.5" | "0.75" | "1";
+      let playback: number;
+      if (o.speed != null) {
+        // generate at the nearest slower preset, then speed it up to the exact value (pitch is kept)
+        const eff = Math.max(0.25, Math.min(2, o.speed));
+        rateKey = eff < 0.75 ? "0.5" : eff < 1 ? "0.75" : "1";
+        playback = eff / Number(rateKey);
+      } else {
+        const eff = rate * (o.userRate ?? 1);
+        rateKey = eff <= 0.6 ? "0.5" : eff < 0.9 ? "0.75" : "1";
+        playback = eff > 1.05 ? Math.min(1.25, eff) : 1;
+      }
       const key = `${voice}|${rateKey}|${clean}`;
       let url = blobCache.get(key);
       if (!url) {
@@ -99,13 +175,18 @@ export async function speak(text: string, o: SpeakOptions = {}): Promise<void> {
         url = URL.createObjectURL(blob);
         blobCache.set(key, url);
       }
-      if (current.text !== clean) return; // stopped while loading
+      if (my !== token) return; // stopped while loading
       await new Promise<void>((resolve, reject) => {
-        const a = new Audio(url);
+        const a = player();
         audioEl = a;
-        a.playbackRate = eff > 1.05 ? Math.min(1.25, eff) : 1;
+        clipBase = Number(rateKey);
+        settle = resolve;
         a.onended = () => resolve();
         a.onerror = () => reject(new Error("audio"));
+        a.src = url;
+        // a new source resets the speed to the default one, so set both
+        a.defaultPlaybackRate = playback;
+        a.playbackRate = playback;
         a.onloadedmetadata = () => {
           // Neural audio has no word timings here: estimate the current word by length.
           const total = a.duration * 1000;
@@ -125,24 +206,30 @@ export async function speak(text: string, o: SpeakOptions = {}): Promise<void> {
         };
         a.play().catch(reject);
       });
-      stopSpeaking();
+      if (my === token) stopSpeaking();
       return;
     } catch {
+      if (my !== token) return; // stopped: don't start the device voice instead
+      if (wordTimer) clearInterval(wordTimer);
+      wordTimer = null;
+      settle = null;
       /* fall through to the device voice */
     }
   }
 
   const list = await deviceVoices();
+  if (my !== token) return;
   if (!("speechSynthesis" in window)) {
     stopSpeaking();
     throw new Error("This browser can't play speech.");
   }
   await new Promise<void>((resolve) => {
+    settle = resolve;
     const u = new SpeechSynthesisUtterance(speakable(clean));
     u.lang = "ru-RU";
     const v = bestDeviceVoice(list, voice);
     if (v) u.voice = v;
-    u.rate = Math.max(0.4, Math.min(1.3, rate * (o.userRate ?? 1)));
+    u.rate = o.speed != null ? Math.max(0.1, Math.min(2, o.speed)) : Math.max(0.4, Math.min(1.3, rate * (o.userRate ?? 1)));
     u.onboundary = (e) => {
       if (e.name && e.name !== "word") return;
       const before = clean.slice(0, e.charIndex).trim();
@@ -152,7 +239,7 @@ export async function speak(text: string, o: SpeakOptions = {}): Promise<void> {
     u.onerror = () => resolve();
     window.speechSynthesis.speak(u);
   });
-  stopSpeaking();
+  if (my === token) stopSpeaking();
 }
 
 // ---------------------------------------------------------------- recognition

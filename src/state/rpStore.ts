@@ -21,9 +21,14 @@ export type RpSession = {
   convTurns: number;
   started: number;
   touched: number;
-  /** A question was held back for one move (so it doesn't feel like a quiz). */
+  /** Older saves: a question was held back for one move. */
   held?: boolean;
+  /** Opponent moves still to go before the waiting question is asked (a game asks every two moves). */
+  wait?: number;
 };
+
+/** In a game, the partner asks their next question after this many of the opponent's moves. */
+export const RP_MOVES_PER_QUESTION = 2;
 
 export type RpSnap = { s: RpSession | null; mem: Memory | null; busy: boolean; uid: string | null };
 

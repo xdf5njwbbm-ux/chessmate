@@ -9,7 +9,7 @@ import { pref, setPref } from "../format";
 import { newMemory, newState, open, respond, remark, scenarioById, charOf, type Line, type Memory, type Mode, type Turn } from "./engine";
 import { latinWord } from "./understand";
 import type { Beat, Lvl } from "./types";
-import { registerRp, rpGet, rpSet, type Msg, type RpMove, type RpSession } from "../../state/rpStore";
+import { RP_MOVES_PER_QUESTION, registerRp, rpGet, rpSet, type Msg, type RpMove, type RpSession } from "../../state/rpStore";
 
 type Ctx = { uid: string; forms: "m" | "f"; level: Lvl; myName: string | null; ai: boolean };
 let ctx: Ctx | null = null;
@@ -78,13 +78,13 @@ export function flush() {
   const { s } = rpGet();
   if (!s || !s.queued.length) return;
   const lines = s.queued;
-  update({ ...s, queued: [], st: { ...s.st, curAt: Date.now() }, msgs: [...s.msgs, ...lines.map((line) => msg({ who: "ai", line }))].slice(-80) });
+  update({ ...s, queued: [], wait: 0, st: { ...s.st, curAt: Date.now() }, msgs: [...s.msgs, ...lines.map((line) => msg({ who: "ai", line }))].slice(-80) });
   for (const l of lines) if (l.kind === "ask") log("tutor", l.ru, l.en, null);
 }
 
 let flushTimer: ReturnType<typeof setTimeout> | null = null;
 
-/** Your answer, typed or spoken. In a game, the next question waits for the opponent's move. */
+/** Your answer, typed or spoken. In a game, the next question waits for two of the opponent's moves. */
 export async function answer(text: string, via: "text" | "voice", inGame: boolean) {
   const snap = rpGet();
   if (!snap.s || !snap.mem || !ctx || snap.busy || !text.trim()) return;
@@ -95,21 +95,24 @@ export async function answer(text: string, via: "text" | "voice", inGame: boolea
   const mem = local.mem;
 
   if (ctx.ai && !turn.english) {
-    rpSet({ busy: true, s: { ...s0, msgs: [...s0.msgs, msg({ who: "me", turn: { ...turn, reaction: [], next: [] }, via })] } });
+    // your answer shows straight away; it keeps its id when Claude's reply fills it in
+    const shown = msg({ who: "me", turn: { ...turn, reaction: [], next: [] }, via });
+    rpSet({ busy: true, s: { ...s0, msgs: [...s0.msgs, shown] } });
     const ai = await askClaude(s0, text.trim()).catch(() => null);
     rpSet({ busy: false });
     if (ai) ({ turn, st } = merge(turn, st, ai));
     const cur = rpGet().s!;
-    const msgs = cur.msgs.slice(0, -1);
-    return finish({ ...cur, msgs }, st, mem, turn, via, inGame);
+    const msgs = cur.msgs.filter((m) => m.id !== shown.id);
+    return finish({ ...cur, msgs }, st, mem, turn, via, inGame, shown);
   }
   finish(s0, st, mem, turn, via, inGame);
 }
 
-function finish(s0: RpSession, st: RpSession["st"], mem: Memory, turn: Turn, via: "text" | "voice", inGame: boolean) {
-  const msgs = [...s0.msgs, msg({ who: "me", turn, via }), ...turn.reaction.map((line) => msg({ who: "ai", line }))];
+function finish(s0: RpSession, st: RpSession["st"], mem: Memory, turn: Turn, via: "text" | "voice", inGame: boolean, shown?: Msg) {
+  const me: Msg = shown ? { id: shown.id, at: shown.at, who: "me", turn, via } : msg({ who: "me", turn, via });
+  const msgs = [...s0.msgs, me, ...turn.reaction.map((line) => msg({ who: "ai", line }))];
   const holdNext = inGame && !turn.english && st.mode !== "quick";
-  update({ ...s0, st, msgs: msgs.slice(-80), queued: holdNext ? turn.next : [] }, mem);
+  update({ ...s0, st, msgs: msgs.slice(-80), queued: holdNext ? turn.next : [], wait: holdNext ? RP_MOVES_PER_QUESTION : 0 }, mem);
   if (!holdNext) {
     if (flushTimer) clearTimeout(flushTimer);
     const lines = turn.next;
@@ -138,18 +141,16 @@ registerRp({
     st = r.st;
     if (r.line) msgs.push(msg({ who: "ai", line: r.line }));
     let queued = s.queued;
-    let held = s.held ?? false;
-    // now and then a move passes without a new question, so it doesn't feel like a quiz
-    const varied = ["normal", "native", "beginner", "roleplay"].includes(st.mode);
-    if (queued.length && varied && !held && Math.random() < 0.18) held = true;
-    else if (queued.length) {
+    // the next question comes after every second move of the opponent, not after each one
+    let wait = queued.length ? (s.wait ?? 1) - 1 : 0;
+    if (queued.length && wait <= 0) {
       msgs.push(...queued.map((line) => msg({ who: "ai", line })));
       for (const l of queued) if (l.kind === "ask") log("tutor", l.ru, l.en, null);
       queued = [];
-      held = false;
+      wait = 0;
       st = { ...st, curAt: Date.now() };
     }
-    update({ ...s, st, msgs: msgs.slice(-80), queued, lastPly: m.ply, held });
+    update({ ...s, st, msgs: msgs.slice(-80), queued, lastPly: m.ply, held: false, wait });
   },
 });
 

@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { Chess, type Move } from "chess.js";
-import { BarChart3, Flag, RotateCcw, Undo2 } from "lucide-react";
+import { BarChart3, Flag, Headphones, RotateCcw, Undo2 } from "lucide-react";
 import { Engine, cpLoss } from "../lib/engine";
 import { describeMove, classifyLoss, type MoveCard, type Reaction } from "../lib/movePhrases";
 import { api, recordAiGame } from "../lib/api";
@@ -9,6 +9,7 @@ import { TERMINATION } from "../lib/constants";
 import { uuid } from "../lib/format";
 import { clearSave, writeSave } from "../lib/saved";
 import { loadBotGame, toUci } from "../lib/botSave";
+import { useGameStory } from "../lib/gameStory";
 import type { Game, Level } from "../lib/types";
 import { useLearner, useSession } from "../state/session";
 import { useToast } from "../state/toast";
@@ -17,6 +18,8 @@ import { LearningPanel, LearningPopup } from "../components/LearningPanel";
 import { useWide } from "../lib/useMedia";
 import { MoveList, PlayerBar } from "../components/GameParts";
 import { BackButton, Button, Confirm, Spinner } from "../components/ui";
+
+const StoryReplay = lazy(() => import("../components/StoryReplay"));
 
 type FocusWord = { id: string; ru: string; stressed: string; en: string };
 
@@ -58,6 +61,9 @@ export default function ComputerGame() {
   const wide = useWide();
   const [collapse, setCollapse] = useState(0);
   const boardBox = useRef<HTMLDivElement>(null);
+  // everything you and your conversation partner said this game, to replay at the end
+  const story = useGameStory(uid, "computer", ref.current, !ended);
+  const [storyOpen, setStoryOpen] = useState(false);
 
   const fen = moves.at(-1)?.after ?? new Chess().fen();
 
@@ -213,6 +219,7 @@ export default function ComputerGame() {
     setMoves([]);
     setCards([]);
     setEnded(null);
+    setStoryOpen(false);
     setUndos(0);
     setThinking(false);
     evalForUser.current = null;
@@ -273,6 +280,7 @@ export default function ComputerGame() {
             {learner && <div className="ru mt-3 text-lg">{draw ? "Ничья! Хорошая партия." : won ? "Поздравляю! Ты выиграл" + (forms === "f" ? "а" : "") + "!" : "Ничего страшного — в следующий раз!"}</div>}
             <div className="mt-5 flex flex-wrap justify-center gap-2">
               <Button onClick={newGame}><RotateCcw className="size-4" /> Play again</Button>
+              {learner && story.some((l) => l.who === "me") && <Button variant="secondary" onClick={() => setStoryOpen(true)}><Headphones className="size-4" /> Listen to the conversation</Button>}
               {ended.saved && <Button variant="secondary" onClick={() => navigate(`/analysis/${ended.saved!.id}`)}><BarChart3 className="size-4" /> Analyze</Button>}
               <Button variant="ghost" onClick={() => navigate("/play/solo")}>Change settings</Button>
             </div>
@@ -291,6 +299,12 @@ export default function ComputerGame() {
         </div>
       ) : (
         learner && <LearningPopup cards={cards} focus={focus} collapse={collapse} avoid={boardBox} paused={!!ended} />
+      )}
+
+      {storyOpen && (
+        <Suspense fallback={null}>
+          <StoryReplay lines={story} onClose={() => setStoryOpen(false)} />
+        </Suspense>
       )}
 
       <Confirm open={confirmResign} onClose={() => setConfirmResign(false)} title="Resign this game?" body="It's a practice game — your rating won't change." confirmLabel="Resign" danger onConfirm={() => finish(moves, "resign")} />
