@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Check, ChevronDown, ChevronUp, Crown, Flame, Languages, Lightbulb, Mic, RotateCcw, Send, Settings2, Sparkles, Square, Timer } from "lucide-react";
+import { Check, ChevronDown, ChevronUp, Crown, Eye, Flame, Headphones, Languages, Lightbulb, Mic, RotateCcw, Send, Settings2, Shuffle, Sparkles, Square, Timer } from "lucide-react";
 import { useSession } from "../state/session";
 import { useToast } from "../state/toast";
 import { rpPending, useRp, type Msg } from "../state/rpStore";
@@ -8,6 +8,9 @@ import { MODES, PARTNERS, assist, charOf, hints, type Line, type Mode, type Turn
 import { BANK } from "../lib/roleplay/bank";
 import { LEVELS, type Lvl } from "../lib/roleplay/types";
 import { canRecognize, listen, speak } from "../lib/speech";
+import { modelsFor, nextPractice, practiceFor, PRACTICE_CYCLE, PRACTICES, type Can, type Practice } from "../lib/roleplay/practice";
+import { pref, setPref } from "../lib/format";
+import RoleplayPractice from "./RoleplayPractice";
 import { AudioButtons, SpeakPractice } from "./Audio";
 import { Button, LevelBadge, Sheet } from "./ui";
 
@@ -47,6 +50,10 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
   const partner = st ? charOf(st) : null;
   const hintList = useMemo(() => (st && mem ? hints(st, mem, myName) : []), [st?.cur?.id, st?.forms, mem?.name]); // eslint-disable-line react-hooks/exhaustive-deps
   const hintsOpen = showHints ?? help?.hints === "open";
+  // other ways to answer than typing: they take turns, one per question
+  const [ways, setWays] = useState<Practice[]>(() => pref<Practice[]>("rpPractice", PRACTICE_CYCLE));
+  const [other, setOther] = useState<{ id: number; kind: Practice } | null>(null);
+  const models = useMemo(() => (st && mem ? modelsFor(st, mem, myName) : []), [st?.cur?.id, st?.forms, mem?.name]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // read the partner's new line aloud (once)
   useEffect(() => {
@@ -92,6 +99,20 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
     }
   };
 
+  // the question waiting for your answer, and how you'll answer it this time
+  const asked = (() => {
+    for (let i = msgs.length - 1; i >= 0; i--) {
+      const m = msgs[i];
+      if (m.who === "me") return null;
+      if (m.line.kind === "ask") return m;
+    }
+    return null;
+  })();
+  const can: Can = { models, voice: canRecognize(), structured: st.mode !== "challenge" && st.mode !== "quick" };
+  const way: Practice = !asked || !mem ? "type" : other?.id === asked.id ? other.kind : practiceFor(st.exchanges, ways, can);
+  const anotherWay = () => asked && setOther({ id: asked.id, kind: nextPractice(way, ways, can) });
+  const canSwitch = !!asked && nextPractice("type", ways, can) !== "type";
+
   const mode = MODES.find((m) => m.v === st.mode)!;
   const scen = st.mode === "roleplay" ? BANK.scenarios.find((x) => x.id === st.scenario) : null;
 
@@ -118,7 +139,7 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
       )}
 
       <div className={`grid gap-2 ${compact ? "" : "max-h-[55vh] overflow-y-auto pr-1"}`}>
-        {shown.map((m) => (m.who === "ai" ? <AiBubble key={m.id} line={m.line} en={help.en} /> : <MeBubble key={m.id} m={m} forms={st.forms} />))}
+        {shown.map((m) => (m.who === "ai" ? <AiBubble key={m.id} line={m.line} en={help.en} hide={way === "listen" && m.id === asked?.id} /> : <MeBubble key={m.id} m={m} forms={st.forms} />))}
         {busy && <div className="w-16 rounded-2xl bg-white/[0.05] px-3 py-2 text-mist"><span className="animate-pulse">•••</span></div>}
         {inGame && s.queued.length > 0 && (
           <div className="flex items-center justify-between gap-2 text-xs text-faint">
@@ -129,6 +150,23 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
       </div>
 
       {/* your answer */}
+      {asked && mem && way !== "type" ? (
+        <div className="mt-3">
+          <RoleplayPractice
+            key={`${asked.id}-${way}`}
+            kind={way}
+            st={st}
+            mem={mem}
+            myName={myName}
+            models={models}
+            seed={asked.id}
+            busy={busy}
+            onAnswer={(value, via) => send(via, value)}
+            onOther={anotherWay}
+          />
+          <div ref={end} />
+        </div>
+      ) : (
       <div className="mt-3">
         {help.hints !== "none" && hintList.length > 0 && pending && (
           <div className="mb-2">
@@ -168,16 +206,45 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
           </button>
         </form>
         {rec && <div className="mt-1 text-xs text-accent-soft">Listening… speak in Russian, then tap stop.</div>}
+        {canSwitch && !rec && (
+          <button className="mt-1.5 flex items-center gap-1 text-xs font-semibold text-mist hover:text-fog" onClick={anotherWay} data-practice-other>
+            <Shuffle className="size-3.5" /> Answer another way
+          </button>
+        )}
         <div ref={end} />
       </div>
+      )}
 
-      <Settings open={settings} onClose={() => setSettings(false)} current={{ mode: st.mode, scenario: st.scenario, partner: st.partner }} level={st.level} />
+      <Settings
+        open={settings}
+        onClose={() => setSettings(false)}
+        current={{ mode: st.mode, scenario: st.scenario, partner: st.partner }}
+        level={st.level}
+        ways={ways}
+        onWays={(w) => {
+          setWays(w);
+          setPref("rpPractice", w);
+        }}
+      />
     </div>
   );
 }
 
-function AiBubble({ line, en }: { line: Line; en: "auto" | "tap" | "never" }) {
+function AiBubble({ line, en, hide }: { line: Line; en: "auto" | "tap" | "never"; hide?: boolean }) {
   const [show, setShow] = useState(en === "auto");
+  const [reveal, setReveal] = useState(false);
+  if (hide && !reveal) {
+    return (
+      <div className="max-w-[94%] rounded-2xl bg-white/[0.06] px-3 py-2" data-rp="ask" data-hidden>
+        <div className="flex items-center gap-2">
+          <Headphones className="size-4 shrink-0 text-accent" />
+          <div className="min-w-0 flex-1 text-sm text-fog">Listen to the question — the text is hidden.</div>
+          <AudioButtons text={line.ru} compact />
+        </div>
+        <button className="mt-1 flex items-center gap-1 text-xs font-semibold text-faint hover:text-mist" onClick={() => setReveal(true)}><Eye className="size-3.5" /> Show the text</button>
+      </div>
+    );
+  }
   if (line.kind === "note") {
     return (
       <div className="rounded-xl border border-sky/20 bg-sky/[0.05] px-3 py-2 text-sm" data-rp="note">
@@ -282,7 +349,7 @@ function MeBubble({ m, forms }: { m: Extract<Msg, { who: "me" }>; forms: "m" | "
   );
 }
 
-function Settings({ open, onClose, current, level }: { open: boolean; onClose: () => void; current: { mode: Mode; scenario: string | null; partner: string }; level: Lvl }) {
+function Settings({ open, onClose, current, level, ways, onWays }: { open: boolean; onClose: () => void; current: { mode: Mode; scenario: string | null; partner: string }; level: Lvl; ways: Practice[]; onWays: (w: Practice[]) => void }) {
   const [mode, setMode] = useState<Mode>(current.mode);
   const [partner, setPartner] = useState(current.partner);
   useEffect(() => {
@@ -343,6 +410,26 @@ function Settings({ open, onClose, current, level }: { open: boolean; onClose: (
           <Button className="mt-4 w-full" onClick={() => go({ mode, partner })}>Start talking</Button>
         </div>
       )}
+      <div className="mt-5">
+        <div className="mb-1 text-xs font-semibold uppercase tracking-wider text-mist">Ways to answer</div>
+        <div className="mb-2 text-xs text-mist">Each question uses the next one that's on. Challenge and Quick answers always use your own words.</div>
+        <div className="flex flex-wrap gap-1.5" data-ways>
+          {PRACTICES.map((x) => {
+            const on = x.v === "type" || ways.includes(x.v);
+            return (
+              <button
+                key={x.v}
+                disabled={x.v === "type"}
+                onClick={() => onWays(on ? ways.filter((w) => w !== x.v) : [...ways, x.v])}
+                className={`chip h-9 px-3 text-sm ${on ? "!border-accent/60 !text-accent-soft" : "opacity-60"}`}
+                title={x.about}
+              >
+                {on && <Check className="size-3.5" />} {x.label}
+              </button>
+            );
+          })}
+        </div>
+      </div>
       <button className="mt-4 flex items-center gap-1.5 text-sm text-mist hover:text-fog" onClick={() => go({ mode: current.mode, scenario: current.scenario, partner: current.partner })}>
         <RotateCcw className="size-4" /> Start this conversation over
       </button>

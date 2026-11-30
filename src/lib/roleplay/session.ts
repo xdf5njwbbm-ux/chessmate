@@ -84,7 +84,7 @@ export function flush() {
 
 let flushTimer: ReturnType<typeof setTimeout> | null = null;
 
-/** Your answer, typed or spoken. In a game, the next question waits for two of the opponent's moves. */
+/** Your answer, typed or spoken. In a game, the next question waits for three of the opponent's moves. */
 export async function answer(text: string, via: "text" | "voice", inGame: boolean) {
   const snap = rpGet();
   if (!snap.s || !snap.mem || !ctx || snap.busy || !text.trim()) return;
@@ -141,7 +141,7 @@ registerRp({
     st = r.st;
     if (r.line) msgs.push(msg({ who: "ai", line: r.line }));
     let queued = s.queued;
-    // the next question comes after every second move of the opponent, not after each one
+    // the next question comes after every third move of the opponent, not after each one
     let wait = queued.length ? (s.wait ?? 1) - 1 : 0;
     if (queued.length && wait <= 0) {
       msgs.push(...queued.map((line) => msg({ who: "ai", line })));

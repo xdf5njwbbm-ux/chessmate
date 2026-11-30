@@ -23,12 +23,12 @@ export type RpSession = {
   touched: number;
   /** Older saves: a question was held back for one move. */
   held?: boolean;
-  /** Opponent moves still to go before the waiting question is asked (a game asks every two moves). */
+  /** Opponent moves still to go before the waiting question is asked (a game asks every three moves). */
   wait?: number;
 };
 
 /** In a game, the partner asks their next question after this many of the opponent's moves. */
-export const RP_MOVES_PER_QUESTION = 2;
+export const RP_MOVES_PER_QUESTION = 3;
 
 export type RpSnap = { s: RpSession | null; mem: Memory | null; busy: boolean; uid: string | null };
 
