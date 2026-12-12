@@ -10,7 +10,7 @@ import type { BlindResume } from "../lib/saved";
 import { useSay, SpeakPractice } from "./Audio";
 import { useLearner } from "../state/session";
 
-/** English speech for "hear it in English" (the device voice; Russian goes through the app's voices). */
+/** English speech for "hear it in English" (the device voice; Ukrainian goes through the app's voices). */
 function sayEnglish(text: string) {
   try {
     const synth = window.speechSynthesis;
@@ -185,7 +185,7 @@ export function AnnouncementStrip({ bf, moves, myColor, over, ruLevel, myTurn }:
   );
 }
 
-/** Announcements, training aids and Russian practice for a blindfold game. */
+/** Announcements, training aids and Ukrainian practice for a blindfold game. */
 export function BlindfoldPanel({ bf, moves, fen, myColor, over, ruLevel, myTurn }: {
   bf: BlindfoldState; moves: Move[]; fen: string; myColor: "w" | "b"; over: boolean; ruLevel: Level; myTurn: boolean;
 }) {
@@ -243,7 +243,7 @@ export function BlindfoldPanel({ bf, moves, fen, myColor, over, ruLevel, myTurn 
           ) : (
             <div className="flex items-center gap-2 text-sm text-mist"><Volume2 className="size-4" /> Listen for the move{caps.writtenAids ? " — or ask to see it below." : "."}</div>
           )}
-          {caps.extra && !over && myTurn && lastOpp && <div className="mt-2 text-sm font-semibold text-accent-soft">Your move{learner && <> · <span className="ru">Твой ход</span></>}</div>}
+          {caps.extra && !over && myTurn && lastOpp && <div className="mt-2 text-sm font-semibold text-accent-soft">Your move{learner && <> · <span className="ru">Твій хід</span></>}</div>}
         </div>
 
         {/* aids */}
@@ -253,7 +253,7 @@ export function BlindfoldPanel({ bf, moves, fen, myColor, over, ruLevel, myTurn 
           </button>
           {learner && (
             <>
-              <button className="chip" disabled={!lastOpp} onClick={() => lastOpp && bf.speakMove(lastOpp, "ru")}><Volume2 className="size-4" /> Russian</button>
+              <button className="chip" disabled={!lastOpp} onClick={() => lastOpp && bf.speakMove(lastOpp, "ru")}><Volume2 className="size-4" /> Ukrainian</button>
               <button className="chip" disabled={!lastOpp} onClick={() => lastOpp && bf.speakMove(lastOpp, "en")}><Volume2 className="size-4" /> English</button>
             </>
           )}
@@ -272,7 +272,7 @@ export function BlindfoldPanel({ bf, moves, fen, myColor, over, ruLevel, myTurn 
               <div>{d.en}</div>
               {learner && <div className="ru mt-2 text-base text-fog">{d.ru}</div>}
               <div className="mt-2 flex gap-2">
-                {learner && <button className="chip" onClick={() => say(speakableRu(d.ru))}><Volume2 className="size-4" /> Russian</button>}
+                {learner && <button className="chip" onClick={() => say(speakableRu(d.ru))}><Volume2 className="size-4" /> Ukrainian</button>}
                 <button className="chip" onClick={() => sayEnglish(d.en)}><Volume2 className="size-4" /> {learner ? "English" : "Listen"}</button>
               </div>
             </div>
@@ -286,10 +286,10 @@ export function BlindfoldPanel({ bf, moves, fen, myColor, over, ruLevel, myTurn 
           </div>
         )}
 
-        {/* say your own move in Russian */}
+        {/* say your own move in Ukrainian */}
         {lastMine && learner && (
           <div className="mt-4 border-t border-white/[0.06] pt-3">
-            <div className="text-[11px] font-semibold uppercase tracking-wider text-mist">Say your move in Russian</div>
+            <div className="text-[11px] font-semibold uppercase tracking-wider text-mist">Say your move in Ukrainian</div>
             <div className="mt-1 flex flex-wrap items-center gap-2">
               <span className="ru text-lg">{myMoveRu(lastMine)}</span>
               <button className="grid size-8 place-items-center rounded-xl bg-white/[0.07]" aria-label="Listen" onClick={() => say(speakableRu(myMoveRu(lastMine)))}><Volume2 className="size-4" /></button>

@@ -236,7 +236,7 @@ export function Logo({ size = 28, full = true }: { size?: number; full?: boolean
       <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" width={size} height={size} className="rounded-[26%]" />
       {full && (
         <span className="leading-none">
-          <span className="block font-display font-semibold tracking-tight" style={{ fontSize: size * 0.62 }}>Russian Chess</span>
+          <span className="block font-display font-semibold tracking-tight" style={{ fontSize: size * 0.62 }}>Ukrainian Chess</span>
           <span className="block text-[10px] font-semibold uppercase tracking-[0.28em] text-gold">Academy</span>
         </span>
       )}

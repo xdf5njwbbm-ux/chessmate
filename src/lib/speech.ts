@@ -1,14 +1,19 @@
-// Audio for the academy: neural Russian voices (Azure, via the `speech` edge
-// function) with a fallback to the device's own Russian voices; speech
+// Audio for the academy: neural Ukrainian voices (Azure, via the `speech` edge
+// function) with a fallback to the device's own Ukrainian voices; speech
 // recognition; and microphone recording as 16 kHz WAV for playback and
 // pronunciation scoring.
 import { callFunction } from "./api";
-import { plain, speakable } from "./russian";
+import { plain, speakable } from "./ukrainian";
 import type { Voice } from "./types";
 
-export type SpeechStatus = { configured: boolean; tts: boolean; assess: boolean };
+export type SpeechStatus = { configured: boolean; tts: boolean; assess: boolean; lang?: string };
 let status: SpeechStatus = { configured: false, tts: false, assess: false };
-export const setSpeechStatus = (s: SpeechStatus) => (status = s);
+/** Neural voices and scoring are only used once the server speaks Ukrainian (older deployments speak Ukrainian). */
+export const setSpeechStatus = (s: SpeechStatus) => {
+  const uk = s.lang === "uk-UA";
+  status = { ...s, tts: s.tts && uk, assess: s.assess && uk };
+  return status;
+};
 export const speechStatus = () => status;
 
 // ---------------------------------------------------------------- playback state
@@ -103,7 +108,7 @@ let voicesReady: Promise<SpeechSynthesisVoice[]> | null = null;
 function deviceVoices(): Promise<SpeechSynthesisVoice[]> {
   if (!("speechSynthesis" in window)) return Promise.resolve([]);
   voicesReady ??= new Promise((resolve) => {
-    const pick = () => window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith("ru"));
+    const pick = () => window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith("uk"));
     const now = pick();
     if (now.length) return resolve(now);
     const done = () => resolve(pick());
@@ -112,8 +117,8 @@ function deviceVoices(): Promise<SpeechSynthesisVoice[]> {
   });
   return voicesReady;
 }
-const MALE = /(dmitr|yuri|pavel|maxim|male|муж)/i;
-const RANKING = [/google/i, /online|natural|neural/i, /milena|svetlana|dariya|katya|irina/i];
+const MALE = /(ostap|male|чолов)/i;
+const RANKING = [/google/i, /online|natural|neural/i, /polina|lesya|lesia|natalia|ukrain/i];
 function bestDeviceVoice(list: SpeechSynthesisVoice[], voice: Voice) {
   const wantMale = voice === "male";
   const filtered = list.filter((v) => MALE.test(v.name) === wantMale);
@@ -140,7 +145,7 @@ export type SpeakOptions = {
 };
 
 /**
- * Speaks Russian text. `rate` is 1, 0.75 or 0.5 (playback speed); `userRate`
+ * Speaks Ukrainian text. `rate` is 1, 0.75 or 0.5 (playback speed); `userRate`
  * is the learner's preferred base speed from Settings. Resolves when the line
  * has finished or was stopped.
  */
@@ -226,7 +231,7 @@ export async function speak(text: string, o: SpeakOptions = {}): Promise<void> {
   await new Promise<void>((resolve) => {
     settle = resolve;
     const u = new SpeechSynthesisUtterance(speakable(clean));
-    u.lang = "ru-RU";
+    u.lang = "uk-UA";
     const v = bestDeviceVoice(list, voice);
     if (v) u.voice = v;
     u.rate = o.speed != null ? Math.max(0.1, Math.min(2, o.speed)) : Math.max(0.4, Math.min(1.3, rate * (o.userRate ?? 1)));
@@ -292,7 +297,7 @@ export function listen(onInterim?: (t: string) => void): Listening {
   const R = Recognizer();
   if (!R) throw new Error("Speech recognition isn't available in this browser. Try Chrome, Edge or Safari.");
   const r = new R();
-  r.lang = "ru-RU";
+  r.lang = "uk-UA";
   r.interimResults = true;
   r.maxAlternatives = 3;
   r.continuous = false;

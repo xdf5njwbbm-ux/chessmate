@@ -1,25 +1,31 @@
 // What did the player mean? Turns a typed or spoken answer into a Meaning:
 // mood, yes/no, questions (and which ones), topics, numbers, a name, likes…
-// Also: Latin-letter Russian ("privet, kak dela") → Cyrillic, and English detection.
+// Also: Latin-letter Ukrainian ("pryvit, yak spravy") → Cyrillic, and English detection.
 
 import type { Topic } from "./types.ts";
 
-export const low = (s: string) => s.toLowerCase().replace(/ё/g, "е").replace(/́/g, "");
-export const tokens = (s: string) => (low(s).match(/[\p{L}\p{N}-]+/gu) ?? []).map((w) => w.replace(/^-+|-+$/g, "")).filter(Boolean);
+/** Lower case, no stress marks, one kind of apostrophe (п’ять → п'ять). */
+export const low = (s: string) => s.toLowerCase().replace(/́/g, "").replace(/[’ʼ`]/g, "'");
+/** Words, keeping the apostrophe inside Ukrainian words (п'ять, сім'я). */
+export const tokens = (s: string) => (low(s).match(/[\p{L}\p{N}'-]+/gu) ?? []).map((w) => w.replace(/^['-]+|['-]+$/g, "")).filter(Boolean);
 
 // ---------------------------------------------------------------- script fixes
 
-const HOMO: Record<string, string> = { a: "а", e: "е", o: "о", p: "р", c: "с", x: "х", y: "у", k: "к", m: "м", t: "т", h: "н", b: "в", A: "А", E: "Е", O: "О", P: "Р", C: "С", X: "Х", K: "К", M: "М", T: "Т", H: "Н", B: "В" };
+const HOMO: Record<string, string> = { a: "а", e: "е", o: "о", p: "р", c: "с", x: "х", y: "у", k: "к", m: "м", t: "т", h: "н", b: "в", i: "і", "ï": "ї", A: "А", E: "Е", O: "О", P: "Р", C: "С", X: "Х", K: "К", M: "М", T: "Т", H: "Н", B: "В", I: "І", "Ï": "Ї" };
 
-/** Latin look-alike letters inside Cyrillic words (a phone keyboard slip) → Cyrillic. */
+/** Latin look-alike letters inside Cyrillic words (a phone keyboard slip, a Latin «i») → Cyrillic. */
 export function fixHomoglyphs(s: string): string {
-  return s.replace(/[\p{L}]+/gu, (w) => (/[а-яё]/i.test(w) && /[a-z]/i.test(w) ? [...w].map((c) => HOMO[c] ?? c).join("") : w));
+  return s.replace(/[\p{L}]+/gu, (w) => (/[а-яєіїґ]/i.test(w) && /[a-zï]/i.test(w) ? [...w].map((c) => HOMO[c] ?? c).join("") : w));
 }
 
-const MULTI: [string, string][] = [["shch", "щ"], ["sch", "щ"], ["zh", "ж"], ["kh", "х"], ["ch", "ч"], ["sh", "ш"], ["ts", "ц"], ["yo", "ё"], ["yu", "ю"], ["ya", "я"], ["ye", "е"], ["ju", "ю"], ["ja", "я"], ["jo", "ё"], ["''", "ъ"]];
-const ONE: Record<string, string> = { a: "а", b: "б", v: "в", g: "г", d: "д", e: "е", z: "з", i: "и", j: "й", k: "к", l: "л", m: "м", n: "н", o: "о", p: "п", r: "р", s: "с", t: "т", u: "у", f: "ф", h: "х", c: "к", w: "в", q: "к", "'": "ь" };
+// Ukrainian typed with Latin letters, close to the official romanization ("pryvit, yak spravy").
+const MULTI: [string, string][] = [
+  ["shch", "щ"], ["sch", "щ"], ["'ya", "'я"], ["'yu", "'ю"], ["'ye", "'є"], ["'yi", "'ї"], ["zh", "ж"], ["kh", "х"], ["ch", "ч"], ["sh", "ш"], ["ts", "ц"],
+  ["yu", "ю"], ["ya", "я"], ["ye", "є"], ["yi", "ї"], ["ju", "ю"], ["ja", "я"], ["je", "є"], ["ji", "ї"], ["ia", "я"], ["iu", "ю"], ["ie", "є"],
+];
+const ONE: Record<string, string> = { a: "а", b: "б", v: "в", g: "г", h: "г", d: "д", e: "е", z: "з", i: "і", j: "й", k: "к", l: "л", m: "м", n: "н", o: "о", p: "п", r: "р", s: "с", t: "т", u: "у", f: "ф", c: "ц", w: "в", q: "к", "'": "ь" };
 
-/** One Latin-letter word → its most likely Cyrillic spelling ("horosho" → "хорошо"). */
+/** One Latin-letter word → its most likely Cyrillic spelling ("dobre" → "добре", "pryvit" → "привіт"). */
 export function latinWord(w: string): string {
   const s = w.toLowerCase();
   let out = "";
@@ -31,7 +37,7 @@ export function latinWord(w: string): string {
       continue;
     }
     const ch = s[i];
-    if (ch === "y") out += /[aeiouy]/.test(s[i - 1] ?? "") ? "й" : "ы";
+    if (ch === "y") out += /[aeiouy]/.test(s[i - 1] ?? "") ? "й" : "и";
     else if (ch === "x") out += "кс";
     else out += ONE[ch] ?? ch;
     i++;
@@ -39,7 +45,7 @@ export function latinWord(w: string): string {
   return out;
 }
 
-/** Closest known word, if one is close enough (for translit, which loses ь, ы/и…). */
+/** Closest known word, if one is close enough (for translit, which loses ь, і/и…). */
 export function nearest(w: string, lex: Set<string>, min = 0.78): string | null {
   if (lex.has(w)) return w;
   let best: string | null = null;
@@ -68,11 +74,11 @@ export function sim(a: string, b: string): number {
 
 const EN_COMMON = new Set("i you he she it we they am is are was were be been the a an and or but to of in on at for with my your his her our their me him us them this that what how why who where when do does did not no yes yeah ok okay good great fine thanks thank hi hello hey well very so too also like love have has had go went going today work tired bad sorry please just really".split(" "));
 
-/** Latin text → Cyrillic when it's transliterated Russian; flags English. */
+/** Latin text → Cyrillic when it's transliterated Ukrainian; flags English. */
 export function script(text: string, lex: Set<string>): { text: string; translit: boolean; english: boolean } {
   const t = fixHomoglyphs(text.trim());
   const latin = t.match(/[a-z']+/gi) ?? [];
-  const cyr = t.match(/[а-яё]+/gi) ?? [];
+  const cyr = t.match(/[а-яєіїґ']+/gi) ?? [];
   if (!latin.length) return { text: t, translit: false, english: false };
   let ru = 0;
   let en = 0;
@@ -86,7 +92,7 @@ export function script(text: string, lex: Set<string>): { text: string; translit
       conv.set(w, k === low(c) ? c : k);
     } else en++;
   }
-  // mostly English words → English; otherwise it's Russian typed with Latin letters
+  // mostly English words → English; otherwise it's Ukrainian typed with Latin letters
   if (en > ru) return { text: t, translit: false, english: cyr.length < latin.length };
   const out = t.replace(/[a-z']+/gi, (w) => {
     const c = conv.get(w) ?? latinWord(w);
@@ -119,19 +125,19 @@ export type Meaning = {
 };
 
 const has = (n: string, re: RegExp) => re.test(n);
-/** A word that isn't negated right before ("не хорошо", "не очень хорошо"). */
+/** A word that isn't negated right before ("не добре", "не дуже добре"). */
 function positive(words: string[], set: RegExp): boolean {
-  return words.some((w, i) => set.test(w) && words[i - 1] !== "не" && !(words[i - 1] === "очень" && words[i - 2] === "не"));
+  return words.some((w, i) => set.test(w) && words[i - 1] !== "не" && !(words[i - 1] === "дуже" && words[i - 2] === "не"));
 }
 
-const GOOD = /^(хорошо|отлично|прекрасно|замечательно|супер|класс|классно|здорово|великолепно|чудесно|шикарно|неплохо|ок|окей|окэй|отл|потрясающе|прекрасный|отличный|хороший|замечательный|бодрый|бодрая|счастлив|счастлива|весело|радостно|кайф|огонь)$/;
-const BAD = /^(плохо|ужасно|грустно|печально|тяжело|фигово|хреново|паршиво|отстой|скучно|одиноко|расстроен|расстроена|нервничаю|переживаю|стресс|грустный|грустная|хуже|кошмар)$/;
-const OK = /^(нормально|норм|ничего|потихоньку|помаленьку|средне|терпимо|сойдет|сойдёт|обычно)$/;
+const GOOD = /^(добре|чудово|прекрасно|чудесно|пречудово|супер|клас|класно|відмінно|шикарно|непогано|ок|окей|потрясно|прекрасний|чудовий|хороший|гарний|гарно|бадьорий|бадьора|щасливий|щаслива|весело|радісно|кайф|вогонь|круто|файно)$/;
+const BAD = /^(погано|жахливо|сумно|печально|важко|кепсько|паршиво|відстій|нудно|самотньо|засмучений|засмучена|нервую|переживаю|стрес|сумний|сумна|гірше|кошмар|жах)$/;
+const OK = /^(нормально|норм|нічого|потихеньку|помаленьку|середньо|терпимо|звичайно)$/;
 
 const NUMW: Record<string, number> = {
-  ноль: 0, один: 1, одна: 1, одно: 1, два: 2, две: 2, три: 3, четыре: 4, пять: 5, шесть: 6, семь: 7, восемь: 8, девять: 9, десять: 10,
-  одиннадцать: 11, двенадцать: 12, тринадцать: 13, четырнадцать: 14, пятнадцать: 15, шестнадцать: 16, семнадцать: 17, восемнадцать: 18, девятнадцать: 19,
-  двадцать: 20, тридцать: 30, сорок: 40, пятьдесят: 50, шестьдесят: 60, семьдесят: 70, восемьдесят: 80, девяносто: 90, сто: 100, полтора: 1.5,
+  нуль: 0, один: 1, одна: 1, одне: 1, два: 2, дві: 2, три: 3, чотири: 4, "п'ять": 5, шість: 6, сім: 7, вісім: 8, "дев'ять": 9, десять: 10,
+  одинадцять: 11, дванадцять: 12, тринадцять: 13, чотирнадцять: 14, "п'ятнадцять": 15, шістнадцять: 16, сімнадцять: 17, вісімнадцять: 18, "дев'ятнадцять": 19,
+  двадцять: 20, тридцять: 30, сорок: 40, "п'ятдесят": 50, шістдесят: 60, сімдесят: 70, вісімдесят: 80, "дев'яносто": 90, сто: 100, півтора: 1.5,
 };
 
 export function numbers(words: string[]): number[] {
@@ -148,67 +154,72 @@ export function numbers(words: string[]): number[] {
   return out;
 }
 
-const NOT_Q = /^(как обычно|как всегда|как-то|что-то|где-то|когда-то|кто-то|как раз|как будто|как сказать)/;
-const QW = /^(как|что|где|когда|почему|зачем|кто|сколько|какой|какая|какое|какие|чем|откуда|куда|чей|чья|чье|правда|серьезно|можно|хочешь|хотите|любишь|любите|ты|вы|у)$/;
-const YOU = /^(ты|вы|тебя|вас|тебе|вам|твой|твоя|твое|твои|ваш|ваша|ваше|ваши|у|сам|сама|себя|тобой|вами|прошел|прошла|дела|любишь|любите|хочешь|хотите|часто|сейчас|любимый|любимая|любимое|давно|когда|там|еще)$/;
+// Word edges for Cyrillic (\b only knows ASCII letters).
+const E = "(?![\\p{L}'])";
+const re = (src: string) => new RegExp(src.replace(/\\E/g, E), "u");
+
+const NOT_Q = /^(як завжди|як звичайно|якось|щось|десь|колись|хтось|якраз|ніби|як сказати)/;
+const QW = /^(як|що|де|коли|чому|навіщо|хто|скільки|який|яка|яке|які|чим|звідки|куди|чий|чия|чиє|правда|серйозно|можна|хочеш|хочете|любиш|любите|ти|ви|у|в|чи)$/;
+const YOU = /^(ти|ви|тебе|вас|тобі|вам|твій|твоя|твоє|твої|ваш|ваша|ваше|ваші|у|в|сам|сама|себе|тобою|вами|минув|минула|справи|любиш|любите|хочеш|хочете|часто|зараз|улюблений|улюблена|улюблене|давно|коли|там|ще)$/;
 
 /** Questions the player can ask a partner, and the answer key each one gets. */
 const ASKS: [string, RegExp][] = [
-  ["myname", /как (тебя|вас) зовут|как твое имя|как ваше имя|как (тебя|вас) называют/],
-  ["age", /сколько (тебе|вам) лет/],
-  ["from", /откуда (ты|вы)|(ты|вы) откуда/],
-  ["live", /где (ты|вы) (живешь|живете)|(ты|вы) где живешь/],
-  ["job", /кем (ты|вы) работаешь|кем (ты|вы) работаете|где (ты|вы) работаешь|где (ты|вы) работаете|чем (ты|вы) занимаешься|чем (ты|вы) занимаетесь|какая у (тебя|вас) работа|(ты|вы) работаешь|(ты|вы) работаете/],
-  ["feel", /как (ты|вы) себя чувству/],
-  ["day", /что (ты|вы) (сегодня )?(делал|делала|делали)|чем (ты|вы) (сегодня )?(занимался|занималась|занимались)|как (прошел|прошла) (твой|ваш|у тебя|у вас) (день|неделя)|как (твой|ваш) день|как день/],
-  ["new", /что нового|что у (тебя|вас) нового/],
-  ["weekend", /(планы|что (ты|вы) (будешь|будете) делать|куда (ты|вы) (пойдешь|пойдете)|чем (займешься|займетесь)).*(выходн|вечер|завтра|сегодня)|на выходных|какие (у тебя |у вас )?планы/],
-  ["hobby", /хобби|что (ты|вы) (любишь|любите) делать|чем (ты|вы) (увлекаешься|увлекаетесь)|свободное время/],
-  ["chess", /шахмат|(ты|вы) (часто )?играешь|давно играешь|любимый дебют/],
-  ["family", /семь|брат|сестр|родител|дети|детей|мама|папа/],
-  ["food", /любимая еда|(любишь|любите) (есть|готовить)|какая кухня|что (ты|вы) (ешь|ел|ела)|готовишь/],
-  ["film", /фильм|сериал|кино/],
-  ["music", /музык|песн|слушаешь/],
-  ["pets", /собак|кошк|кот\b|животн|питом/],
-  ["travel", /путешеств|(ты|вы) (был|была|были) в|ездил|ездила|в отпуск|где (ты|вы) (был|была|бывал)/],
-  ["love", /у (тебя|вас) есть (парень|девушка|муж|жена)|(ты|вы) (женат|замужем)/],
-  ["sport", /спорт|спортзал|трениру|бегаешь|в зал/],
-  ["work_how", /как (на|у тебя на|у вас на) работе|как работа/],
-  ["hay", /как (у )?(тебя|вас) дела|как дела у (тебя|вас)|как твои дела|как ваши дела|как (ты|вы)\b(?! себя)|^а (у )?(тебя|вас)\b|^а (ты|вы)\b|как сам\b|как сама\b|как жизнь|как настроение|у (тебя|вас) как/],
+  ["myname", re("як (тебе|вас) (звати|звуть)|як твоє ім'я|як ваше ім'я")],
+  ["age", re("скільки (тобі|вам) років")],
+  ["from", re("звідки (ти|ви)\\E|(ти|ви) звідки")],
+  ["live", re("де (ти|ви) (живеш|живете)|(ти|ви) де (живеш|живете)")],
+  ["job", re("ким (ти|ви) (працюєш|працюєте)|де (ти|ви) (працюєш|працюєте)|чим (ти|ви) (займаєшся|займаєтеся|займаєтесь)|яка (у|в) (тебе|вас) робота|(ти|ви) (працюєш|працюєте)")],
+  ["feel", re("як (ти|ви) (себе )?почува")],
+  ["day", re("що (ти|ви) (сьогодні )?(робив|робила|робили)|чим (ти|ви) (сьогодні )?(займався|займалася|займалися)|як (минув|минула|пройшов|пройшла) (твій|ваш|твоя|ваша|у тебе|у вас|в тебе|в вас) (день|тиждень)|як (твій|ваш) день|як день")],
+  ["new", re("що нового|що (у|в) (тебе|вас) нового")],
+  ["weekend", re("(плани|що (ти|ви) (будеш|будете) робити|куди (ти|ви) (підеш|підете)|чим (займешся|займетеся)).*(вихідн|вечір|вечора|завтра|сьогодні)|на вихідних|які (у тебе |в тебе |у вас )?плани")],
+  ["hobby", re("хобі|що (ти|ви) (любиш|любите) робити|чим (ти|ви) (захоплюєшся|захоплюєтеся|захоплюєтесь)|вільн(ий|ого) час")],
+  ["chess", re("шах[иіа]|шахмат|(ти|ви) (часто )?(граєш|граєте)|давно (граєш|граєте)|улюблений дебют")],
+  ["family", re("сім'|родин|брат|сестр|батьк|діти|дітей|мама|тато")],
+  ["food", re("улюблена їжа|(любиш|любите) (їсти|готувати)|яка кухня|що (ти|ви) (їси|їсте|їв|їла)|готуєш")],
+  ["film", re("фільм|серіал|кіно")],
+  ["music", re("музик|пісн|слухаєш")],
+  ["pets", re("собак|кішк|кіт\\E|кота|тварин|улюбленц")],
+  ["travel", re("подорож|(ти|ви) (був|була|були) (в|у)\\E|їздив|їздила|у відпустк|в відпустк|де (ти|ви) (був|була|бував|бувала)")],
+  ["love", re("(у|в) (тебе|вас) є (хлопець|дівчина|чоловік|дружина)|(ти|ви) (одружений|одружена|заміжня|неодружений)")],
+  ["sport", re("спорт|спортзал|тренуєш|тренуван|бігаєш|(в|у) зал\\E")],
+  ["work_how", re("як (на|у тебе на|в тебе на|у вас на) роботі|як робота")],
+  ["hay", re("як (у |в )?(тебе|вас) справи|як справи (у|в) (тебе|вас)|як твої справи|як ваші справи|як (ти|ви)\\E(?! (себе|почува))|^а (у |в )?(тебе|вас)\\E|^а (ти|ви)\\E|як сам\\E|як сама\\E|як життя|як настрій|(у|в) (тебе|вас) як|як ся маєш|як ся маєте")],
 ];
 
 export function understand(text: string, topics: Record<string, Topic>, lex: Set<string>): Meaning {
   const sc = script(text, lex);
   const t = sc.text;
-  const norm = low(t).replace(/[^\p{L}\p{N}\s?-]/gu, " ").replace(/\s+/g, " ").trim();
+  const norm = low(t).replace(/[^\p{L}\p{N}\s?'-]/gu, " ").replace(/\s+/g, " ").trim();
   const words = tokens(t);
   const first = words[0] ?? "";
   const plainNorm = norm.replace(/\?/g, "").trim();
 
   // what they asked the partner — only when it's a question (a topic word alone isn't)
-  const qish = t.includes("?") || QW.test(first) || /^а\s/.test(plainNorm) || words.includes("ли");
+  const qish = t.includes("?") || QW.test(first) || /^а\s/.test(plainNorm) || words.includes("чи");
   const asks: string[] = [];
-  for (const [k, re] of ASKS) if ((k === "hay" || qish) && re.test(plainNorm)) asks.push(k);
-  const askback = asks.includes("hay") || /(^|\s)а (у )?(тебя|вас)( как)?\s*\??$/.test(norm) || /(^|\s)а (ты|вы)( как)?\s*\??$/.test(norm);
+  for (const [k, rx] of ASKS) if ((k === "hay" || qish) && rx.test(plainNorm)) asks.push(k);
+  const askback = asks.includes("hay") || /(^|\s)а (у |в )?(тебе|вас)( як)?\s*\??$/.test(norm) || /(^|\s)а (ти|ви)( як)?\s*\??$/.test(norm);
   if (askback && !asks.includes("hay")) asks.push("hay");
-  const q = t.includes("?") || askback || asks.length > 0 || (QW.test(first) && YOU.test(words[1] ?? "") && !NOT_Q.test(plainNorm)) || words.includes("ли");
+  const q = t.includes("?") || askback || asks.length > 0 || (QW.test(first) && YOU.test(words[1] ?? "") && !NOT_Q.test(plainNorm)) || words.includes("чи");
 
-  const tired = has(norm, /устал|уставш|вымотал|вымотан|выжат|сонн|не выспал|хочу спать|без сил|нет сил/);
-  const sick = has(norm, /болею|заболел|болит|простуд|температур|кашля|кашель|грипп|плохо себя чувству|приболел/);
-  const busy = has(norm, /занят|много работы|много дел|завал|некогда|нет времени|загружен|работы много|дел много/);
-  const negOK = /не очень|так себе|бывало (и )?лучше|бывает (и )?лучше|могло быть лучше|не очень хорошо|не хорошо|не супер|не здорово|не отлично/.test(norm);
-  const good = !negOK && (positive(words, GOOD) || /все (хорошо|отлично|супер|ок|в порядке|прекрасно|замечательно)|в порядке|лучше всех|намного лучше|гораздо лучше|не жалуюсь|не могу жаловаться|не плохо/.test(norm));
-  const bad = !good && (negOK || positive(words, BAD) || tired || sick || /не очень|не супер/.test(norm));
-  const ok = !good && !bad && (positive(words, OK) || /как обычно|как всегда|по-старому|по старому|так себе|ничего особенного|жить можно|потихоньку|нормально/.test(norm));
+  const tired = has(norm, /втомив|втомил|втомлен|вимотав|вимотал|виснажен|сонн|не виспав|не виспал|хочу спати|без сил|нема сил|немає сил/);
+  const sick = has(norm, /хворію|захворів|захворіла|болить|застуд|температур|кашля|кашель|грип|погано почуваюся|погано себе почуваю|приболів|приболіла/);
+  const busy = has(norm, /зайнят|багато роботи|багато справ|завал|немає часу|нема часу|завантажен|роботи багато|справ багато/);
+  const negOK = /не дуже|так собі|бувало (й |і )?краще|буває (й |і )?краще|могло бути краще|не дуже добре|не добре|не супер|не чудово/.test(norm);
+  const good = !negOK && (positive(words, GOOD) || /(все|усе) (добре|чудово|супер|ок|гаразд|прекрасно|класно)|гаразд|(в|у) порядку|краще за всіх|набагато краще|значно краще|не скаржуся|не можу скаржитися|не погано/.test(norm));
+  const bad = !good && (negOK || positive(words, BAD) || tired || sick || /не дуже|не супер/.test(norm));
+  const ok = !good && !bad && (positive(words, OK) || /як завжди|як звичайно|по-старому|по старому|так собі|нічого особливого|жити можна|потихеньку|нормально/.test(norm));
 
-  const yes = /^(да|ага|угу|конечно|естественно|разумеется|точно|обязательно|давай|давайте|пожалуй|еще бы|ещё бы|с удовольствием|yes|конечно же|именно|безусловно|бывает|иногда)$/.test(first) || /^да\b/.test(norm) || words.slice(0, 4).some((w) => w === "да" || w === "конечно");
-  const no = /^(нет|неа|не-а|никогда|вряд|ни разу|нисколько|совсем нет)$/.test(first) || /^нет\b/.test(norm);
-  const dontknow = /не знаю|без понятия|сложно сказать|трудно сказать|понятия не имею|не уверен|хз|не помню/.test(norm);
-  const dislike = /не (очень )?(люблю|нравится|нравятся|любил|любила)|ненавижу|терпеть не могу|не фанат|не мое|не моё|не особо/.test(norm);
-  const like = !dislike && /(люблю|нравится|нравятся|обожаю|кайфую|фанат|в восторге|любил|любила|увлекаюсь|любимый|любимая|любимое)/.test(norm);
-  const disagree = /не (совсем )?согласен|не (совсем )?согласна|не думаю|не совсем|по-моему нет|по-моему, нет|я так не думаю|наоборот|не уверен|не уверена|не прав|не права|сомневаюсь/.test(norm);
-  const agree = !disagree && /согласен|согласна|ты прав|ты права|вы правы|точно|верно|именно|так и есть|абсолютно|полностью|соглашусь|правда/.test(norm);
-  const thanks = /спасибо|благодарю|спс|благодарен|благодарна/.test(norm);
+  const yes = (/^(так|ага|угу|звичайно|звісно|аякже|точно|обов'язково|давай|давайте|мабуть|авжеж|безумовно|буває|іноді|часом|yes)$/.test(first) && !/^так (собі|само|от)/.test(norm))
+    || /^(ще б пак|із задоволенням|з задоволенням|саме так)/.test(norm) || words.slice(0, 4).some((w) => w === "звичайно" || w === "звісно");
+  const no = /^(ні|неа|ніколи|навряд|нема|немає)$/.test(first) || /^(жодного разу|зовсім ні|ні-ні)/.test(norm);
+  const dontknow = /не знаю|без поняття|складно сказати|важко сказати|гадки не маю|не впевнений|не впевнена|хз|не пам'ятаю/.test(norm);
+  const dislike = /не (дуже )?(люблю|подобається|подобаються|любив|любила)|ненавиджу|терпіти не можу|не фанат|не моє|не особливо/.test(norm);
+  const like = !dislike && /(люблю|подобається|подобаються|обожнюю|кайфую|фанат|(у|в) захваті|любив|любила|захоплююся|захоплююсь|улюблений|улюблена|улюблене)/.test(norm);
+  const disagree = /не (зовсім )?згоден|не (зовсім )?згодна|не думаю|не зовсім|по-моєму,? ні|я так не думаю|навпаки|не впевнений|не впевнена|не правий|не права|сумніваюся|сумніваюсь/.test(norm);
+  const agree = !disagree && /згоден|згодна|ти правий|ти права|ви праві|точно|вірно|саме так|так і є|абсолютно|повністю|погоджуюся|погоджуюсь|правда/.test(norm);
+  const thanks = /дякую|дякуємо|спасибі|вдячний|вдячна|сенкс/.test(norm);
   const nums = numbers(words);
 
   const found: string[] = [];
@@ -217,10 +228,10 @@ export function understand(text: string, topics: Record<string, Topic>, lex: Set
   }
 
   let name: string | undefined;
-  const nm = t.match(/меня зовут\s+([А-ЯЁA-Z]?[а-яёa-z-]{2,})/i) ?? t.match(/(?:мо[её]|мое) имя\s*[-—:]?\s*([А-ЯЁ][а-яё-]{2,})/i) ?? t.match(/(?:^|[\s,.!])я\s*[-—]?\s*([А-ЯЁ][а-яё-]{2,})(?:[\s,.!]|$)/);
+  const nm = t.match(/мене (?:звати|звуть)\s+([А-ЯЄІЇҐA-Z]?[а-яєіїґa-z'’-]{2,})/iu) ?? t.match(/моє ім['’]я\s*[-—:]?\s*([А-ЯЄІЇҐ][а-яєіїґ'’-]{2,})/iu) ?? t.match(/(?:^|[\s,.!])я\s*[-—]?\s*([А-ЯЄІЇҐ][а-яєіїґ'’-]{2,})(?:[\s,.!]|$)/u);
   if (nm) {
     const cand = nm[1];
-    if (!lex.has(low(cand)) || /меня зовут|имя/i.test(nm[0])) name = cand[0].toUpperCase() + cand.slice(1).toLowerCase();
+    if (!lex.has(low(cand)) || /мене (звати|звуть)|ім['’]я/i.test(nm[0])) name = cand[0].toUpperCase() + cand.slice(1).toLowerCase();
   }
 
   return {

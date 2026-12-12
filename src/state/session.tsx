@@ -87,8 +87,7 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     refreshEntitlements();
     callFunction<SpeechStatus>("speech", { action: "status" })
       .then((s) => {
-        setSpeechStatus(s);
-        setSpeech(s);
+        setSpeech(setSpeechStatus(s));
       })
       .catch(() => {});
     callFunction<{ ai: boolean }>("tutor", { action: "status" })
@@ -140,7 +139,7 @@ export function useSession() {
   return c;
 }
 
-/** Whether this account learns Russian. Chess-only accounts (false) never see Russian. */
+/** Whether this account learns Ukrainian. Chess-only accounts (false) never see Ukrainian. */
 export function useLearner(): boolean {
   const { profile } = useSession();
   return profile?.learn_russian !== false;

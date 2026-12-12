@@ -72,7 +72,7 @@ export default function Welcome() {
         .single();
       if (error) throw new Error(/duplicate|unique/i.test(error.message) ? "That username was just taken. Pick another one." : error.message);
       setProfile(data as Profile);
-      toast(goal === "chess" ? { title: `Welcome, ${name.trim()}!`, tone: "success" } : { title: `Добро пожаловать, ${name.trim()}!`, body: "Welcome to the academy.", tone: "success" });
+      toast(goal === "chess" ? { title: `Welcome, ${name.trim()}!`, tone: "success" } : { title: `Ласкаво просимо, ${name.trim()}!`, body: "Welcome to the academy.", tone: "success" });
       navigate(next, { replace: true });
     } catch (e) {
       toast({ title: (e as Error).message, tone: "error" });
@@ -136,20 +136,20 @@ export default function Welcome() {
         {step === "goal" && (
           <>
             <h1 className="font-display text-3xl font-semibold">What would you like to do here?</h1>
-            <p className="mt-2 text-mist">{invited ? "You don't need to learn Russian to play with your friend." : "You can change this any time in Settings."}</p>
+            <p className="mt-2 text-mist">{invited ? "You don't need to learn Ukrainian to play with your friend." : "You can change this any time in Settings."}</p>
             <div className="mt-6 grid gap-3">
               <button onClick={() => setGoal("chess")} className={`flex items-center gap-4 rounded-2xl border p-5 text-left transition-colors ${goal === "chess" ? "border-accent bg-accent/10" : "border-white/10 hover:border-white/20"}`}>
                 <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-white/[0.06]"><Swords className="size-6 text-accent" /></span>
                 <span>
                   <span className="block text-lg font-semibold">Just play chess</span>
-                  <span className="block text-sm text-mist">A regular chess account. No Russian lessons, no Russian during games.</span>
+                  <span className="block text-sm text-mist">A regular chess account. No Ukrainian lessons, no Ukrainian during games.</span>
                 </span>
               </button>
               <button onClick={() => setGoal("learn")} className={`flex items-center gap-4 rounded-2xl border p-5 text-left transition-colors ${goal === "learn" ? "border-accent bg-accent/10" : "border-white/10 hover:border-white/20"}`}>
                 <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-white/[0.06]"><BookOpen className="size-6 text-accent" /></span>
                 <span>
-                  <span className="block text-lg font-semibold">Play chess and learn Russian</span>
-                  <span className="block text-sm text-mist">Lessons from A1 to B2, and a little Russian with every move.</span>
+                  <span className="block text-lg font-semibold">Play chess and learn Ukrainian</span>
+                  <span className="block text-sm text-mist">Lessons from A1 to B2, and a little Ukrainian with every move.</span>
                 </span>
               </button>
             </div>
@@ -159,8 +159,8 @@ export default function Welcome() {
 
         {step === "russian" && (
           <>
-            <h1 className="font-display text-3xl font-semibold">How much Russian do you know?</h1>
-            <p className="mt-2 text-mist">This sets your lessons and the Russian you'll see during games. You can change it any time.</p>
+            <h1 className="font-display text-3xl font-semibold">How much Ukrainian do you know?</h1>
+            <p className="mt-2 text-mist">This sets your lessons and the Ukrainian you'll see during games. You can change it any time.</p>
             {placed && (
               <div className="mt-6 rounded-2xl border border-accent/30 bg-accent/10 p-4 text-sm">
                 Placement result: <b>{placed.score}/{placed.total}</b> — we recommend starting at <b>{placed.level}</b>.
@@ -187,10 +187,10 @@ export default function Welcome() {
           <>
             <h1 className="font-display text-3xl font-semibold">Masculine or feminine forms?</h1>
             <p className="mt-2 text-mist">
-              In Russian, some words about yourself change: a man says <span className="ru text-fog">«я сделал»</span>, a woman says <span className="ru text-fog">«я сделала»</span>. Which forms should we teach you to use? You'll always be able to see both.
+              In Ukrainian, some words about yourself change: a man says <span className="ru text-fog">«я зробив»</span>, a woman says <span className="ru text-fog">«я зробила»</span>. Which forms should we teach you to use? You'll always be able to see both.
             </p>
             <div className="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-2">
-              {([["m", "Masculine", "я сделал · я рад · я устал"], ["f", "Feminine", "я сделала · я рада · я устала"]] as const).map(([v, l, ex]) => (
+              {([["m", "Masculine", "я зробив · я радий · я втомився"], ["f", "Feminine", "я зробила · я рада · я втомилася"]] as const).map(([v, l, ex]) => (
                 <button key={v} onClick={() => setForms(v)} className={`rounded-2xl border p-5 text-left transition-colors ${forms === v ? "border-accent bg-accent/10" : "border-white/10 hover:border-white/20"}`}>
                   <div className="font-semibold">{l}</div>
                   <div className="ru mt-1 text-lg text-mist">{ex}</div>
@@ -217,8 +217,8 @@ export default function Welcome() {
 
         {step === "style" && (
           <>
-            <h1 className="font-display text-3xl font-semibold">How much Russian per move?</h1>
-            <p className="mt-2 text-mist">During games, a panel next to the board teaches you Russian for each move. Learning should never make chess frustrating — pick a pace.</p>
+            <h1 className="font-display text-3xl font-semibold">How much Ukrainian per move?</h1>
+            <p className="mt-2 text-mist">During games, a panel next to the board teaches you Ukrainian for each move. Learning should never make chess frustrating — pick a pace.</p>
             <div className="mt-6 grid gap-2">
               {INTENSITY.map((x) => (
                 <button key={x.v} onClick={() => setIntensity(x.v)} className={`rounded-2xl border p-4 text-left transition-colors ${intensity === x.v ? "border-accent bg-accent/10" : "border-white/10 hover:border-white/20"}`}>
@@ -228,7 +228,7 @@ export default function Welcome() {
               ))}
             </div>
             <div className="card mt-5 px-4">
-              <Toggle checked={translitOn} onChange={setTranslitOn} label="Show transliteration" hint="Latin letters under Russian text — e.g. «Привет» → Privet." />
+              <Toggle checked={translitOn} onChange={setTranslitOn} label="Show transliteration" hint="Latin letters under Ukrainian text — e.g. «Привіт» → Pryvit." />
             </div>
           </>
         )}

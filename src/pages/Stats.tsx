@@ -19,10 +19,10 @@ export default function Stats() {
     <div>
       <PageHeader
         title="My Progress"
-        subtitle={learner ? "Your chess rating and your Russian progress are tracked separately — they're never combined." : "Your ratings, results and games."}
-        right={learner ? <Segmented value={tab} onChange={setTab} options={[{ v: "chess", l: "Chess" }, { v: "russian", l: "Russian" }]} /> : undefined}
+        subtitle={learner ? "Your chess rating and your Ukrainian progress are tracked separately — they're never combined." : "Your ratings, results and games."}
+        right={learner ? <Segmented value={tab} onChange={setTab} options={[{ v: "chess", l: "Chess" }, { v: "russian", l: "Ukrainian" }]} /> : undefined}
       />
-      {tab === "chess" || !learner ? <ChessTab /> : <RussianTab />}
+      {tab === "chess" || !learner ? <ChessTab /> : <UkrainianTab />}
     </div>
   );
 }
@@ -178,7 +178,7 @@ function ChessTab() {
   );
 }
 
-function RussianTab() {
+function UkrainianTab() {
   const [d, setD] = useState<Dashboard | null>(null);
   const [c, setC] = useState<Curriculum | null>(null);
   useEffect(() => {

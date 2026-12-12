@@ -47,7 +47,7 @@ export default function Play({ mode }: { mode: "solo" | "friend" }) {
   const [tc, setTc] = useState<string>(() => pref("onlineTc", "rapid15_10"));
   const [rated, setRated] = useState<boolean>(() => pref("onlineRated", true));
   const [ruChatPref, setRuChat] = useState<boolean>(() => profile?.russian_chat ?? false);
-  const ruChat = learner && ruChatPref; // chess-only accounts never ask for Russian-only chat
+  const ruChat = learner && ruChatPref; // chess-only accounts never ask for Ukrainian-only chat
   const [seeking, setSeeking] = useState<null | { waited: number; window: number; searching: number }>(null);
   const [friend, setFriend] = useState(false);
   const [botBlind, setBotBlind] = useState<boolean>(() => pref("botBlind", false));
@@ -124,7 +124,7 @@ export default function Play({ mode }: { mode: "solo" | "friend" }) {
             <div className="grid size-10 place-items-center rounded-xl bg-white/[0.06]"><Bot className="size-5 text-accent" /></div>
             <div>
               <div className="font-display text-xl font-semibold">Play Stockfish</div>
-              <div className="text-sm text-mist">Unrated practice · undo allowed{learner ? " · Russian on every move" : ""}</div>
+              <div className="text-sm text-mist">Unrated practice · undo allowed{learner ? " · Ukrainian on every move" : ""}</div>
             </div>
           </div>
           <div className="mt-6">
@@ -143,7 +143,7 @@ export default function Play({ mode }: { mode: "solo" | "friend" }) {
           </div>
           <div className="mt-3 divide-y divide-white/[0.06]">
             <Toggle checked={botBlind} onChange={setBotBlind} label={<span className="inline-flex items-center gap-1.5"><EyeOff className="size-4 text-gold" /> Blindfold</span>}
-              hint={learner ? "Pieces are invisible. Play from memory with spoken Russian announcements. Reveal the board any time." : "Pieces are invisible. Play from memory with spoken announcements. Reveal the board any time."} />
+              hint={learner ? "Pieces are invisible. Play from memory with spoken Ukrainian announcements. Reveal the board any time." : "Pieces are invisible. Play from memory with spoken announcements. Reveal the board any time."} />
           </div>
           {botBlind && (
             <div className="mt-2">
@@ -184,7 +184,7 @@ export default function Play({ mode }: { mode: "solo" | "friend" }) {
               <div className="mt-3 divide-y divide-white/[0.06]">
                 <Toggle checked={rated} onChange={setRated} label="Rated" hint={blind ? "Counts toward your separate blindfold rating (5 placement games first)." : "Counts toward your Elo. New players play 5 placement games first."} />
                 <Toggle checked={blind} onChange={setBlind} label={<span className="inline-flex items-center gap-1.5"><EyeOff className="size-4 text-gold" /> Blindfold</span>} hint="Both players' pieces are hidden. Matched only with other blindfold players." />
-                {learner && <Toggle checked={ruChat} onChange={setRuChat} label="Russian-only chat" hint="Used when both players turn it on. Suggested phrases help you." />}
+                {learner && <Toggle checked={ruChat} onChange={setRuChat} label="Ukrainian-only chat" hint="Used when both players turn it on. Suggested phrases help you." />}
               </div>
               <div className="mt-4 flex flex-wrap justify-end gap-2">
                 <Button onClick={() => setSeeking({ waited: 0, window: 150, searching: 1 })}><Search className="size-4" /> Find opponent</Button>
@@ -228,8 +228,8 @@ export default function Play({ mode }: { mode: "solo" | "friend" }) {
           </div>
           <ul className="mt-4 grid gap-2 text-sm text-fog">
             <li className="flex gap-2"><span className="text-accent">✓</span> You share one board and one game.</li>
-            <li className="flex gap-2"><span className="text-accent">✓</span> Each of you keeps your own settings{learner ? " — you get Russian with every move, your friend can play plain chess." : "."}</li>
-            <li className="flex gap-2"><span className="text-accent">✓</span> Your friend never has to learn Russian: new players can sign up as “Just play chess”.</li>
+            <li className="flex gap-2"><span className="text-accent">✓</span> Each of you keeps your own settings{learner ? " — you get Ukrainian with every move, your friend can play plain chess." : "."}</li>
+            <li className="flex gap-2"><span className="text-accent">✓</span> Your friend never has to learn Ukrainian: new players can sign up as “Just play chess”.</li>
           </ul>
           <Button size="lg" className="mt-5 w-full" onClick={() => setFriend(true)}><Link2 className="size-5" /> Invite a friend</Button>
         </div>
@@ -294,7 +294,7 @@ function ChallengeRow({ c, incoming, onDone }: { c: ChallengeItem; incoming?: bo
           <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-mist">
             <span className="tag">{tcLabel(c.time_control)}</span>
             <span className={`tag ${c.rated ? "!bg-accent/10 !text-accent-soft" : ""}`}>{c.rated ? "Rated" : "Casual"}</span>
-            {c.russian_chat && <span className="tag">RU chat</span>}
+            {c.russian_chat && <span className="tag">UA chat</span>}
             {c.blindfold && <span className="tag !text-gold">Blindfold</span>}
             {c.user && <RatingBadge rating={c.user.rating} status={c.user.rating_status} />}
             <span>{ago(c.created_at)}</span>
@@ -399,14 +399,14 @@ function FriendSheet({ open, onClose, defaults, onSent }: { open: boolean; onClo
       {link ? (
         <div>
           <p className="text-mist">Send this link to a friend. The game starts as soon as they open it and accept. It's valid for 24 hours.</p>
-          <p className="mt-2 text-sm text-mist">New to the app? They sign up in a minute and can choose <b className="text-fog">Just play chess</b> — no Russian for them.</p>
+          <p className="mt-2 text-sm text-mist">New to the app? They sign up in a minute and can choose <b className="text-fog">Just play chess</b> — no Ukrainian for them.</p>
           <div className="mt-4 flex gap-2">
             <input readOnly className="field font-mono text-sm" value={link} onFocus={(e) => e.target.select()} />
             <Button onClick={() => navigator.clipboard?.writeText(link).then(() => toast({ title: "Copied" }))} aria-label="Copy link"><Copy className="size-4" /></Button>
             {"share" in navigator && <Button variant="secondary" onClick={() => navigator.share({ title: "Play chess with me", text: "Let's play chess!", url: link }).catch(() => {})}><Send className="size-4" /> Share</Button>}
           </div>
           {"share" in navigator && (
-            <Button variant="secondary" className="mt-3 w-full" onClick={() => navigator.share({ title: "Play chess with me", text: "Let's play a game on Russian Chess Academy!", url: link }).catch(() => {})}>
+            <Button variant="secondary" className="mt-3 w-full" onClick={() => navigator.share({ title: "Play chess with me", text: "Let's play a game on Ukrainian Chess Academy!", url: link }).catch(() => {})}>
               <Send className="size-4" /> Share
             </Button>
           )}
@@ -433,7 +433,7 @@ function FriendSheet({ open, onClose, defaults, onSent }: { open: boolean; onClo
           </div>
           <div className="mt-2 divide-y divide-white/[0.06]">
             <Toggle checked={rated} onChange={setRated} label="Rated" />
-            {learner && <Toggle checked={ruChat} onChange={setRuChat} label="Russian-only chat" />}
+            {learner && <Toggle checked={ruChat} onChange={setRuChat} label="Ukrainian-only chat" />}
             <Toggle checked={blind} onChange={setBlind} label="Blindfold" hint="Pieces hidden for both players. Rated blindfold games use the blindfold rating." />
           </div>
           <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">

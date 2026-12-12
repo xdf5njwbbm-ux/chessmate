@@ -90,7 +90,7 @@ export function TestRunner({ testId, onDone }: { testId: string; onDone: (r: Tes
               onClick={() => setAnswers({ ...answers, [item.id]: k })}
               className={`rounded-xl border px-4 py-3 text-left transition-colors ${chosen === k ? "border-accent bg-accent/10" : "border-white/10 bg-white/[0.02] hover:border-white/20"}`}
             >
-              <span className={/[а-яё]/i.test(o) ? "ru text-lg" : ""}>{o}</span>
+              <span className={/[а-яєіїґ]/i.test(o) ? "ru text-lg" : ""}>{o}</span>
             </button>
           ))}
         </div>

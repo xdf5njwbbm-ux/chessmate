@@ -10,9 +10,9 @@ import { useGameStory, type StoryLine } from "../lib/gameStory";
 import { CHAT_PHRASES, describeMove, type MoveCard } from "../lib/movePhrases";
 import type { Game, GameMessage, Level, Mini } from "../lib/types";
 
-/** Quick chat for chess-only players (learners get the Russian phrases for their level). */
+/** Quick chat for chess-only players (learners get the Ukrainian phrases for their level). */
 const EN_CHAT = ["Hi! Good luck!", "Nice move!", "Good game!", "Thanks for the game!", "Rematch?", "Oops!"];
-/** English for the Russian quick phrases, so a chess-only friend understands them. */
+/** English for the Ukrainian quick phrases, so a chess-only friend understands them. */
 const PHRASE_EN = new Map(Object.values(CHAT_PHRASES).flat().map((p) => [p.ru, p.en]));
 import { useLearner, useSession } from "../state/session";
 import { useLive } from "../state/live";
@@ -53,7 +53,7 @@ export default function OnlineGame() {
   const gameRef = useRef<Game | null>(null);
   const flagFor = useRef(-1);
   const level = (profile?.ru_level ?? "A1") as Level;
-  const learner = useLearner(); // each player's own setting: a chess-only player never sees the Russian side
+  const learner = useLearner(); // each player's own setting: a chess-only player never sees the Ukrainian side
   const forms = profile?.ru_forms ?? "m";
 
   const accept = useCallback((g: Game) => {
@@ -162,7 +162,7 @@ export default function OnlineGame() {
   // blindfold: pieces hidden, announcements, reveal tracking; stats saved once when a game you played here ends
   const blind = !!game?.blindfold && !!myColor;
   const bf = useBlindfold({ moves: replay, myColor: myColor ?? "w", over: !isActive, ruLevel: level, gameKey: game?.id ?? "none" });
-  // the conversation with your Russian partner during this game, to replay at the end
+  // the conversation with your Ukrainian partner during this game, to replay at the end
   const story = useGameStory(uid, "online", game && myColor ? game.id : null, isActive && learner && !blind);
   const sawActive = useRef<string | null>(null);
   const blindSaved = useRef<string | null>(null);
@@ -239,7 +239,7 @@ export default function OnlineGame() {
           <div className="flex flex-1 flex-wrap items-center gap-1.5 font-semibold">
             {tcLabel(game.time_control)}
             <span className={`tag ${game.rated ? "!bg-accent/10 !text-accent-soft" : ""}`}>{game.rated ? "Rated" : "Casual"}</span>
-            {learner && game.russian_chat && <span className="tag">RU chat</span>}
+            {learner && game.russian_chat && <span className="tag">UA chat</span>}
             {game.blindfold && <span className="tag !text-gold"><EyeOff className="mr-1 inline size-3.5" />Blindfold</span>}
             {!live && isActive && <span className="tag" title="The live connection dropped. The game still refreshes every few seconds.">Reconnecting…</span>}
           </div>
@@ -300,7 +300,7 @@ export default function OnlineGame() {
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2 pl-1 text-sm">
                 {optimistic ? <><Spinner className="size-4" /><span className="text-mist">Sending…</span></>
-                  : myTurn ? <span className="font-semibold text-accent-soft">Your move{learner && <> · <span className="ru">Твой ход</span></>}</span>
+                  : myTurn ? <span className="font-semibold text-accent-soft">Your move{learner && <> · <span className="ru">Твій хід</span></>}</span>
                   : <span className="text-mist">Waiting for {opp?.display_name ?? "opponent"}…</span>}
               </div>
               <div className="flex gap-2">
@@ -325,7 +325,7 @@ export default function OnlineGame() {
         <div className="lg:sticky lg:top-6 lg:self-start">
           {(blind || learner) && (
             <div className="mb-3">
-              <Segmented value={tab} onChange={setTab} options={[{ v: "learn", l: blind ? "Blindfold" : "Russian" }, { v: "chat", l: <span className="inline-flex items-center gap-1.5"><MessageSquare className="size-3.5" /> Chat</span> }]} />
+              <Segmented value={tab} onChange={setTab} options={[{ v: "learn", l: blind ? "Blindfold" : "Ukrainian" }, { v: "chat", l: <span className="inline-flex items-center gap-1.5"><MessageSquare className="size-3.5" /> Chat</span> }]} />
             </div>
           )}
           {tab === "learn" && (blind || learner)
@@ -336,7 +336,7 @@ export default function OnlineGame() {
         </div>
       ) : (
         <>
-          {/* phones: the Russian for each move pops up over the screen; chat sits under the board */}
+          {/* phones: the Ukrainian for each move pops up over the screen; chat sits under the board */}
           {blind && <BlindfoldPanel bf={bf} moves={replay} fen={display.fen} myColor={myColor!} over={!isActive} ruLevel={level} myTurn={myTurn} />}
           <div onPointerDown={() => setCollapse((n) => n + 1)} onFocusCapture={() => setCollapse((n) => n + 1)}>
             <ChatPanel game={game} players={players} level={level} />
@@ -400,7 +400,7 @@ function GameOver({ game, myColor, opp, oppId, story }: { game: Game; myColor: C
     return () => clearTimeout(t);
   }, []);
   const learner = useLearner();
-  const phrase = aborted || !learner ? null : draw ? "Ничья! Хорошая партия." : won ? `Я выиграл${f ? "а" : ""}! Спасибо за игру.` : "Хорошая партия! Поздравляю.";
+  const phrase = aborted || !learner ? null : draw ? "Нічия! Гарна партія." : won ? `Я виграв${f ? "ла" : ""}! Дякую за гру.` : "Гарна партія! Вітаю.";
 
   return (
     <div ref={box} className="card mt-4 animate-rise scroll-mb-24 overflow-hidden">
@@ -493,7 +493,7 @@ function ChatPanel({ game, players, level }: { game: Game; players: { white: Min
     <section className="card flex max-h-[70vh] flex-col overflow-hidden">
       <div className="border-b border-white/[0.06] px-4 py-2.5 text-sm">
         <span className="font-semibold">Chat</span>
-        {learner && game.russian_chat && <span className="ml-2 text-mist">· Russian only (chess notation like e4 is fine)</span>}
+        {learner && game.russian_chat && <span className="ml-2 text-mist">· Ukrainian only (chess notation like e4 is fine)</span>}
       </div>
       <div data-chat-pane className="min-h-[160px] flex-1 overflow-y-auto px-4 py-3">
         {msgs.length === 0 ? <p className="text-sm text-mist">{learner ? "Say hello! Tap a suggested phrase below to practise." : "Say hello!"}</p> : (
@@ -501,7 +501,7 @@ function ChatPanel({ game, players, level }: { game: Game; players: { white: Min
             {msgs.map((m) => (
               <div key={m.id} className={`max-w-[85%] rounded-2xl px-3 py-2 ${m.user_id === uid ? "ml-auto bg-accent/15" : "bg-white/[0.05]"}`}>
                 <div className="text-[11px] text-mist">{nameOf(m.user_id)}</div>
-                <div className={/[а-яё]/i.test(m.body) ? "ru text-[17px]" : ""}>{m.body}</div>
+                <div className={/[а-яєіїґ]/i.test(m.body) ? "ru text-[17px]" : ""}>{m.body}</div>
                 {!learner && PHRASE_EN.has(m.body) && <div className="text-xs text-mist">“{PHRASE_EN.get(m.body)}”</div>}
               </div>
             ))}
@@ -520,7 +520,7 @@ function ChatPanel({ game, players, level }: { game: Game; players: { white: Min
               ))}
         </div>
         <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); send(text); }}>
-          <input className="field !py-2.5" value={text} maxLength={300} onChange={(e) => setText(e.target.value)} placeholder={learner && game.russian_chat ? "Напишите по-русски…" : "Message"} />
+          <input className="field !py-2.5" value={text} maxLength={300} onChange={(e) => setText(e.target.value)} placeholder={learner && game.russian_chat ? "Напишіть українською…" : "Message"} />
           <Button type="submit" disabled={!text.trim()} loading={busy}><Send className="size-4" /></Button>
         </form>
       </div>

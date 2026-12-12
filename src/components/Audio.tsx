@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Mic, Play, RotateCcw, Square, Volume2 } from "lucide-react";
 import { canRecognize, canRecord, isSpeaking, listen, micIsExclusive, onSpeaking, playUrl, speak, speechStatus, startRecording, stopSpeaking, type Recorder, type Recording } from "../lib/speech";
-import { compareWords, normalizeRu, similarity } from "../lib/russian";
+import { compareWords, normalizeRu, similarity } from "../lib/ukrainian";
 import { api, assessPronunciation } from "../lib/api";
 import type { Assessment } from "../lib/types";
 import { useSession } from "../state/session";

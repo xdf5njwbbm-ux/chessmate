@@ -92,7 +92,7 @@ export function ExerciseView({ ex, picked, onPick, refKey, compact }: {
 
       {answered && (
         <div className={`mt-4 flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold ${correct ? "bg-accent/10 text-accent-soft" : "bg-danger/10 text-[#ffb3b3]"}`}>
-          {correct ? <><Check className="size-4" /> Верно! Correct.</> : <><X className="size-4" /> Not quite — the answer is highlighted.</>}
+          {correct ? <><Check className="size-4" /> Правильно! Correct.</> : <><X className="size-4" /> Not quite — the answer is highlighted.</>}
           {ex.kind === "listen" && <span className="ml-auto font-normal text-mist">{ex.ru}</span>}
         </div>
       )}

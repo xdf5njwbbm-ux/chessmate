@@ -3,22 +3,22 @@ import { useNavigate, useParams } from "react-router-dom";
 import { Check, Lock, Mic } from "lucide-react";
 import { api } from "../lib/api";
 import { duration, pct } from "../lib/format";
-import { syllables, translit } from "../lib/russian";
+import { syllables, translit } from "../lib/ukrainian";
 import type { Milestone, PronunciationOverview } from "../lib/types";
 import { useSession } from "../state/session";
 import { AudioButtons, SpeakPractice } from "../components/Audio";
 import { BackButton, Button, EmptyState, PageHeader, PageLoader, Progress, SectionTitle, Stat } from "../components/ui";
 
 const SOUND_TIPS: Record<string, { tip: string; words: string[] }> = {
-  ы: { tip: "Say “ee”, then pull your tongue back without moving your lips.", words: ["мы", "ты", "сын", "сыр"] },
-  щ: { tip: "A long, soft “sh” — like “fresh sheet” said quickly.", words: ["щи", "ещё", "борщ", "помощь"] },
-  ж: { tip: "Always hard: a deep buzzing “zh” with the tongue pulled back.", words: ["жена", "жук", "жить", "ужин"] },
-  ц: { tip: "Always hard “ts”, as in “cats”.", words: ["цена", "центр", "улица", "отец"] },
-  ч: { tip: "Always soft and light “ch”.", words: ["чай", "час", "ночь", "ключ"] },
-  ш: { tip: "Always hard “sh” with the tongue pulled back.", words: ["шах", "шахматы", "наш", "хорошо"] },
-  ь: { tip: "Softens the consonant before it: lift the middle of your tongue.", words: ["мать", "конь", "день", "соль"] },
-  р: { tip: "A rolled r: tap the tip of your tongue behind your top teeth.", words: ["рыба", "брат", "рокировка", "ферзь"] },
-  х: { tip: "Like the “ch” in Scottish “loch”, softer than a cough.", words: ["хлеб", "хорошо", "ход", "тихо"] },
+  и: { tip: "A short, relaxed sound like the i in “sit” — never a long “ee”.", words: ["ти", "ми", "син", "сир"] },
+  і: { tip: "A clear “ee” that softens the consonant before it.", words: ["ліс", "сіль", "кінь", "дім"] },
+  г: { tip: "A soft, voiced “h” from the throat — not a “g”.", words: ["гра", "голова", "гарно", "нога"] },
+  щ: { tip: "«ш» and «ч» together — like “fresh cheese” said quickly.", words: ["ще", "щастя", "борщ", "що"] },
+  ч: { tip: "A firm “ch”, as in “church”.", words: ["чай", "час", "ніч", "ключ"] },
+  в: { tip: "Before a consonant or at the end of a word it becomes a short “w”: вовк → [воўк].", words: ["вовк", "любов", "автобус", "кров"] },
+  ь: { tip: "Softens the consonant before it: lift the middle of your tongue.", words: ["день", "кінь", "сіль", "тінь"] },
+  р: { tip: "A tapped or rolled r: the tip of your tongue taps behind your top teeth.", words: ["риба", "брат", "рокіровка", "ферзь"] },
+  х: { tip: "Like the “ch” in Scottish “loch”, softer than a cough.", words: ["хліб", "хід", "хата", "тихо"] },
 };
 
 export default function Pronunciation() {

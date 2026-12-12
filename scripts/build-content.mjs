@@ -8,20 +8,20 @@ import crypto from "node:crypto";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const CONTENT = path.join(ROOT, "content");
-const OUT = path.join(ROOT, "supabase/migrations/20261124000500_curriculum_seed.sql");
+const OUT = path.join(ROOT, "supabase/migrations/20261211000200_curriculum_seed_uk.sql");
 const errors = [];
 const fail = (where, msg) => errors.push(`${where}: ${msg}`);
 
-const VOWELS_UP = "АЕЁИОУЫЭЮЯ";
+const VOWELS_UP = "АЕЄИІЇОУЮЯ";
 const LAT = {
-  а: "a", б: "b", в: "v", г: "g", д: "d", е: "e", ё: "yo", ж: "zh", з: "z", и: "i", й: "y", к: "k", л: "l", м: "m",
-  н: "n", о: "o", п: "p", р: "r", с: "s", т: "t", у: "u", ф: "f", х: "kh", ц: "ts", ч: "ch", ш: "sh", щ: "shch",
-  ъ: "", ы: "y", ь: "", э: "e", ю: "yu", я: "ya",
+  а: "a", б: "b", в: "v", г: "h", ґ: "g", д: "d", е: "e", є: "ye", ж: "zh", з: "z", и: "y", і: "i", ї: "yi", й: "y",
+  к: "k", л: "l", м: "m", н: "n", о: "o", п: "p", р: "r", с: "s", т: "t", у: "u", ф: "f", х: "kh", ц: "ts", ч: "ch",
+  ш: "sh", щ: "shch", ь: "", ю: "yu", я: "ya", "'": "", "’": "",
 };
 const slugify = (s) =>
   [...s.toLowerCase().replace(/́/g, "")].map((c) => LAT[c] ?? c).join("").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-/** "пЕшка" -> "пе́шка", "^москвА" -> "Москва́". Returns { stressed, plain }. */
+/** "пішАк" -> "піша́к", "^київ" -> "Київ". Returns { stressed, plain }. */
 function stress(src, where) {
   let cap = false;
   if (src.startsWith("^")) {
@@ -30,9 +30,8 @@ function stress(src, where) {
   }
   let out = "";
   for (const ch of src) {
-    if (ch === "Ё") out += "ё";
-    else if (VOWELS_UP.includes(ch)) out += ch.toLowerCase() + "́";
-    else if (/[А-Я]/.test(ch)) {
+    if (VOWELS_UP.includes(ch)) out += ch.toLowerCase() + "́";
+    else if (/[А-ЯҐ]/.test(ch)) {
       fail(where, `uppercase consonant in "${src}"`);
       out += ch.toLowerCase();
     } else out += ch;
@@ -53,7 +52,7 @@ function seededShuffle(arr, seed) {
 }
 
 const TOKEN_VARIANT = /^([«("„]*)([^{]*)\{([^}]+)\}(.*)$/;
-/** "Я|I бы|would хотел{хотела}|like кофе|coffee = I'd like coffee" */
+/** "Я|I б|would хотів{хотіла}|like кави|coffee = I'd like coffee" */
 function parseSentence(raw, where) {
   let s = raw.trim();
   let tag;
@@ -63,7 +62,7 @@ function parseSentence(raw, where) {
     s = s.slice(tm[0].length);
   }
   let speaker;
-  const sm = s.match(/^([А-ЯЁ][а-яё]+):\s+/);
+  const sm = s.match(/^([А-ЯЄІЇҐ][а-яєіїґ'’]+):\s+/);
   if (sm) {
     speaker = sm[1];
     s = s.slice(sm[0].length);
@@ -89,7 +88,7 @@ function parseSentence(raw, where) {
       f = v[1] + v[3] + v[4];
       hasF = true;
     }
-    if (/[а-яёa-z]/i.test(m) && bar < 0) fail(where, `word without gloss "${m}" in: ${raw}`);
+    if (/[а-яєіїґa-z]/i.test(m) && bar < 0) fail(where, `word without gloss "${m}" in: ${raw}`);
     words.push(f ? { ru: m, f, en: gloss } : { ru: m, en: gloss });
   }
   const ru = words.map((w) => w.ru).join(" ");
@@ -149,17 +148,17 @@ function parseLessons(file, level) {
           continue;
         }
         if (line.startsWith("+")) {
-          // "+ Russian follow-up question? = English" — something else you could ask after this answer
+          // "+ Ukrainian follow-up question? = English" — something else you could ask after this answer
           const prev = section.lines.at(-1);
           const eq = line.lastIndexOf(" = ");
           const ru = line.slice(1, eq).trim();
           const en = line.slice(eq + 3).trim();
           if (mode !== "conversation") fail(where, `follow-ups only belong in conversations: ${line}`);
           else if (!prev) fail(where, "follow-up before any line");
-          else if (eq < 0 || !ru || !en) fail(where, `bad follow-up (use "+ Вопрос? = Question?"): ${line}`);
+          else if (eq < 0 || !ru || !en) fail(where, `bad follow-up (use "+ Питання? = Question?"): ${line}`);
           else if (!ru.endsWith("?") || !en.endsWith("?")) fail(where, `a follow-up is a question: ${line}`);
           else {
-            // "был{была}" gives the masculine and feminine forms, as in sentences
+            // "був{була}" gives the masculine and feminine forms, as in sentences
             const f = { ru: ru.replace(/([^\s{]*)\{([^}]+)\}/g, "$1"), en };
             if (ru.includes("{")) f.ruF = ru.replace(/([^\s{]*)\{([^}]+)\}/g, (_, m, fem) => fem);
             (prev.follow ??= []).push(f);
@@ -247,12 +246,12 @@ for (const lv of ["A1", "A2", "B1", "B2"]) parseLessons(lv.toLowerCase() + ".txt
 // ---------------------------------------------------------------- conversations
 // Linking words the conversation lessons teach (also shown as chips in the app).
 const CONNECTORS = [
-  ["потому что", "because"], ["поэтому", "so, that's why"], ["например", "for example"], ["кстати", "by the way"],
-  ["на самом деле", "actually"], ["сначала", "first"], ["потом", "then"], ["после этого", "after that"],
-  ["хотя", "although"], ["если", "if"], ["кроме того", "besides"], ["в общем", "all in all, basically"],
-  ["честно говоря", "to be honest"], ["с одной стороны", "on the one hand"], ["с другой стороны", "on the other hand"],
+  ["тому що", "because"], ["тож", "so, that's why"], ["наприклад", "for example"], ["до речі", "by the way"],
+  ["насправді", "actually"], ["спочатку", "first"], ["потім", "then"], ["після цього", "after that"],
+  ["хоча", "although"], ["якщо", "if"], ["крім того", "besides"], ["загалом", "all in all, basically"],
+  ["чесно кажучи", "to be honest"], ["з одного боку", "on the one hand"], ["з іншого боку", "on the other hand"],
 ];
-const normRu = (t) => t.toLowerCase().replace(/́/g, "").replace(/ё/g, "е").replace(/[^а-яa-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+const normRu = (t) => t.toLowerCase().replace(/́/g, "").replace(/['’ʼ]/g, "").replace(/ґ/g, "г").replace(/[^а-яєіїa-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
 const hasPhrase = (text, p) => ` ${normRu(text)} `.includes(` ${normRu(p)} `);
 const exchanges = [];
 {
@@ -308,7 +307,7 @@ const tests = [];
       const correct = opts.filter((o) => o.endsWith("*"));
       if (correct.length !== 1) fail(where, "exactly one option must end with *");
       if (!["reading", "listening", "grammar", "vocab"].includes(kind)) fail(where, `bad kind ${kind}`);
-      if (kind === "listening" && !ru) fail(where, "listening item needs Russian text");
+      if (kind === "listening" && !ru) fail(where, "listening item needs Ukrainian text");
       const clean = opts.map((o) => o.replace(/\*$/, "").trim());
       const right = correct[0]?.replace(/\*$/, "").trim();
       const shuffled = seededShuffle(clean, id + i + prompt);
@@ -359,7 +358,7 @@ for (const l of lessons) {
     { who: "tutor", ru: x.q.ru, en: x.q.en },
     { who: "user", hint: `Answer: “${x.a.en}”`, answers: [...new Set([x.a.ru, x.a.ruF].filter(Boolean))] },
   ]);
-  script.push({ who: "tutor", ru: "Спасибо, было интересно поговорить!", en: "Thanks, it was nice talking!" });
+  script.push({ who: "tutor", ru: "Дякую, було цікаво поговорити!", en: "Thanks, it was nice talking!" });
   scenarios.push({ id: `talk-${l.id}`, level, category: l.category, title: l.title, titleRu: l.titleRu, role: l.partner, description: l.summary, sort, script });
 }
 
@@ -429,7 +428,7 @@ const q = (v) => (v === null || v === undefined ? "null" : `'${String(v).replace
 const j = (v) => `${q(JSON.stringify(v))}::jsonb`;
 const arr = (a) => `array[${a.map(q).join(",")}]::text[]`;
 let sql = `-- =====================================================================
--- Russian Chess Academy — curriculum content (GENERATED, do not edit)
+-- Ukrainian Chess Academy — curriculum content (GENERATED, do not edit)
 -- Source: content/*.txt · build: npm run content
 -- =====================================================================\n\n`;
 

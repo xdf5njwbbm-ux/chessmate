@@ -250,7 +250,7 @@ export default function BlindfoldGame() {
           <div ref={endCard} className="card mt-4 animate-rise scroll-mb-24 p-5 text-center">
             <div className={`font-display text-3xl font-semibold ${won ? "text-gold" : ""}`}>{draw ? "Draw" : won ? "You won blindfold!" : "Stockfish won"}</div>
             <div className="mt-1 text-sm text-mist">{TERMINATION[ended.termination] ?? ""} · {blindLevelLabel(bf.level)} · practice, no rating change</div>
-            {learner && <div className="ru mt-3 text-lg">{draw ? "Ничья!" : won ? "Отлично! Ты играешь вслепую!" : "Ничего страшного — играть вслепую трудно!"}</div>}
+            {learner && <div className="ru mt-3 text-lg">{draw ? "Нічия!" : won ? "Чудово! Ти граєш наосліп!" : "Нічого страшного — грати наосліп важко!"}</div>}
             <div className="mx-auto mt-4 grid max-w-md grid-cols-3 gap-2 text-left">
               {[
                 ["Accuracy", ended.summary.accuracy == null ? "—" : `${ended.summary.accuracy}%`],

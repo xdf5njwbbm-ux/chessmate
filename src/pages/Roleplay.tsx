@@ -7,14 +7,14 @@ import { convoSummary } from "../lib/roleplay/progress";
 
 const RoleplayChat = lazy(() => import("../components/RoleplayChat"));
 
-/** Talk with a Russian partner without a game — the same conversation that runs between moves. */
+/** Talk with a Ukrainian partner without a game — the same conversation that runs between moves. */
 export default function Roleplay() {
   const navigate = useNavigate();
   const { mem, s } = useRp();
   const sum = convoSummary(mem);
   return (
     <div className="mx-auto max-w-2xl">
-      <PageHeader back="/practice" title="Real conversations" subtitle="A Russian speaker who remembers what you said, asks follow-ups and corrects you gently. The same conversation continues between moves in your games." />
+      <PageHeader back="/practice" title="Real conversations" subtitle="A Ukrainian speaker who remembers what you said, asks follow-ups and corrects you gently. The same conversation continues between moves in your games." />
       {sum.exchanges > 0 && (
         <div className="mb-4 grid grid-cols-3 gap-2 text-center">
           <div className="card px-2 py-3"><div className="font-display text-xl font-semibold">{sum.exchanges}</div><div className="text-[11px] text-mist">answers</div></div>

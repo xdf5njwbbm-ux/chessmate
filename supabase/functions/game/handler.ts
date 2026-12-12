@@ -1,4 +1,4 @@
-// Russian Chess Academy — `game` edge function.
+// Ukrainian Chess Academy — `game` edge function.
 // The only way a game changes state. Validates the caller, replays the game
 // with chess.js, checks legality and clocks, and writes with an optimistic
 // version check so two simultaneous requests can't both apply. When a game

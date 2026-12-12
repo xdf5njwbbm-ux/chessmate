@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { Chess } from "chess.js";
 import { describeMove, analyzeMove, type Level } from "./movePhrases.ts";
-import { translit, speakable, syllables, compareWords } from "./russian.ts";
+import { translit, speakable, syllables, compareWords } from "./ukrainian.ts";
 
 let passed = 0;
 const test = (name: string, fn: () => void) => { fn(); passed++; console.log("  ✓ " + name); };
@@ -16,71 +16,71 @@ function play(sans: string[]) {
 test("e4 at every level", () => {
   const [m] = play(["e4"]);
   const out = LEVELS.map((level) => describeMove({ move: m, ply: 0, level, forms: "m", speaker: "me" }).phrase.ru);
-  assert.equal(out[0], "Я двигаю пешку вперёд.");
-  assert.equal(out[1], "Я хочу контролировать центр.");
-  assert.match(out[2], /^Я поставил пешку в центр, потому что центр — самая важная часть доски\.$/);
-  assert.equal(out[3], "Пешка на e4 контролирует ключевые поля d5 и f5 и освобождает дорогу слону и ферзю.");
+  assert.equal(out[0], "Я рухаю пішака вперед.");
+  assert.equal(out[1], "Я хочу контролювати центр.");
+  assert.match(out[2], /^Я поставив пішака в центр, тому що центр — найважливіша частина дошки\.$/);
+  assert.equal(out[3], "Пішак на e4 контролює ключові поля d5 і f5 і звільняє дорогу слонові й ферзеві.");
 });
 
 test("feminine forms for the learner", () => {
   const [m] = play(["e4"]);
-  assert.match(describeMove({ move: m, ply: 0, level: "B1", forms: "f", speaker: "me" }).phrase.ru, /^Я поставила пешку/);
+  assert.match(describeMove({ move: m, ply: 0, level: "B1", forms: "f", speaker: "me" }).phrase.ru, /^Я поставила пішака/);
 });
 
 test("black's center pawn controls d4 and f4", () => {
   const ms = play(["e4", "e5"]);
-  assert.match(describeMove({ move: ms[1], ply: 1, level: "B2", forms: "m", speaker: "ai" }).phrase.ru, /ключевые поля d4 и f4/);
+  assert.match(describeMove({ move: ms[1], ply: 1, level: "B2", forms: "m", speaker: "ai" }).phrase.ru, /ключові поля d4 і f4/);
 });
 
 test("knight development uses instrumental / accusative correctly", () => {
   const ms = play(["d4", "d5", "Nf3"]);
   const m = ms[2];
-  assert.equal(describeMove({ move: m, ply: 2, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Я хожу конём.");
-  assert.equal(describeMove({ move: m, ply: 2, level: "A2", forms: "m", speaker: "me" }).phrase.ru, "Я вывожу коня.");
-  assert.equal(describeMove({ move: m, ply: 2, level: "B1", forms: "m", speaker: "opponent" }).phrase.ru, "Соперник развивает коня, чтобы подготовить рокировку.");
+  assert.equal(describeMove({ move: m, ply: 2, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Я ходжу конем.");
+  assert.equal(describeMove({ move: m, ply: 2, level: "A2", forms: "m", speaker: "me" }).phrase.ru, "Я виводжу коня.");
+  assert.equal(describeMove({ move: m, ply: 2, level: "B1", forms: "m", speaker: "opponent" }).phrase.ru, "Суперник розвиває коня, щоб підготувати рокіровку.");
 });
 
 test("captures, free piece and possessives", () => {
   const ms = play(["e4", "d5", "exd5"]);
   const m = ms[2];
-  assert.equal(describeMove({ move: m, ply: 2, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Я беру твою пешку!");
-  assert.equal(describeMove({ move: m, ply: 2, level: "A1", forms: "m", speaker: "opponent" }).phrase.ru, "Соперник берёт мою пешку!");
-  assert.equal(describeMove({ move: m, ply: 2, level: "A2", forms: "f", speaker: "me" }).phrase.ru, "Я взяла твою пешку на d5.");
+  assert.equal(describeMove({ move: m, ply: 2, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Я беру твого пішака!");
+  assert.equal(describeMove({ move: m, ply: 2, level: "A1", forms: "m", speaker: "opponent" }).phrase.ru, "Суперник бере мого пішака!");
+  assert.equal(describeMove({ move: m, ply: 2, level: "A2", forms: "f", speaker: "me" }).phrase.ru, "Я взяла твого пішака на d5.");
   assert.equal(analyzeMove(m, 2).captureWasFree, false); // the queen recaptures on d5
-  assert.equal(describeMove({ move: m, ply: 2, level: "B1", forms: "m", speaker: "me" }).phrase.ru, "Я взял пешку. Посмотрим, будет ли размен.");
+  assert.equal(describeMove({ move: m, ply: 2, level: "B1", forms: "m", speaker: "me" }).phrase.ru, "Я взяв пішака. Подивимося, чи буде розмін.");
   const free = play(["e4", "f5", "exf5"])[2];
   assert.equal(analyzeMove(free, 2).captureWasFree, true);
-  assert.equal(describeMove({ move: free, ply: 2, level: "B1", forms: "m", speaker: "me" }).phrase.ru, "Я взял пешку, потому что она была без защиты.");
+  assert.equal(describeMove({ move: free, ply: 2, level: "B1", forms: "m", speaker: "me" }).phrase.ru, "Я взяв пішака, тому що він був без захисту.");
 });
 
 test("check and capitalisation after an exclamation", () => {
   const ms = play(["e4", "f5", "Qh5+"]);
   const m = ms[2];
   assert.equal(describeMove({ move: m, ply: 2, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Шах! Шах королю!");
-  assert.equal(describeMove({ move: m, ply: 2, level: "B2", forms: "m", speaker: "me" }).phrase.ru, "Шах! Королю соперника придётся искать укрытие.");
+  assert.equal(describeMove({ move: m, ply: 2, level: "B2", forms: "m", speaker: "me" }).phrase.ru, "Шах! Королю суперника доведеться шукати укриття.");
 });
 
 test("answering a check defends the king (spec examples)", () => {
   const ms = play(["e4", "f5", "Qh5+", "g6"]);
   const m = ms[3];
-  assert.equal(describeMove({ move: m, ply: 3, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Я защищаю короля.");
-  assert.equal(describeMove({ move: m, ply: 3, level: "B1", forms: "m", speaker: "me" }).phrase.ru, "Я решил защитить короля, потому что он находится под угрозой.");
+  assert.equal(describeMove({ move: m, ply: 3, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Я захищаю короля.");
+  assert.equal(describeMove({ move: m, ply: 3, level: "B1", forms: "m", speaker: "me" }).phrase.ru, "Я вирішив захистити короля, тому що він під загрозою.");
   assert.equal(describeMove({ move: m, ply: 3, level: "B2", forms: "m", speaker: "me" }).phrase.ru,
-    "Я предпочёл укрепить позицию короля, поскольку соперник начал создавать непосредственные угрозы.");
+    "Я волів зміцнити позицію короля, оскільки суперник почав створювати безпосередні загрози.");
 });
 
 test("castling", () => {
   const ms = play(["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "O-O"]);
   const m = ms[6];
-  assert.equal(describeMove({ move: m, ply: 6, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Я делаю рокировку.");
-  assert.equal(describeMove({ move: m, ply: 6, level: "A2", forms: "f", speaker: "me" }).phrase.ru, "Я сделала короткую рокировку.");
-  assert.match(describeMove({ move: m, ply: 6, level: "B2", forms: "m", speaker: "me" }).phrase.ru, /^Короткая рокировка позволяет мне увести короля/);
+  assert.equal(describeMove({ move: m, ply: 6, level: "A1", forms: "m", speaker: "me" }).phrase.ru, "Я роблю рокіровку.");
+  assert.equal(describeMove({ move: m, ply: 6, level: "A2", forms: "f", speaker: "me" }).phrase.ru, "Я зробила коротку рокіровку.");
+  assert.match(describeMove({ move: m, ply: 6, level: "B2", forms: "m", speaker: "me" }).phrase.ru, /^Коротка рокіровка дозволяє мені відвести короля/);
 });
 
 test("checkmate", () => {
   const ms = play(["f3", "e5", "g4", "Qh4#"]);
   const card = describeMove({ move: ms[3], ply: 3, level: "A2", forms: "m", speaker: "ai" });
-  assert.equal(card.phrase.ru, "Это мат. Я выиграл!");
+  assert.equal(card.phrase.ru, "Це мат. Я виграв!");
   assert.equal(card.prompt, undefined);
 });
 
@@ -89,22 +89,22 @@ test("threats", () => {
   const ms = play(["e4", "d5", "exd5", "Qxd5", "Nc3"]);
   const card = describeMove({ move: ms[4], ply: 4, level: "A2", forms: "m", speaker: "me" });
   assert.equal(card.key, "threat");
-  assert.equal(card.phrase.ru, "Я нападаю на твоего ферзя.");
-  assert.equal(describeMove({ move: ms[4], ply: 4, level: "B1", forms: "m", speaker: "opponent" }).phrase.ru, "Соперник напал на ферзя, и мне нужно его защитить.");
+  assert.equal(card.phrase.ru, "Я нападаю на твого ферзя.");
+  assert.equal(describeMove({ move: ms[4], ply: 4, level: "B1", forms: "m", speaker: "opponent" }).phrase.ru, "Суперник напав на ферзя, і мені треба його захистити.");
 });
 
 test("AI card has reaction, plan and prompt", () => {
   const ms = play(["e4", "e5"]);
   const card = describeMove({ move: ms[1], ply: 1, level: "A2", forms: "f", speaker: "ai", reactionToPrevious: "best" });
-  assert.equal(card.reaction?.ru, "Хороший ход! Я не ожидал.");
-  assert.equal(card.plan?.ru, "Я буду защищать центр.");
-  assert.equal(card.prompt?.ru, "Теперь твой ход.");
+  assert.equal(card.reaction?.ru, "Гарний хід! Я цього не очікував.");
+  assert.equal(card.plan?.ru, "Я буду захищати центр.");
+  assert.equal(card.prompt?.ru, "Тепер твій хід.");
 });
 
 test("human opponent card asks a question at A2+", () => {
   const ms = play(["e4", "e5"]);
   const card = describeMove({ move: ms[1], ply: 1, level: "A2", forms: "m", speaker: "opponent" });
-  assert.equal(card.question?.ru, "Почему соперник сделал этот ход?");
+  assert.equal(card.question?.ru, "Чому суперник зробив цей хід?");
 });
 
 test("every word in every phrase has a gloss", () => {
@@ -124,7 +124,7 @@ test("every word in every phrase has a gloss", () => {
           if (!ph) continue;
           for (const w of ph.words) assert.ok(w.en, `no gloss for "${w.ru}" in "${ph.ru}"`);
           assert.ok(!/\s[,.!?]/.test(ph.ru), `spacing: ${ph.ru}`);
-          assert.ok(/^[А-ЯЁ]/.test(ph.ru), `capital: ${ph.ru}`);
+          assert.ok(/^[А-ЯЄІЇҐ]/.test(ph.ru), `capital: ${ph.ru}`);
         }
         cards++;
       }
@@ -134,16 +134,18 @@ test("every word in every phrase has a gloss", () => {
 });
 
 test("translit, speakable, syllables, word comparison", () => {
-  assert.equal(translit("Привет! Как дела?"), "Privet! Kak dela?");
-  assert.equal(translit("ещё ёлка"), "yeshchyo yolka");
-  assert.equal(translit("конь"), "kon'");
-  assert.equal(speakable("Пешка на e4."), "Пешка на е-четыре.");
-  assert.deepEqual(syllables("пешка"), ["пе", "шка"]);
+  assert.equal(translit("Привіт! Як справи?"), "Pryvit! Yak spravy?");
+  assert.equal(translit("щастя їжак ґанок"), "shchastya yizhak ganok");
+  assert.equal(translit("кінь"), "kin'");
+  assert.equal(translit("п'ять"), "pyat'");
+  assert.equal(compareWords("П’ять", "п'ять")[0].ok, true);
+  assert.equal(speakable("Пішак на e4."), "Пішак на е-чотири.");
+  assert.deepEqual(syllables("пішак"), ["пі", "шак"]);
   assert.deepEqual(syllables("карта"), ["кар", "та"]);
   assert.deepEqual(syllables("молоко"), ["мо", "ло", "ко"]);
-  const r = compareWords("Я хочу пить.", "я хочу пить");
+  const r = compareWords("Я хочу пити.", "я хочу пити");
   assert.ok(r.every((x) => x.ok));
-  assert.deepEqual(compareWords("Я хочу пить", "я хочу есть").map((x) => x.ok), [true, true, false]);
+  assert.deepEqual(compareWords("Я хочу пити", "я хочу їсти").map((x) => x.ok), [true, true, false]);
 });
 
 console.log(`\n${passed} phrase tests passed`);

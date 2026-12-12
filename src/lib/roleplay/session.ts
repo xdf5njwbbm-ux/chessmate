@@ -19,7 +19,7 @@ const FRESH_AFTER = 3 * 60 * 60 * 1000;
 export function ruName(display: string | null | undefined): string | null {
   const w = (display ?? "").trim().split(/\s+/)[0];
   if (!w) return null;
-  if (/^[А-ЯЁа-яё-]+$/.test(w)) return w[0].toUpperCase() + w.slice(1);
+  if (/^[А-ЯЄІЇҐа-яєіїґ'’-]+$/.test(w)) return w[0].toUpperCase() + w.slice(1);
   if (!/^[A-Za-z'-]+$/.test(w)) return null;
   const c = latinWord(w);
   return c[0].toUpperCase() + c.slice(1);

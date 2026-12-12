@@ -36,7 +36,7 @@ export default function Test() {
             <>
               <h1 className="mt-5 flex items-center justify-center gap-2 font-display text-3xl font-semibold text-gold"><Award className="size-7" /> {t.level} certified</h1>
               <p className="mt-2 text-mist">
-                {r.level_after !== r.level_before ? `Поздравляем! You've moved up to ${r.level_after}.` : "Поздравляем! You passed the test."}
+                {r.level_after !== r.level_before ? `Вітаємо! You've moved up to ${r.level_after}.` : "Вітаємо! You passed the test."}
               </p>
             </>
           ) : (

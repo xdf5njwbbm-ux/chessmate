@@ -3,7 +3,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import { AudioLines, Bot, Eye, Lightbulb, Lock, Mic, Send, Sparkles, Square, Volume2 } from "lucide-react";
 import { api, isPremiumError, tutorCall } from "../lib/api";
 import { canRecognize, listen, speak } from "../lib/speech";
-import { normalizeRu, similarity } from "../lib/russian";
+import { normalizeRu, similarity } from "../lib/ukrainian";
 import type { Level, Scenario, ScriptStep, TutorReply } from "../lib/types";
 import { useSession } from "../state/session";
 import { useToast } from "../state/toast";
@@ -29,7 +29,7 @@ function ScenarioList() {
   return (
     <div>
       <PageHeader back="/practice" title="Conversation practice" subtitle={tutorAI
-        ? "Talk with an AI Russian partner. It speaks at your level, asks follow-up questions and gently corrects mistakes."
+        ? "Talk with an AI Ukrainian partner. It speaks at your level, asks follow-up questions and gently corrects mistakes."
         : "Guided conversations: the partner follows a script and checks your replies against natural answers."} />
       <div className={`mb-6 flex items-start gap-3 rounded-2xl border px-4 py-3 text-sm ${tutorAI ? "border-accent/25 bg-accent/[0.06]" : "border-white/10 bg-white/[0.02]"}`}>
         {tutorAI ? <Bot className="mt-0.5 size-4 shrink-0 text-accent" /> : <Sparkles className="mt-0.5 size-4 shrink-0 text-gold" />}
@@ -42,7 +42,7 @@ function ScenarioList() {
           <div className="grid size-11 place-items-center rounded-xl bg-accent/10 text-accent"><AudioLines className="size-5" /></div>
           <div className="flex-1">
             <div className="font-display text-lg font-semibold">Free conversation</div>
-            <div className="ru text-mist">Привет! Как прошёл твой день?</div>
+            <div className="ru text-mist">Привіт! Як минув твій день?</div>
           </div>
           <LevelBadge level={profile?.ru_level ?? "A1"} />
         </button>
@@ -207,13 +207,13 @@ function Chat({ scenarioId }: { scenarioId: string }) {
 
       <div className="grid gap-3">
         {msgs.map((m, k) => (m.role === "tutor" ? <TutorBubble key={k} m={m} onPlay={() => speak(m.ru, { rate: slow ? 0.75 : SPEED[level], voice: profile?.voice ?? "female" })} /> : <UserBubble key={k} m={m} />))}
-        {busy && <div className="w-fit rounded-2xl bg-white/[0.05] px-4 py-3 text-sm text-mist">Печатает…</div>}
+        {busy && <div className="w-fit rounded-2xl bg-white/[0.05] px-4 py-3 text-sm text-mist">Друкує…</div>}
         <div ref={end} />
       </div>
 
       {finished ? (
         <div className="card mt-6 p-5 text-center">
-          <div className="font-display text-2xl font-semibold">Отлично! Conversation complete.</div>
+          <div className="font-display text-2xl font-semibold">Чудово! Conversation complete.</div>
           <div className="mt-4 flex justify-center gap-2">
             <Button onClick={() => navigate("/practice/conversation")}>More scenarios</Button>
             <Button variant="secondary" onClick={() => window.location.reload()}>Practise again</Button>
@@ -230,7 +230,7 @@ function Chat({ scenarioId }: { scenarioId: string }) {
             </div>
           )}
           <form className="glass flex gap-2 rounded-2xl border border-white/10 p-2" onSubmit={(e) => { e.preventDefault(); send(text); }}>
-            <input className="field !border-0 !bg-transparent" value={text} onChange={(e) => setText(e.target.value)} placeholder="Ответьте по-русски… (answer in Russian)" maxLength={600} disabled={busy} />
+            <input className="field !border-0 !bg-transparent" value={text} onChange={(e) => setText(e.target.value)} placeholder="Відповідайте українською… (answer in Ukrainian)" maxLength={600} disabled={busy} />
             {canRecognize() && (
               <button type="button" onClick={mic} className={`btn h-11 w-11 shrink-0 ${listening ? "animate-pulse-ring bg-danger text-white" : "btn-secondary"}`} aria-label={listening ? "Stop" : "Speak"}>
                 {listening ? <Square className="size-4 fill-white" /> : <Mic className="size-[18px]" />}

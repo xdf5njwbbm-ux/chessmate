@@ -9,7 +9,7 @@ import { useRp, type Msg, type RpSession } from "../state/rpStore";
 
 export type StoryLine =
   | { id: number; at: number; who: "partner"; ru: string; en: string; partner: string; scenario: string | null }
-  /** `fixed`: the corrected sentence when there was a real mistake (or the Russian for an English answer). */
+  /** `fixed`: the corrected sentence when there was a real mistake (or the Ukrainian for an English answer). */
   | { id: number; at: number; who: "me"; said: string; fixed: string | null; english: boolean };
 
 type Story = { v: 1; ref: string; from: number; lines: StoryLine[] };

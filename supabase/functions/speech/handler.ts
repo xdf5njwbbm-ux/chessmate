@@ -1,16 +1,18 @@
-// Russian Chess Academy — `speech` edge function.
+// Ukrainian Chess Academy — `speech` edge function.
 //   status  → which neural-speech features are configured
-//   tts     → Azure neural Russian voice (mp3), cached in Storage
+//   tts     → Azure neural Ukrainian voice (mp3), cached in Storage
 //   assess  → Azure pronunciation assessment of a 16 kHz mono WAV recording
 // Needs AZURE_SPEECH_KEY and AZURE_SPEECH_REGION secrets. Without them the
 // app falls back to the device's voices and speech recognizer.
 import { admin, caller, CORS, entitlements, env, json } from "../_shared/http.ts";
 
 const VOICES: Record<string, string> = {
-  female: "ru-RU-SvetlanaNeural",
-  male: "ru-RU-DmitryNeural",
-  female2: "ru-RU-DariyaNeural",
+  female: "uk-UA-PolinaNeural",
+  male: "uk-UA-OstapNeural",
+  female2: "uk-UA-PolinaNeural",
 };
+// Azure has two Ukrainian voices, so the second female voice is Polina at a higher pitch.
+const PITCH: Record<string, string> = { female2: "+12%" };
 const RATES: Record<string, string> = { "1": "0%", "0.75": "-25%", "0.5": "-50%" };
 
 const key = () => env("AZURE_SPEECH_KEY");
@@ -41,12 +43,14 @@ function limited(userId: string, kind: string, max: number, windowMs: number): b
 
 async function tts(userId: string, body: Record<string, unknown>): Promise<Response> {
   const text = String(body.text ?? "").replace(/\u0301/g, "").trim();
-  const voice = VOICES[String(body.voice)] ?? VOICES.female;
+  const voiceKey = VOICES[String(body.voice)] ? String(body.voice) : "female";
+  const voice = VOICES[voiceKey];
+  const pitch = PITCH[voiceKey] ?? "0%";
   const rate = RATES[String(body.rate ?? "1")] ?? "0%";
   if (!text || text.length > 400) return json({ error: "Text must be 1–400 characters." }, 400);
   if (limited(userId, "tts", 240, 60_000)) return json({ error: "Too many requests." }, 429);
 
-  const path = `${await sha256(`${voice}|${rate}|${text}`)}.mp3`;
+  const path = `${await sha256(`${voice}|${pitch}|${rate}|${text}`)}.mp3`;
   const bucket = admin().storage.from("tts");
   try {
     const { data } = await bucket.download(path);
@@ -55,14 +59,14 @@ async function tts(userId: string, body: Record<string, unknown>): Promise<Respo
     /* not cached */
   }
 
-  const ssml = `<speak version="1.0" xml:lang="ru-RU"><voice name="${voice}"><prosody rate="${rate}">${escapeXml(text)}</prosody></voice></speak>`;
+  const ssml = `<speak version="1.0" xml:lang="uk-UA"><voice name="${voice}"><prosody rate="${rate}" pitch="${pitch}">${escapeXml(text)}</prosody></voice></speak>`;
   const res = await fetch(ttsUrl(), {
     method: "POST",
     headers: {
       "Ocp-Apim-Subscription-Key": key()!,
       "Content-Type": "application/ssml+xml",
       "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3",
-      "User-Agent": "russian-chess-academy",
+      "User-Agent": "ukrainian-chess-academy",
     },
     body: ssml,
   });
@@ -136,7 +140,7 @@ async function assess(userId: string, body: Record<string, unknown>): Promise<Re
     EnableMiscue: true,
   };
   const header = btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(config))));
-  const res = await fetch(`${sttUrl()}?language=ru-RU&format=detailed`, {
+  const res = await fetch(`${sttUrl()}?language=uk-UA&format=detailed`, {
     method: "POST",
     headers: {
       "Ocp-Apim-Subscription-Key": key()!,
@@ -189,6 +193,7 @@ export async function handle(req: Request): Promise<Response> {
       tts: configured && ent.neural_voices === true,
       assess: configured && ent.pronunciation_scoring === true,
       voices: Object.keys(VOICES),
+      lang: "uk-UA",
     });
   }
   if (!configured) return json({ error: "Neural speech isn't configured.", code: "not_configured" }, 503);

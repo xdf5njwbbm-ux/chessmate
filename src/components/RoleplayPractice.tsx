@@ -278,7 +278,7 @@ function Say({ models, busy, onAnswer, onOther }: Props) {
         </button>
         <div className="min-w-0 flex-1 text-sm">
           {rec ? (
-            heard ? <span className="ru text-[17px]">{heard}</span> : <span className="text-accent-soft">Listening… answer in Russian, then tap stop.</span>
+            heard ? <span className="ru text-[17px]">{heard}</span> : <span className="text-accent-soft">Listening… answer in Ukrainian, then tap stop.</span>
           ) : (
             <span className="text-mist">Tap the mic and answer in your own words.</span>
           )}

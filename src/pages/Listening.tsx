@@ -63,7 +63,7 @@ export default function Listening() {
     return (
       <div className="mx-auto max-w-md pt-8 text-center">
         <div className="font-display text-3xl font-semibold">{right}/{items.length}</div>
-        <p className="mt-2 text-mist">{right >= items.length * 0.8 ? "Отлично! Your ear is getting sharper." : "Keep listening — repetition is how it sinks in."}</p>
+        <p className="mt-2 text-mist">{right >= items.length * 0.8 ? "Чудово! Your ear is getting sharper." : "Keep listening — repetition is how it sinks in."}</p>
         <div className="mt-6 flex justify-center gap-2">
           <Button onClick={() => { setI(0); setRight(0); setItems(shuffle(items)); }}>Again</Button>
           <Button variant="secondary" onClick={() => navigate("/practice")}>Done</Button>
@@ -100,7 +100,7 @@ export default function Listening() {
         </div>
         {picked && (
           <div className="mt-5 rounded-xl bg-white/[0.03] p-3">
-            <div className={`mb-1 flex items-center gap-2 text-sm font-semibold ${picked === item.answer ? "text-accent-soft" : "text-[#ffb3b3]"}`}>{picked === item.answer ? <><Check className="size-4" /> Верно!</> : <><X className="size-4" /> Not quite</>}</div>
+            <div className={`mb-1 flex items-center gap-2 text-sm font-semibold ${picked === item.answer ? "text-accent-soft" : "text-[#ffb3b3]"}`}>{picked === item.answer ? <><Check className="size-4" /> Правильно!</> : <><X className="size-4" /> Not quite</>}</div>
             <div className="ru text-lg">{item.ru}</div>
             <div className="text-sm text-mist">{item.line.en}</div>
           </div>

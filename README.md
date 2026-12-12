@@ -1,6 +1,6 @@
-# Russian Chess Academy
+# Ukrainian Chess Academy
 
-Learn Russian from A1 to B2 while playing real chess. Every move you make comes with a short Russian phrase pitched at your level, and there's a full course alongside the games: lessons, spaced review, listening, pronunciation and conversation practice.
+Learn Ukrainian from A1 to B2 while playing real chess. Every move you make comes with a short Ukrainian phrase pitched at your level, and there's a full course alongside the games: lessons, spaced review, listening, pronunciation and conversation practice.
 
 Live site: https://xdf5njwbbm-ux.github.io/chessmate/
 
@@ -8,11 +8,11 @@ Live site: https://xdf5njwbbm-ux.github.io/chessmate/
 
 - **Chess.** Full rules (chess.js), clocks, draw offers, resignations, rematches, friend challenges, invite links, Elo matchmaking and leaderboards. There's a separate rating for each time-control pool (bullet, blitz, rapid, daily).
 - **Stockfish bot.** Stockfish 18 runs in the browser. You can pick its strength from 100 to 3000. Bot games are practice and never change your rating. Undo and analysis are available.
-- **Russian on every move.** A learning panel next to the board, with three intensities (Quick, Standard, Deep). Each card has audio at 1×, 0.75× and 0.5×, a transliteration, an English translation, the vocabulary, a grammar note and a mini exercise.
-- **Course.** 56 lessons across 25 everyday topics plus chess talk, A1–B2. Every sentence has a word-by-word gloss, stress marks, masculine and feminine forms, and the ты/вы register. There's a placement test, level tests, SM‑2 spaced review, vocabulary, a listening drill and daily objectives.
-- **Speaking.** Neural Russian voices and pronunciation scoring through Azure Speech when it's configured. Otherwise the device's own voices and speech recognition are used, and they're labelled honestly: no invented scores.
-- **Conversation partner.** An AI tutor (Claude) that holds conversations in 25 scenarios and corrects you gently. Without an API key it falls back to scripted, guided conversations.
-- **Two progressions, never mixed.** Your Russian level and your chess rating are stored and shown separately.
+- **Ukrainian on every move.** A learning panel next to the board, with three intensities (Quick, Standard, Deep). Each card has audio at 1×, 0.75× and 0.5×, a transliteration, an English translation, the vocabulary, a grammar note and a mini exercise.
+- **Course.** 72 lessons across 27 everyday topics plus chess talk, A1–B2. Every sentence has a word-by-word gloss, stress marks, masculine and feminine forms, and the ти/ви register. There's a placement test, level tests, SM‑2 spaced review, vocabulary, a listening drill and daily objectives.
+- **Speaking.** Neural Ukrainian voices (uk-UA Polina and Ostap) and pronunciation scoring through Azure Speech when it's configured. Otherwise the device's own voices and speech recognition are used, and they're labelled honestly: no invented scores.
+- **Conversation partner.** An AI tutor (Claude) that holds conversations in 32 scenarios and corrects you gently. Without an API key it falls back to scripted, guided conversations.
+- **Two progressions, never mixed.** Your Ukrainian level and your chess rating are stored and shown separately.
 
 ## Stack
 
@@ -37,7 +37,7 @@ supabase/tests/         SQL tests for ratings, matchmaking and learning
 ## Security model
 
 - Clients can only read their own private rows. Everything else goes through `security definer` SQL functions that check the caller (`require_uid()`), validate input and enforce plan limits.
-- Profiles have column-level grants, so the Russian level, streaks and plan can't be written directly.
+- Profiles have column-level grants, so the Ukrainian level, streaks and plan can't be written directly.
 - Edge functions use the service role only on the server. Secrets never reach the browser.
 
 ## Plans
@@ -62,7 +62,7 @@ Without them, the app uses device voices, recognition-based feedback and guided 
 npm ci
 npm run dev           # app on http://localhost:5173
 npm test              # content check, chess rule tests, phrase tests
-npm run content       # rebuild supabase/migrations/*_curriculum_seed.sql from content/
+npm run content       # rebuild supabase/migrations/*_curriculum_seed_uk.sql from content/
 npm run build
 ```
 

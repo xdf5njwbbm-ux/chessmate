@@ -19,7 +19,7 @@ const FEATURE_LABELS: [keyof Plan["features"], string][] = [
   ["deep_learning", "Deep in-game learning (grammar + exercises)"],
   ["full_analysis", "Deeper engine analysis"],
   ["ai_tutor", "AI conversation partner"],
-  ["neural_voices", "Neural Russian voices"],
+  ["neural_voices", "Neural Ukrainian voices"],
   ["pronunciation_scoring", "Pronunciation scoring"],
   ["advanced_stats", "Advanced statistics"],
 ];
@@ -70,10 +70,10 @@ export default function Settings() {
         <Toggle
           checked={learner}
           onChange={(v) => set({ learn_russian: v })}
-          label="Learn Russian"
+          label="Learn Ukrainian"
           hint={learner
-            ? "Lessons, practice and a little Russian with every move. Turn it off for a plain chess account — your progress is kept if you turn it back on."
-            : "Off: this is a plain chess account — no lessons and no Russian during games. Turn it on any time to start learning."}
+            ? "Lessons, practice and a little Ukrainian with every move. Turn it off for a plain chess account — your progress is kept if you turn it back on."
+            : "Off: this is a plain chess account — no lessons and no Ukrainian during games. Turn it on any time to start learning."}
         />
       </div>
 
@@ -82,20 +82,20 @@ export default function Settings() {
       <SectionTitle>Learning</SectionTitle>
       <div className="card divide-y divide-white/[0.06] px-4">
         <div className="py-3">
-          <div className="font-medium">Russian level</div>
-          <div className="mt-0.5 text-sm text-mist">Sets your lessons and the Russian you see during games. Passing a level test moves you up automatically.</div>
+          <div className="font-medium">Ukrainian level</div>
+          <div className="mt-0.5 text-sm text-mist">Sets your lessons and the Ukrainian you see during games. Passing a level test moves you up automatically.</div>
           <div className="mt-3"><Segmented value={profile.ru_level} onChange={async (l: Level) => { await api.setLevel(l).catch((e) => toast({ title: (e as Error).message, tone: "error" })); refreshProfile(); }} options={LEVELS.map((l) => ({ v: l.code, l: l.code }))} /></div>
         </div>
         <div className="py-3">
           <div className="font-medium">Forms for yourself</div>
-          <div className="mt-0.5 text-sm text-mist"><span className="ru">я сделал</span> or <span className="ru">я сделала</span> — you can always reveal the other form.</div>
+          <div className="mt-0.5 text-sm text-mist"><span className="ru">я зробив</span> or <span className="ru">я зробила</span> — you can always reveal the other form.</div>
           <div className="mt-3"><Segmented value={profile.ru_forms} onChange={(v) => set({ ru_forms: v })} options={[{ v: "m", l: "Masculine" }, { v: "f", l: "Feminine" }]} /></div>
         </div>
         <div className="py-3">
-          <div className="font-medium">Russian per move</div>
+          <div className="font-medium">Ukrainian per move</div>
           <div className="mt-3"><Segmented value={profile.learning_intensity} onChange={(v) => set({ learning_intensity: v })} options={INTENSITY.filter((x) => x.v !== "deep" || ent.deep_learning).map((x) => ({ v: x.v, l: x.l }))} /></div>
         </div>
-        <Toggle checked={profile.show_translit} onChange={(v) => set({ show_translit: v })} label="Show transliteration" hint="Latin letters under Russian text." />
+        <Toggle checked={profile.show_translit} onChange={(v) => set({ show_translit: v })} label="Show transliteration" hint="Latin letters under Ukrainian text." />
         <div className="py-3">
           <div className="flex justify-between"><span className="font-medium">Daily new-word goal</span><span className="tabular-nums text-mist">{profile.daily_goal_words}</span></div>
           <input type="range" className="range mt-3" min={5} max={50} step={5} value={profile.daily_goal_words} onChange={(e) => set({ daily_goal_words: +e.target.value })} />
@@ -106,9 +106,9 @@ export default function Settings() {
       <div className="card divide-y divide-white/[0.06] px-4">
         <div className="py-3 text-sm">
           {speech.tts ? (
-            <span className="text-accent-soft">Neural Russian voices are on (Azure).</span>
+            <span className="text-accent-soft">Neural Ukrainian voices are on (Azure).</span>
           ) : (
-            <span className="text-mist">Using your device's Russian voice{voices.length ? ` (${voices.length} available: ${voices.slice(0, 2).join(", ")}${voices.length > 2 ? "…" : ""})` : " — none found; install a Russian voice in your system settings for audio"}.</span>
+            <span className="text-mist">Using your device's Ukrainian voice{voices.length ? ` (${voices.length} available: ${voices.slice(0, 2).join(", ")}${voices.length > 2 ? "…" : ""})` : " — none found; install a Ukrainian voice in your system settings for audio"}.</span>
           )}
           {speech.assess ? <span className="block text-accent-soft">Pronunciation scoring is on.</span> : <span className="block text-mist">Speaking feedback uses your device's speech recognizer (word-level, no score).</span>}
         </div>
@@ -119,7 +119,7 @@ export default function Settings() {
         <div className="py-3">
           <div className="flex justify-between"><span className="font-medium">Speaking speed</span><span className="tabular-nums text-mist">{Number(profile.speech_rate).toFixed(2)}×</span></div>
           <input type="range" className="range mt-3" min={0.5} max={1.25} step={0.05} value={profile.speech_rate} onChange={(e) => set({ speech_rate: +e.target.value })} />
-          <Button size="sm" variant="secondary" className="mt-3" onClick={() => speak("Привет! Давай сыграем в шахматы.", { voice: profile.voice, userRate: Number(profile.speech_rate) }).catch(() => toast({ title: "Couldn't play audio on this device.", tone: "error" }))}>
+          <Button size="sm" variant="secondary" className="mt-3" onClick={() => speak("Привіт! Зіграймо в шахи.", { voice: profile.voice, userRate: Number(profile.speech_rate) }).catch(() => toast({ title: "Couldn't play audio on this device.", tone: "error" }))}>
             <Volume2 className="size-4" /> Test voice
           </Button>
         </div>
@@ -144,7 +144,7 @@ export default function Settings() {
           <div className="font-medium">Experience</div>
           <div className="mt-3"><Segmented size="sm" value={profile.chess_experience} onChange={(v) => set({ chess_experience: v })} options={EXPERIENCE.map((e) => ({ v: e.v, l: e.l.replace(" player", "") }))} /></div>
         </div>
-        {learner && <Toggle checked={profile.russian_chat} onChange={(v) => set({ russian_chat: v })} label="Prefer Russian-only chat" hint="Pre-selects Russian-only chat when you look for games." />}
+        {learner && <Toggle checked={profile.russian_chat} onChange={(v) => set({ russian_chat: v })} label="Prefer Ukrainian-only chat" hint="Pre-selects Ukrainian-only chat when you look for games." />}
       </div>
 
       <SectionTitle>Profile & privacy</SectionTitle>
@@ -200,7 +200,7 @@ export default function Settings() {
         <button className="flex w-full items-center gap-3 px-4 py-3.5 text-left" onClick={async () => { await signOut(); navigate("/", { replace: true }); }}><LogOut className="size-5 text-mist" /> Sign out</button>
         <button className="flex w-full items-center gap-3 px-4 py-3.5 text-left text-[#ffb3b3]" onClick={() => setDeleting(true)}><Trash2 className="size-5" /> Delete account</button>
       </div>
-      <p className="mt-8 text-center text-xs text-faint">Russian Chess Academy · Chess engine: Stockfish 18 (GPLv3, <a className="underline" href={`${import.meta.env.BASE_URL}engine/README.txt`} target="_blank" rel="noreferrer">license & source</a>)</p>
+      <p className="mt-8 text-center text-xs text-faint">Ukrainian Chess Academy · Chess engine: Stockfish 18 (GPLv3, <a className="underline" href={`${import.meta.env.BASE_URL}engine/README.txt`} target="_blank" rel="noreferrer">license & source</a>)</p>
 
       <Sheet open={deleting} onClose={() => setDeleting(false)} title="Delete your account?">
         <p className="text-fog">This permanently deletes your profile, progress, vocabulary, ratings and game history links. Games in progress end. This can't be undone.</p>

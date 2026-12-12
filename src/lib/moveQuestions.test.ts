@@ -5,7 +5,7 @@ import { nextQuestion, type QuestionPool } from "./moveQuestions.ts";
 const pool: QuestionPool = {
   levels: ["A1", "A2"],
   lines: Array.from({ length: 20 }, (_, i) => ({ ru: `Фраза номер ${i}.`, ruF: i === 3 ? "Я рада." : null, en: `Sentence ${i}.`, level: i % 2 ? "A2" : "A1", lesson: "L" })),
-  drills: Array.from({ length: 8 }, (_, i) => ({ q: `Я ___ ${i}.`, answer: "иду", options: ["иду", "идёт", "идут", "идёшь"], en: `I go ${i}.`, level: "A1", why: { идёт: "он form", идут: "они form", идёшь: "ты form" } })),
+  drills: Array.from({ length: 8 }, (_, i) => ({ q: `Я ___ ${i}.`, answer: "іду", options: ["іду", "іде", "ідуть", "ідеш"], en: `I go ${i}.`, level: "A1", why: { іде: "він form", ідуть: "вони form", ідеш: "ти form" } })),
   vocab: Array.from({ length: 20 }, (_, i) => ({ id: `w${i}`, ru: `слово${i}`, stressed: `сло́во${i}`, en: `word ${i}`, level: "A1" })),
 };
 

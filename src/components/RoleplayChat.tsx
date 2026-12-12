@@ -15,7 +15,7 @@ import { AudioButtons, SpeakPractice } from "./Audio";
 import { Button, LevelBadge, Sheet } from "./ui";
 
 /**
- * The conversation partner, between moves or on its own page: their Russian line
+ * The conversation partner, between moves or on its own page: their Ukrainian line
  * (with English and audio), your answer by text or voice, and feedback — corrections
  * explained in English, a native alternative and why, and a "say it" to repeat.
  */
@@ -85,7 +85,7 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
 
   const mic = async () => {
     if (rec) return rec.stop();
-    if (!canRecognize()) return toast({ title: "Speech recognition isn't available in this browser.", body: "Type your answer instead — Latin letters work too (privet → привет)." });
+    if (!canRecognize()) return toast({ title: "Speech recognition isn't available in this browser.", body: "Type your answer instead — Latin letters work too (pryvit → привіт)." });
     try {
       const l = listen((t) => setText(t));
       setRec(l);
@@ -190,13 +190,13 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
           <input
             value={text}
             onChange={(e) => setText(e.target.value)}
-            placeholder={pending ? "Ответь по-русски…" : "Напиши что-нибудь…"}
+            placeholder={pending ? "Відповідай українською…" : "Напиши щось…"}
             lang="ru"
             autoCapitalize="sentences"
             autoComplete="off"
             enterKeyHint="send"
             className="ru h-11 min-w-0 flex-1 rounded-xl border border-white/10 bg-white/[0.04] px-3 text-[17px] outline-none placeholder:text-faint focus:border-accent/50"
-            aria-label="Your answer in Russian"
+            aria-label="Your answer in Ukrainian"
           />
           <button type="button" onClick={mic} aria-label={rec ? "Stop" : "Answer by voice"} className={`grid size-11 shrink-0 place-items-center rounded-xl ${rec ? "bg-danger text-white" : "bg-white/[0.07] text-white hover:bg-white/[0.12]"}`}>
             {rec ? <Square className="size-4 fill-current" /> : <Mic className="size-5" />}
@@ -205,7 +205,7 @@ export default function RoleplayChat({ inGame = false, compact = false }: { inGa
             <Send className="size-5" />
           </button>
         </form>
-        {rec && <div className="mt-1 text-xs text-accent-soft">Listening… speak in Russian, then tap stop.</div>}
+        {rec && <div className="mt-1 text-xs text-accent-soft">Listening… speak in Ukrainian, then tap stop.</div>}
         {canSwitch && !rec && (
           <button className="mt-1.5 flex items-center gap-1 text-xs font-semibold text-mist hover:text-fog" onClick={anotherWay} data-practice-other>
             <Shuffle className="size-3.5" /> Answer another way
@@ -291,7 +291,7 @@ function MeBubble({ m, forms }: { m: Extract<Msg, { who: "me" }>; forms: "m" | "
       </div>
       <div className="w-full max-w-[94%] rounded-xl border border-white/[0.07] bg-white/[0.02] px-3 py-2 text-sm" data-rp-feedback>
         {t.english ? (
-          <div className="text-warn">Try it in Russian — here's one way:</div>
+          <div className="text-warn">Try it in Ukrainian — here's one way:</div>
         ) : real.length ? (
           <>
             <div className="flex items-start gap-2">
@@ -319,7 +319,7 @@ function MeBubble({ m, forms }: { m: Extract<Msg, { who: "me" }>; forms: "m" | "
         )}
         {t.natural && (
           <div className="mt-2 border-t border-white/[0.06] pt-2">
-            <div className="text-[11px] font-semibold uppercase tracking-wider text-sky">{t.english ? "In Russian" : "A native speaker might say"}</div>
+            <div className="text-[11px] font-semibold uppercase tracking-wider text-sky">{t.english ? "In Ukrainian" : "A native speaker might say"}</div>
             <div className="flex items-start gap-2">
               <div className="min-w-0 flex-1">
                 <div className="ru text-[16px]">{t.natural.ru}</div>
@@ -341,7 +341,7 @@ function MeBubble({ m, forms }: { m: Extract<Msg, { who: "me" }>; forms: "m" | "
             Round done: {t.quickSummary.avgScore}/100 · {(t.quickSummary.avgMs / 1000).toFixed(1)} s per answer
           </div>
         )}
-        {t.events.includes("challenge-done") && <div className="mt-2 rounded-lg bg-gold/10 px-2 py-1.5 text-[13px] font-semibold text-gold">🎉 10 exchanges in Russian, no English — challenge complete!</div>}
+        {t.events.includes("challenge-done") && <div className="mt-2 rounded-lg bg-gold/10 px-2 py-1.5 text-[13px] font-semibold text-gold">🎉 10 exchanges in Ukrainian, no English — challenge complete!</div>}
         {t.events.includes("level-up") && <div className="mt-2 text-[13px] font-semibold text-accent-soft">You're doing great — the conversation moves up a level.</div>}
         {t.events.includes("level-down") && <div className="mt-2 text-[13px] text-mist">Let's keep it a little simpler for a while.</div>}
       </div>

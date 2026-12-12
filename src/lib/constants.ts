@@ -43,10 +43,10 @@ export function bracket(rating: number | null | undefined): string {
 }
 
 export const LEVELS: { code: Level; name: string; ru: string; can: string }[] = [
-  { code: "A1", name: "Beginner", ru: "Начальный", can: "I'm starting from zero, or I know a few words." },
-  { code: "A2", name: "Elementary", ru: "Элементарный", can: "I can handle simple everyday conversations." },
-  { code: "B1", name: "Intermediate", ru: "Средний", can: "I can talk about my life, opinions and plans." },
-  { code: "B2", name: "Upper-intermediate", ru: "Выше среднего", can: "I follow natural speech and discuss complex topics." },
+  { code: "A1", name: "Beginner", ru: "Початковий", can: "I'm starting from zero, or I know a few words." },
+  { code: "A2", name: "Elementary", ru: "Елементарний", can: "I can handle simple everyday conversations." },
+  { code: "B1", name: "Intermediate", ru: "Середній", can: "I can talk about my life, opinions and plans." },
+  { code: "B2", name: "Upper-intermediate", ru: "Вище середнього", can: "I follow natural speech and discuss complex topics." },
 ];
 export const levelName = (l: string) => LEVELS.find((x) => x.code === l)?.name ?? l;
 

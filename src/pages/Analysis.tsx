@@ -10,7 +10,7 @@ import type { Game, Level, Mini } from "../lib/types";
 import { useEntitlements, useLearner, useSession } from "../state/session";
 import { Board } from "../components/Board";
 import { MoveList } from "../components/GameParts";
-import { RussianLine } from "../components/RussianText";
+import { UkrainianLine } from "../components/UkrainianText";
 import { BackButton, Button, EmptyState, PageLoader, Progress, Stat } from "../components/ui";
 
 type Evaluated = { score: number; best: string | null }; // from side to move
@@ -168,11 +168,11 @@ export default function Analysis() {
               {done && bestBefore && selVerdict && selVerdict !== "best" && (
                 <div className="mt-1 text-sm text-mist">Engine preferred <b className="text-fog">{new Chess(fens[sel]).move({ from: bestBefore.slice(0, 2), to: bestBefore.slice(2, 4), promotion: bestBefore[4] || undefined }).san}</b> (green arrow).</div>
               )}
-              {learner && <div className="mt-4"><RussianLine line={{ ru: card.phrase.ru, en: card.phrase.en, words: card.phrase.words }} showEn size="md" saveSource="game" /></div>}
-              {learner && comment && <div className="mt-4 border-t border-white/[0.06] pt-4"><RussianLine line={{ ru: comment.ru, en: comment.en, words: comment.words }} showEn size="md" saveSource="game" /></div>}
+              {learner && <div className="mt-4"><UkrainianLine line={{ ru: card.phrase.ru, en: card.phrase.en, words: card.phrase.words }} showEn size="md" saveSource="game" /></div>}
+              {learner && comment && <div className="mt-4 border-t border-white/[0.06] pt-4"><UkrainianLine line={{ ru: comment.ru, en: comment.en, words: comment.words }} showEn size="md" saveSource="game" /></div>}
             </div>
           ) : (
-            <div className="card p-4 text-sm text-mist">Pick a move to see the engine's verdict{learner ? " and how to talk about it in Russian" : ""}.</div>
+            <div className="card p-4 text-sm text-mist">Pick a move to see the engine's verdict{learner ? " and how to talk about it in Ukrainian" : ""}.</div>
           )}
           {!ent.full_analysis && <p className="text-xs text-faint">Free plan analysis runs at depth {depth}. Premium analyses deeper.</p>}
         </div>

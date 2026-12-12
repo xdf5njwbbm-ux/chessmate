@@ -236,7 +236,7 @@ export function TalkTurnCard({ x }: { x: TalkExchange }) {
             <AudioButtons text={a} compact />
           </div>
           <div className="mt-2"><SpeakPractice key={x.id} text={a} refKey={`talk:${x.id}`} compact label="Say it" /></div>
-          <div className="mt-2 text-xs text-faint">From “{x.topic}” ({x.level}) · more in Learn Russian → Conversations</div>
+          <div className="mt-2 text-xs text-faint">From “{x.topic}” ({x.level}) · more in Learn Ukrainian → Conversations</div>
         </div>
       )}
     </div>

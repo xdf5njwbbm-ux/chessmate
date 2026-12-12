@@ -1,1485 +1,1471 @@
-# lesson a1-01 | greetings | Hello! | Привет!
-summary: Say hello and goodbye, ask how someone is, and meet ты and вы.
-intro: Russian has two ways to say "you". Ты is for friends, family and children; вы is for strangers, older people, colleagues and groups. Greetings change with it.
+# lesson a1-01 | greetings | Hello! | Привіт!
+summary: Say hello and goodbye, ask how someone is, and meet ти and ви.
+intro: Ukrainian has two ways to say "you". Ти is for friends, family and children; ви is for strangers, older people, colleagues and groups. Greetings change with it.
 
 ## dialogue: Two friends meet
-Анна: Привет!|hi = Hi!
-Максим: Привет!|hi Как|how дела?|(are)_things = Hi! How are you?
-Анна: Хорошо,|well спасибо.|thanks А|and у|by тебя?|you = Fine, thanks. And you?
-  > А у тебя? is the natural way to return the question to a friend.
-Максим: Тоже|also хорошо.|well = Good too.
+Анна: Привіт!|hi = Hi!
+Максим: Привіт!|hi Як|how справи?|(are)_things = Hi! How are you?
+Анна: Добре,|well дякую.|thanks А|and в|by тебе?|you = Fine, thanks. And you?
+  > А в тебе? is the natural way to return the question to a friend. After а, the little word у becomes в.
+Максим: Теж|also добре.|well = Good too.
 
 ## phrases: Formal and everyday greetings
-@formal Здравствуйте!|hello = Hello! (formal)
-  > The first в is silent: [здра́ствуйте] → [здра́стуйте].
-@formal Как|how у|by вас|you дела?|things = How are you? (formal)
-Доброе|good утро!|morning = Good morning!
-Добрый|good день!|day = Good afternoon!
-Добрый|good вечер!|evening = Good evening!
+@formal Добрий|good день!|day = Hello! / Good afternoon!
+  > The safest hello in Ukrainian — fine with anyone, at almost any time of day.
+@formal Як|how у|by вас|you справи?|things = How are you? (formal)
+Доброго|good ранку!|morning = Good morning!
+Добрий|good вечір!|evening = Good evening!
 Нормально.|okay = Not bad. / Okay.
-Отлично!|excellent = Great!
-@informal Пока!|bye = Bye!
-@formal До|until свидания!|meeting = Goodbye!
+Чудово!|great = Great!
+@informal Бувай!|bye = Bye!
+@formal До|until побачення!|seeing = Goodbye!
 
-## grammar: Ты or вы?
-Use **ты** with one person you know well: a friend, a family member, a child. Use **вы** with someone you don't know, someone older or senior, and with any group of people.
-The words around "you" change too: у тебя → у вас, твой → ваш. When in doubt, start with вы. A Russian speaker who wants to switch will say «Давай на ты» — "let's use ты".
-ex: Как у тебя дела? = How are you? (to a friend)
-ex: Как у вас дела? = How are you? (formal, or to several people)
-ex: Давай на ты! = Let's use "ты" with each other!
+## grammar: Ти or ви?
+Use **ти** with one person you know well: a friend, a family member, a child. Use **ви** with someone you don't know, someone older or senior, and with any group of people.
+The words around "you" change too: у тебе → у вас, твій → ваш. When in doubt, start with ви. A Ukrainian speaker who wants to switch will say «Давай на "ти"» — "let's use ти".
+ex: Як у тебе справи? = How are you? (to a friend)
+ex: Як у вас справи? = How are you? (formal, or to several people)
+ex: Давай на «ти»! = Let's use "ти" with each other!
 
 ## drills
-? Здравствуйте! Как у ___ дела? | вас | тебя, ты, вы | Hello! How are you? (formal)
-  > тебя: У тебя is the informal ты version. Здравствуйте is formal, so match it with у вас.
-  > ты: After у you need the genitive: у вас (formal) or у тебя — never у ты.
-  > вы: After у you need the genitive: у вас, not у вы.
-? Привет! Как ___? | дела | дело, делать, день | Hi! How are you?
-  > дело: Дело is singular ("a matter"). The greeting uses the plural: Как дела?
-  > делать: Делать means "to do". "How are you?" is the set phrase Как дела?
-  > день: День means "day". The everyday greeting is Как дела? — literally "how are things".
-? Доброе ___! | утро | вечер, день, ночь | Good morning!
-  > вечер: Вечер is masculine, so it's Добрый вечер. Доброе needs a neuter word: утро.
-  > день: День is masculine: Добрый день. Доброе goes with утро.
-  > ночь: Ночь is feminine and isn't a greeting (good night is Спокойной ночи). Доброе goes with утро.
-? До ___! | свидания | свидание, пока, привет | Goodbye!
-  > свидание: До takes the genitive: до свидания. On its own, свидание means "a date".
-  > пока: Пока already means "bye" by itself — no до in front.
-  > привет: Привет means "hi", not "goodbye". The phrase is До свидания!
+? Добрий день! Як у ___ справи? | вас | тебе, ти, ви | Hello! How are you? (formal)
+  > тебе: У тебе is the informal ти version. To someone you don't know well, use у вас.
+  > ти: After у you need the genitive: у вас (formal) or у тебе — never у ти.
+  > ви: After у you need the genitive: у вас, not у ви.
+? Привіт! Як ___? | справи | справа, робити, день | Hi! How are you?
+  > справа: Справа is singular ("a matter"). The greeting uses the plural: Як справи?
+  > робити: Робити means "to do". "How are you?" is the set phrase Як справи?
+  > день: День means "day". The everyday greeting is Як справи? — literally "how are things".
+? ___ ранку! | Доброго | Добрий, Добра, Добре | Good morning!
+  > Добрий: Добрий ранок also exists, but with ранку (genitive) the adjective must match: Доброго ранку.
+  > Добра: Добра is feminine. Ранок is masculine; with ранку it's Доброго ранку.
+  > Добре: Добре is the adverb "well". The greeting is Доброго ранку.
+? До ___! | побачення | побачити, бувай, привіт | Goodbye!
+  > побачити: Побачити is the verb "to see". The phrase uses the noun: До побачення!
+  > бувай: Бувай already means "bye" by itself — no до in front.
+  > привіт: Привіт means "hi", not "goodbye". The phrase is До побачення!
 
 ## vocab
-привЕт | hi | interjection
-здрАвствуйте | hello (formal) | interjection | The first в is silent.
-как | how | adverb
-делА | things, affairs | noun, plural | Как дела? = How are things?
-хорошО | well, fine | adverb
-спасИбо | thank you | interjection
-тОже | also, too | adverb
-Утро | morning | noun, n.
+привІт | hi | interjection
+дОбрий | good, kind | adjective | Добрий день = Hello / Good afternoon.
+як | how | adverb
+спрАви | things, affairs | noun, plural | Як справи? = How are things?
+дОбре | well, fine | adverb
+дЯкую | thank you | interjection
+теж | also, too | adverb
+рАнок | morning | noun, m. | Доброго ранку = Good morning.
 день | day | noun, m.
-вЕчер | evening | noun, m.
-отлИчно | excellent, great | adverb
+вЕчір | evening | noun, m.
+чудОво | great, wonderful | adverb
 нормАльно | okay, not bad | adverb
-покА | bye | interjection | Informal.
-до свидАния | goodbye | phrase | Formal or neutral.
+бувАй | bye | interjection | Informal.
+до побАчення | goodbye | phrase | Formal or neutral.
 
-# lesson a1-02 | meeting | Nice to meet you | Знакомство
+# lesson a1-02 | meeting | Nice to meet you | Знайомство
 summary: Introduce yourself, ask someone's name, and say where you're from.
-intro: Russians don't say "my name is". They say «Меня зовут…» — literally "they call me…". You'll also learn to say where you're from with из.
+intro: Ukrainians say «Мене звати…» — literally "they call me…". You'll also learn to say where you're from with з.
 
 ## dialogue: Meeting at a chess club
-Анна: Как|what тебя|you зовут?|(they)_call = What's your name?
-Максим: Меня|me зовут|(they)_call Максим.|Maksim А|and тебя?|you = My name is Maksim. And yours?
-Анна: Меня|me зовут|(they)_call Анна.|Anna Очень|very приятно!|pleasant = I'm Anna. Nice to meet you!
-Максим: Мне|to_me тоже.|too Откуда|where_from ты?|you = Likewise. Where are you from?
-Анна: Я|I из|from Америки.|America А|and ты?|you = I'm from America. And you?
-Максим: Я|I из|from Москвы.|Moscow = I'm from Moscow.
+Анна: Як|what тебе|you звати?|(they)_call = What's your name?
+Максим: Мене|me звати|(they)_call Максим.|Maksym А|and тебе?|you = My name is Maksym. And yours?
+Анна: Мене|me звати|(they)_call Анна.|Anna Дуже|very приємно!|pleasant = I'm Anna. Nice to meet you!
+Максим: Мені|to_me теж.|too Звідки|where_from ти?|you = Likewise. Where are you from?
+Анна: Я|I з|from Америки.|America А|and ти?|you = I'm from America. And you?
+Максим: Я|I з|from Києва.|Kyiv = I'm from Kyiv.
 
 ## phrases: More about you
-@formal Как|what вас|you зовут?|(they)_call = What's your name? (formal)
-@formal Откуда|where_from вы?|you = Where are you from? (formal)
-Я|I живу|live в|in Нью-Йорке.|New_York = I live in New York.
-Кто|who ты|you по|by профессии?|profession = What do you do for a living?
-Я|I программист.|programmer = I'm a programmer.
-  > Russian drops "am / is / are" in the present tense: literally "I programmer".
+@formal Як|what вас|you звати?|(they)_call = What's your name? (formal)
+@formal Звідки|where_from ви?|you = Where are you from? (formal)
+Я|I живу|live в|in Нью-Йорку.|New_York = I live in New York.
+Ким|as_whom ти|you працюєш?|work = What do you do for a living?
+  > Literally "as whom do you work?" — the job takes the instrumental case.
+Я|I програміст.|programmer = I'm a programmer.
+  > Ukrainian drops "am / is / are" in the present tense: literally "I programmer".
 Я|I студент{студентка}.|student = I'm a student.
   > Many job and status words have a feminine form: студент → студентка.
 
 ## grammar: "From" takes the genitive
-After **из** ("from"), the place name changes its ending. Feminine names in -а become -ы (or -и after к, г, х, ж, ш, ч, щ); names in -я become -и; masculine names add -а.
-ex: Москва → Я из Москвы. = I'm from Moscow.
-ex: Америка → Я из Америки. = I'm from America.
-ex: Россия → Я из России. = I'm from Russia.
-ex: Лондон → Я из Лондона. = I'm from London.
+After **з** ("from"), the place name changes its ending. Feminine names in -а become -и; names in -ія become -ії; masculine names usually add -а. Before some consonants з becomes **зі** or **із**: зі Львова.
+ex: Київ → Я з Києва. = I'm from Kyiv.
+ex: Америка → Я з Америки. = I'm from America.
+ex: Україна → Я з України. = I'm from Ukraine.
+ex: Лондон → Я з Лондона. = I'm from London.
 
 ## drills
-? Меня ___ Анна. | зовут | зовёт, звать, зову | My name is Anna.
-  > зовёт: Зовёт is "he/she calls". The set phrase uses "they call (me)": меня зовут.
-  > звать: Звать is the infinitive "to call". The phrase needs the conjugated form: меня зовут.
-  > зову: Зову is "I call", which clashes with меня ("me"). The phrase is меня зовут.
-? Я из ___. (Москва) | Москвы | Москва, Москве, Москву | I'm from Moscow.
-  > Москва: Из takes the genitive: из Москвы. Москва is the dictionary form.
-  > Москве: Москве is the prepositional (в Москве, "in Moscow"). Из needs the genitive: Москвы.
-  > Москву: Москву is the accusative (в Москву, "to Moscow"). Из needs Москвы.
-? Очень ___! | приятно | приятный, приятная, хорошо | Nice to meet you!
-  > приятный: Приятный is an adjective ("a pleasant …"). The set phrase uses the adverb: Очень приятно!
-  > приятная: Приятная is a feminine adjective. The phrase uses приятно: Очень приятно!
-  > хорошо: Очень хорошо means "very good". "Nice to meet you" is Очень приятно.
-? ___ вы? — Я из Канады. | Откуда | Где, Куда, Как | Where are you from? — I'm from Canada.
-  > Где: Где asks where something is. The answer "из Канады" means "from", so ask Откуда — "where from".
-  > Куда: Куда is "where to". Asking where someone is from is Откуда.
-  > Как: Как is "how". To get the answer "Я из…", ask Откуда вы?
+? Мене ___ Анна. | звати | звав, звала, кличе | My name is Anna.
+  > звав: Звав is past tense ("he called"). The set phrase is Мене звати.
+  > звала: Звала is past tense ("she called"). The set phrase is Мене звати.
+  > кличе: Кличе means "calls (someone over)". To give your name, say Мене звати.
+? Я з ___. (Київ) | Києва | Київ, Києві, Київу | I'm from Kyiv.
+  > Київ: З takes the genitive: з Києва. Київ is the dictionary form.
+  > Києві: Києві is the locative (у Києві, "in Kyiv"). З needs the genitive: Києва.
+  > Київу: There's no such form. The genitive is Києва — notice the ї changes to е.
+? Дуже ___! | приємно | приємний, приємна, добре | Nice to meet you!
+  > приємний: Приємний is an adjective ("a pleasant …"). The set phrase uses the adverb: Дуже приємно!
+  > приємна: Приємна is a feminine adjective. The phrase uses приємно: Дуже приємно!
+  > добре: Дуже добре means "very good". "Nice to meet you" is Дуже приємно.
+? ___ ви? — Я з Канади. | Звідки | Де, Куди, Як | Where are you from? — I'm from Canada.
+  > Де: Де asks where something is. The answer "з Канади" means "from", so ask Звідки — "where from".
+  > Куди: Куди is "where to". Asking where someone is from is Звідки.
+  > Як: Як is "how". To get the answer "Я з…", ask Звідки ви?
 
 ## vocab
-зовУт | (they) call | verb | Меня зовут… = My name is…
-Очень | very | adverb
-приЯтно | pleasant | adverb | Очень приятно = Nice to meet you.
-откУда | where from | adverb
-из | from | preposition | Takes the genitive.
-живУ | (I) live | verb | From жить.
-профЕссия | profession | noun, f.
-программИст | programmer | noun, m.
+звАти | to call (by name) | verb | Мене звати… = My name is…
+дУже | very | adverb
+приЄмно | pleasant | adverb | Дуже приємно = Nice to meet you.
+звІдки | where from | adverb
+з | from; with | preposition | "From" takes the genitive, "with" the instrumental.
+живУ | (I) live | verb | From жити.
+програмІст | programmer | noun, m.
 студЕнт | student | noun, m. | Feminine: студентка.
 ^амЕрика | America | proper noun
-^москвА | Moscow | proper noun
-^россИя | Russia | proper noun
+^кИїв | Kyiv | proper noun
+^украЇна | Ukraine | proper noun
 
-# lesson a1-03 | essentials | I don't understand | Я не понимаю
+# lesson a1-03 | essentials | I don't understand | Я не розумію
 summary: The phrases that keep a conversation going when you're lost.
-intro: You'll use these every day while you learn. Notice how the ты form becomes the вы form by adding -те.
+intro: You'll use these every day while you learn. Notice how the ти form becomes the ви form by adding -іть or -те.
 
 ## phrases: Survival phrases
-Я|I не|not понимаю.|understand = I don't understand.
-Повтори,|repeat пожалуйста.|please = Repeat, please.
-@formal Повторите,|repeat пожалуйста.|please = Could you repeat that, please?
-Говори|speak немного|a_little медленнее.|more_slowly = Speak a little slower.
-@formal Говорите|speak медленнее,|more_slowly пожалуйста.|please = Please speak more slowly.
-Как|how сказать|to_say «checkmate»|checkmate по-русски?|in_Russian = How do you say "checkmate" in Russian?
+Я|I не|not розумію.|understand = I don't understand.
+Повтори,|repeat будь|be ласка.|kind = Repeat, please.
+  > Будь ласка literally means "be kind".
+@formal Повторіть,|repeat будь|be ласка.|kind = Could you repeat that, please?
+Говори|speak трохи|a_little повільніше.|more_slowly = Speak a little slower.
+@formal Говоріть|speak повільніше,|more_slowly будь|be ласка.|kind = Please speak more slowly.
+Як|how сказати|to_say «checkmate»|checkmate українською?|in_Ukrainian = How do you say "checkmate" in Ukrainian?
 «Мат».|checkmate = "Мат."
-Что|what это|this значит?|means = What does this mean?
-Я|I немного|a_little говорю|speak по-русски.|in_Russian = I speak a little Russian.
-Ты|you говоришь|speak по-английски?|in_English = Do you speak English?
-@formal Извините,|excuse_me я|I не|not знаю.|know = Sorry, I don't know.
+Що|what це|this означає?|means = What does this mean?
+Я|I трохи|a_little розмовляю|speak українською.|in_Ukrainian = I speak a little Ukrainian.
+Ти|you розмовляєш|speak англійською?|in_English = Do you speak English?
+@formal Вибачте,|excuse_me я|I не|not знаю.|know = Sorry, I don't know.
 
 ## grammar: Asking politely
-To ask someone to do something, Russian uses the imperative. For **ты**, it often ends in -и; for **вы**, add **-те**. Add пожалуйста to be polite.
-**Не** goes directly before the verb it negates: я не понимаю, я не знаю.
-ex: Повтори! → Повторите! = Repeat!
-ex: Говори медленнее! → Говорите медленнее! = Speak more slowly!
+To ask someone to do something, Ukrainian uses the imperative. For **ти**, it often ends in -и (повтори) or has no ending (читай); for **ви**, add **-іть** or **-те**: повтори → повторіть, читай → читайте. Add будь ласка to be polite.
+**Не** goes directly before the verb it negates: я не розумію, я не знаю. "In a language" is the language name in the instrumental: українською, англійською.
+ex: Повтори! → Повторіть! = Repeat!
+ex: Говори повільніше! → Говоріть повільніше! = Speak more slowly!
 
 ## drills
-? Я не ___. | понимаю | понимаешь, понимает, понимать | I don't understand.
-  > понимаешь: Понимаешь is the ты form. With я use понимаю.
-  > понимает: Понимает is the он/она form. With я use понимаю.
-  > понимать: Понимать is the infinitive. With я you need the я form: понимаю.
-? Говорите медленнее, ___. | пожалуйста | спасибо, привет, извините | Please speak more slowly.
-  > спасибо: Спасибо is "thank you". A request takes пожалуйста — "please".
-  > привет: Привет is "hi". A polite request ends with пожалуйста.
-  > извините: Извините means "excuse me" and usually starts a request. At the end, say пожалуйста.
-? Как сказать «queen» ___? | по-русски | русский, Россия, русская | How do you say "queen" in Russian?
-  > русский: Русский is an adjective (or "the Russian language"). "In Russian", for saying something, is по-русски.
-  > Россия: Россия is the country. "In Russian" is по-русски.
-  > русская: Русская is a feminine adjective ("a Russian woman"). "In Russian" is по-русски.
-? Ты ___ по-английски? | говоришь | говорю, говорит, говорить | Do you speak English?
-  > говорю: Говорю is the я form. With ты use говоришь.
-  > говорит: Говорит is the он/она form. With ты use говоришь.
-  > говорить: Говорить is the infinitive. With ты use говоришь.
+? Я не ___. | розумію | розумієш, розуміє, розуміти | I don't understand.
+  > розумієш: Розумієш is the ти form. With я use розумію.
+  > розуміє: Розуміє is the він/вона form. With я use розумію.
+  > розуміти: Розуміти is the infinitive. With я you need the я form: розумію.
+? Говоріть повільніше, ___. | будь ласка | дякую, привіт, вибачте | Please speak more slowly.
+  > дякую: Дякую is "thank you". A request takes будь ласка — "please".
+  > привіт: Привіт is "hi". A polite request ends with будь ласка.
+  > вибачте: Вибачте means "excuse me" and usually starts a request. At the end, say будь ласка.
+? Як сказати «queen» ___? | українською | український, Україна, українська | How do you say "queen" in Ukrainian?
+  > український: Український is an adjective ("Ukrainian"). "In Ukrainian", for saying something, is українською.
+  > Україна: Україна is the country. "In Ukrainian" is українською.
+  > українська: Українська is "the Ukrainian language". "In Ukrainian" uses the instrumental: українською.
+? Ти ___ англійською? | розмовляєш | розмовляю, розмовляє, розмовляти | Do you speak English?
+  > розмовляю: Розмовляю is the я form. With ти use розмовляєш.
+  > розмовляє: Розмовляє is the він/вона form. With ти use розмовляєш.
+  > розмовляти: Розмовляти is the infinitive. With ти use розмовляєш.
 
 ## vocab
-понимАть | to understand | verb
-повторИть | to repeat | verb | Повтори / повторите.
-пожАлуйста | please; you're welcome | adverb
-говорИть | to speak, to say | verb
-немнОго | a little | adverb
-мЕдленнее | more slowly | adverb
-по-рУсски | in Russian | adverb
-по-англИйски | in English | adverb
-знать | to know | verb
-извинИте | excuse me, sorry | verb | Formal; informal: извини.
-знАчит | (it) means | verb
+розумІти | to understand | verb
+повторИти | to repeat | verb | Повтори / повторіть.
+будь лАска | please; you're welcome | phrase
+говорИти | to speak, to say | verb
+розмовлЯти | to speak, to talk | verb | Розмовляти українською = to speak Ukrainian.
+трОхи | a little | adverb
+повІльніше | more slowly | adverb
+украЇнською | in Ukrainian | adverb
+англІйською | in English | adverb
+знАти | to know | verb
+вибАчте | excuse me, sorry | verb | Formal; informal: вибач.
+означАти | to mean | verb | Що це означає? = What does it mean?
 
-# lesson a1-04 | routines | What are you doing? | Что ты делаешь?
+# lesson a1-04 | routines | What are you doing? | Що ти робиш?
 summary: Talk about what you're doing now, and say you're hungry or thirsty.
-intro: Most Russian verbs you'll meet first follow one pattern. Learn it with работать and играть, and you can use dozens of verbs.
+intro: Many Ukrainian verbs you'll meet first follow one pattern. Learn it with читати and грати, and you can use dozens of verbs.
 
 ## dialogue: A phone call
-Максим: Что|what ты|you делаешь?|are_doing = What are you doing?
-Анна: Я|I работаю.|am_working А|and ты?|you = I'm working. And you?
-Максим: Я|I учусь.|am_studying = I'm studying.
-Анна: Что|what ты|you учишь?|are_learning = What are you learning?
-Максим: Я|I учу|am_learning русский|Russian язык.|language = I'm learning Russian.
+Максим: Що|what ти|you робиш?|are_doing = What are you doing?
+Анна: Я|I працюю.|am_working А|and ти?|you = I'm working. And you?
+Максим: Я|I навчаюся.|am_studying = I'm studying.
+Анна: Що|what ти|you вчиш?|are_learning = What are you learning?
+Максим: Я|I вчу|am_learning українську|Ukrainian мову.|language = I'm learning Ukrainian.
 
 ## phrases: My day
-Сейчас|now я|I отдыхаю.|am_resting = I'm relaxing right now.
-Я|I читаю|am_reading книгу.|book = I'm reading a book.
-Утром|in_the_morning я|I пью|drink кофе.|coffee = In the morning I drink coffee.
-Вечером|in_the_evening мы|we играем|play в|(in) шахматы.|chess = In the evening we play chess.
-Я|I хочу|want есть.|to_eat = I'm hungry.
+Зараз|now я|I відпочиваю.|am_resting = I'm relaxing right now.
+Я|I читаю|am_reading книжку.|book = I'm reading a book.
+Уранці|in_the_morning я|I п'ю|drink каву.|coffee = In the morning I drink coffee.
+Увечері|in_the_evening ми|we граємо|play в|(in) шахи.|chess = In the evening we play chess.
+Я|I хочу|want їсти.|to_eat = I'm hungry.
   > Literally "I want to eat".
-Я|I хочу|want пить.|to_drink = I'm thirsty.
-Я|I хочу|want спать.|to_sleep = I'm sleepy.
+Я|I хочу|want пити.|to_drink = I'm thirsty.
+Я|I хочу|want спати.|to_sleep = I'm sleepy.
 
-## grammar: The -ю / -ешь pattern
-Verbs like **работать, делать, играть, читать** drop -ть and add these endings:
-я работа**ю**, ты работа**ешь**, он / она работа**ет**, мы работа**ем**, вы работа**ете**, они работа**ют**.
-**Учиться** means "to be studying / to be a student"; **учить** means "to learn something": учу русский язык.
-ex: Она работает дома. = She works from home.
-ex: Вы играете в шахматы? = Do you play chess?
+## grammar: The -ю / -єш pattern
+Verbs like **читати, грати, слухати** drop -ти and add these endings:
+я чита**ю**, ти чита**єш**, він / вона чита**є**, ми чита**ємо**, ви чита**єте**, вони чита**ють**.
+Verbs in **-увати** swap it for **-у-**: працювати → я працю**ю**, ти працю**єш**. **Навчатися** means "to study / to be a student"; **вчити** means "to learn something": вчу українську мову.
+ex: Вона працює вдома. = She works from home.
+ex: Ви граєте в шахи? = Do you play chess?
 
 ## drills
-? Что ты ___? | делаешь | делаю, делает, делаем | What are you doing?
-  > делаю: Делаю is the я form. With ты use делаешь.
-  > делает: Делает is the он/она form. With ты use делаешь.
-  > делаем: Делаем is the мы form. With ты use делаешь.
-? Мы ___ в шахматы. | играем | играю, играешь, играют | We play chess.
-  > играю: Играю is the я form. With мы use играем.
-  > играешь: Играешь is the ты form. With мы use играем.
-  > играют: Играют is the они form. With мы use играем.
-? Она ___ дома. | работает | работаю, работаешь, работают | She works from home.
-  > работаю: Работаю is the я form. With она use работает.
-  > работаешь: Работаешь is the ты form. With она use работает.
-  > работают: Работают is the они form. With она use работает.
-? Я хочу ___. (I'm thirsty) | пить | есть, спать, читать | I'm thirsty.
-  > есть: Есть means "to eat" — that's hunger. Thirsty is хочу пить, "I want to drink".
-  > спать: Спать is "to sleep" — that's being tired. Thirsty is хочу пить.
-  > читать: Читать is "to read". Thirsty is хочу пить.
+? Що ти ___? | робиш | роблю, робить, робимо | What are you doing?
+  > роблю: Роблю is the я form. With ти use робиш.
+  > робить: Робить is the він/вона form. With ти use робиш.
+  > робимо: Робимо is the ми form. With ти use робиш.
+? Ми ___ в шахи. | граємо | граю, граєш, грають | We play chess.
+  > граю: Граю is the я form. With ми use граємо.
+  > граєш: Граєш is the ти form. With ми use граємо.
+  > грають: Грають is the вони form. With ми use граємо.
+? Вона ___ вдома. | працює | працюю, працюєш, працюють | She works from home.
+  > працюю: Працюю is the я form. With вона use працює.
+  > працюєш: Працюєш is the ти form. With вона use працює.
+  > працюють: Працюють is the вони form. With вона use працює.
+? Я хочу ___. (I'm thirsty) | пити | їсти, спати, читати | I'm thirsty.
+  > їсти: Їсти means "to eat" — that's hunger. Thirsty is хочу пити, "I want to drink".
+  > спати: Спати is "to sleep" — that's being tired. Thirsty is хочу пити.
+  > читати: Читати is "to read". Thirsty is хочу пити.
 
 ## vocab
-дЕлать | to do, to make | verb
-рабОтать | to work | verb
-учИться | to study, to be a student | verb
-учИть | to learn (something) | verb
-сейчАс | now | adverb
-отдыхАть | to rest, to relax | verb
-читАть | to read | verb
-кнИга | book | noun, f.
-Утром | in the morning | adverb
-вЕчером | in the evening | adverb
-хотЕть | to want | verb | я хочу, ты хочешь
-есть | to eat | verb
-пить | to drink | verb
-спать | to sleep | verb
-язЫк | language; tongue | noun, m.
+робИти | to do, to make | verb | я роблю, ти робиш
+працювАти | to work | verb | я працюю, ти працюєш
+навчАтися | to study, to be a student | verb
+вчИти | to learn (something) | verb
+зАраз | now | adverb
+відпочивАти | to rest, to relax | verb
+читАти | to read | verb
+кнИжка | book | noun, f. | Also: книга.
+урАнці | in the morning | adverb
+увЕчері | in the evening | adverb
+хотІти | to want | verb | я хочу, ти хочеш
+Їсти | to eat | verb
+пИти | to drink | verb | я п'ю, ти п'єш
+спАти | to sleep | verb
+мОва | language | noun, f.
 
-# lesson a1-05 | restaurants | At the café | В кафе
+# lesson a1-05 | restaurants | At the café | У кафе
 summary: Order a drink, ask for milk or sugar, and ask how much it costs.
-intro: Two little words do a lot of work at a café: с ("with") and без ("without"). Each changes the noun after it.
+intro: Two little words do a lot of work at a café: з ("with") and без ("without"). Each changes the noun after it.
 
 ## dialogue: Ordering
-Официант: Здравствуйте!|hello Что|what будете|(you)_will заказывать?|order = Hello! What would you like to order?
-Анна: Кофе,|coffee пожалуйста.|please = A coffee, please.
-Официант: С|with молоком?|milk = With milk?
-Анна: Нет,|no без|without молока.|milk И|and ещё|also воду,|water пожалуйста.|please = No, without milk. And some water, please.
-  > вода → воду: the thing you ask for takes the accusative.
-Максим: А|and мне|for_me чай|tea с|with лимоном.|lemon = And tea with lemon for me.
-Официант: Что-нибудь|anything ещё?|else = Anything else?
-Максим: Нет,|no спасибо.|thanks Сколько|how_much это|this стоит?|costs = No, thanks. How much is it?
-Официант: Триста|three_hundred рублей.|rubles = Three hundred rubles.
+Офіціант: Добрий|good день!|day Що|what будете|(you)_will замовляти?|order = Hello! What would you like to order?
+Анна: Каву,|coffee будь|be ласка.|kind = A coffee, please.
+  > кава → каву: the thing you ask for takes the accusative.
+Офіціант: З|with молоком?|milk = With milk?
+Анна: Ні,|no без|without молока.|milk І|and ще|also воду,|water будь|be ласка.|kind = No, without milk. And some water, please.
+Максим: А|and мені|for_me чай|tea з|with лимоном.|lemon = And tea with lemon for me.
+Офіціант: Щось|something ще?|else = Anything else?
+Максим: Ні,|no дякую.|thanks Скільки|how_much це|this коштує?|costs = No, thanks. How much is it?
+Офіціант: Сто|a_hundred гривень.|hryvnias = A hundred hryvnias.
 
-## grammar: С and без
-**С** ("with") takes the instrumental: молоко → с молок**ом**, лимон → с лимон**ом**, сахар → с сахар**ом**.
-**Без** ("without") takes the genitive: молоко → без молок**а**, сахар → без сахар**а**.
-Note: **кофе** is masculine even though it ends in -е: мой кофе, чёрный кофе.
-ex: Чай с сахаром. = Tea with sugar.
-ex: Кофе без сахара. = Coffee without sugar.
+## grammar: З and без
+**З** ("with") takes the instrumental: молоко → з молок**ом**, лимон → з лимон**ом**, цукор → з цукр**ом**.
+**Без** ("without") takes the genitive: молоко → без молок**а**, цукор → без цукр**у**.
+Note: **кава** is feminine and changes like other -а nouns: каву, будь ласка (accusative), з кавою (instrumental).
+ex: Чай із цукром. = Tea with sugar.
+ex: Кава без цукру. = Coffee without sugar.
 
 ## drills
-? Кофе с ___, пожалуйста. (молоко) | молоком | молоко, молока, молоке | Coffee with milk, please.
-  > молоко: С meaning "with" takes the instrumental: с молоком.
+? Каву з ___, будь ласка. (молоко) | молоком | молоко, молока, молоці | Coffee with milk, please.
+  > молоко: З meaning "with" takes the instrumental: з молоком.
   > молока: Молока is the genitive (без молока, "without milk"). "With" needs молоком.
-  > молоке: Молоке is the prepositional (о молоке, "about milk"). "With" needs молоком.
-? Чай без ___. (сахар) | сахара | сахар, сахаром, сахаре | Tea without sugar.
-  > сахар: Без takes the genitive: без сахара.
-  > сахаром: Сахаром is the instrumental — с сахаром, "with sugar". Без needs сахара.
-  > сахаре: Сахаре is the prepositional. Без needs the genitive: сахара.
-? ___ это стоит? | Сколько | Что, Как, Где | How much is it?
-  > Что: Что is "what". Price questions use Сколько — "how much".
-  > Как: Как is "how" (in what way). "How much" is Сколько.
-  > Где: Где is "where". "How much is it?" is Сколько это стоит?
-? Что-нибудь ___? | ещё | уже, тоже, очень | Anything else?
-  > уже: Уже means "already". "Anything else?" is Что-нибудь ещё?
-  > тоже: Тоже means "also, too" (я тоже — me too). "Else" here is ещё.
-  > очень: Очень means "very" and needs a word to describe. "Else" is ещё.
+  > молоці: Молоці is the locative (у молоці, "in milk"). "With" needs молоком.
+? Чай без ___. (цукор) | цукру | цукор, цукром, цукрі | Tea without sugar.
+  > цукор: Без takes the genitive: без цукру.
+  > цукром: Цукром is the instrumental — з цукром, "with sugar". Без needs цукру.
+  > цукрі: Цукрі is the locative. Без needs the genitive: цукру.
+? ___ це коштує? | Скільки | Що, Як, Де | How much is it?
+  > Що: Що is "what". Price questions use Скільки — "how much".
+  > Як: Як is "how" (in what way). "How much" is Скільки.
+  > Де: Де is "where". "How much is it?" is Скільки це коштує?
+? Щось ___? | ще | вже, теж, дуже | Anything else?
+  > вже: Вже means "already". "Anything else?" is Щось ще?
+  > теж: Теж means "also, too" (я теж — me too). "Else" here is ще.
+  > дуже: Дуже means "very" and needs a word to describe. "Else" is ще.
 
 ## vocab
-кОфе | coffee | noun, m. | Masculine despite the -е.
+кАва | coffee | noun, f.
 чай | tea | noun, m.
 водА | water | noun, f.
 молокО | milk | noun, n.
-сАхар | sugar | noun, m.
+цУкор | sugar | noun, m. | Genitive: цукру.
 лимОн | lemon | noun, m.
-с | with | preposition | Takes the instrumental.
 без | without | preposition | Takes the genitive.
-скОлько | how much, how many | adverb
-стОит | (it) costs | verb
-ещё | more, else, still | adverb
-рубль | ruble | noun, m.
-официАнт | waiter | noun, m.
-закАзывать | to order | verb
+скІльки | how much, how many | adverb
+кОштує | (it) costs | verb
+ще | more, else, still | adverb
+грИвня | hryvnia | noun, f. | Ukraine's currency.
+офіціАнт | waiter | noun, m.
+замовлЯти | to order | verb
 
-# lesson a1-06 | family | My family | Моя семья
-summary: Introduce your family and say what you have with «у меня есть».
-intro: Russian has no verb "to have" in everyday speech. Instead you say «у меня есть» — "by me there is".
+# lesson a1-06 | family | My family | Моя родина
+summary: Introduce your family and say what you have with «у мене є».
+intro: Ukrainian has two ways to say "I have": «у мене є» — "by me there is" — and «я маю». You'll hear both; we start with «у мене є».
 
 ## phrases: Family photos
-Это|this_is моя|my семья.|family = This is my family.
-Это|this_is моя|my мама,|mom а|and это|this_is мой|my папа.|dad = This is my mom, and this is my dad.
-У|by меня|me есть|there_is брат|brother и|and сестра.|sister = I have a brother and a sister.
-Как|what его|him зовут?|(they)_call = What's his name?
-Его|him зовут|(they)_call Иван.|Ivan = His name is Ivan.
-Как|what её|her зовут?|(they)_call = What's her name?
-Её|her зовут|(they)_call Ольга.|Olga Она|she врач.|doctor = Her name is Olga. She's a doctor.
-У|by тебя|you есть|there_is дети?|children = Do you have children?
-Да,|yes у|by меня|me есть|there_is сын.|son = Yes, I have a son.
-Нет,|no у|by меня|me нет|there_is_no детей.|children = No, I don't have children.
-  > For "I don't have", use нет and put the thing in the genitive: дети → детей.
+Це|this_is моя|my родина.|family = This is my family.
+Це|this_is моя|my мама,|mom а|and це|this_is мій|my тато.|dad = This is my mom, and this is my dad.
+У|by мене|me є|there_is брат|brother і|and сестра.|sister = I have a brother and a sister.
+Як|what його|him звати?|(they)_call = What's his name?
+Його|him звати|(they)_call Іван.|Ivan = His name is Ivan.
+Як|what її|her звати?|(they)_call = What's her name?
+Її|her звати|(they)_call Ольга.|Olha Вона|she лікарка.|doctor = Her name is Olha. She's a doctor.
+У|by тебе|you є|there_is діти?|children = Do you have children?
+Так,|yes у|by мене|me є|there_is син.|son = Yes, I have a son.
+Ні,|no у|by мене|me немає|there_is_no дітей.|children = No, I don't have children.
+  > For "I don't have", use немає and put the thing in the genitive: діти → дітей.
 
-## grammar: Мой, моя, моё, мои
+## grammar: Мій, моя, моє, мої
 "My" agrees with the noun it describes. Masculine nouns usually end in a consonant, feminine nouns in -а / -я, neuter nouns in -о / -е.
-мой брат, **моя** сестра, **моё** фото, **мои** родители. **Папа** is masculine (he's a man), so it's мой папа.
-ex: Это мой брат. = This is my brother.
-ex: Это моя сестра. = This is my sister.
-ex: Это мои родители. = These are my parents.
+мій брат, **моя** сестра, **моє** фото, **мої** батьки. **Тато** ends in -о but means a man, so it's мій тато.
+ex: Це мій брат. = This is my brother.
+ex: Це моя сестра. = This is my sister.
+ex: Це мої батьки. = These are my parents.
 
 ## drills
-? Это ___ сестра. | моя | мой, моё, мои | This is my sister.
-  > мой: Мой is masculine. Сестра is feminine, so моя.
-  > моё: Моё is neuter. Сестра is feminine, so моя.
-  > мои: Мои is plural. One sister: моя.
-? Это ___ папа. | мой | моя, моё, мои | This is my dad.
-  > моя: Папа ends in -а but means a man, so it's masculine: мой папа.
-  > моё: Моё is neuter. Папа is masculine: мой.
-  > мои: Мои is plural. One dad: мой.
-? У меня ___ брат. | есть | нет, был, это | I have a brother.
-  > нет: Нет means "there isn't" (and would need брата). "I have" is у меня есть.
-  > был: Был is past ("I had"). The sentence is present: есть.
-  > это: Это means "this, it". "Have" in у меня… is есть.
-? Как ___ зовут? (her) | её | его, она, ей | What's her name?
-  > его: Его is "him". "Her" is её: Как её зовут?
-  > она: Она is "she" (the subject). Зовут needs "her" as the object: её.
-  > ей: Ей is "to her" (ей нравится). With зовут use её.
+? Це ___ сестра. | моя | мій, моє, мої | This is my sister.
+  > мій: Мій is masculine. Сестра is feminine, so моя.
+  > моє: Моє is neuter. Сестра is feminine, so моя.
+  > мої: Мої is plural. One sister: моя.
+? Це ___ тато. | мій | моя, моє, мої | This is my dad.
+  > моя: Моя is feminine. Тато is a man, so it's masculine: мій тато.
+  > моє: Тато ends in -о like neuter nouns, but it means a man, so it's masculine: мій тато.
+  > мої: Мої is plural. One dad: мій.
+? У мене ___ брат. | є | немає, був, це | I have a brother.
+  > немає: Немає means "there isn't" (and would need брата). "I have" is у мене є.
+  > був: Був is past ("I had"). The sentence is present: є.
+  > це: Це means "this, it". "Have" in у мене… is є.
+? Як ___ звати? (her) | її | його, вона, їй | What's her name?
+  > його: Його is "him". "Her" is її: Як її звати?
+  > вона: Вона is "she" (the subject). Звати needs "her" as the object: її.
+  > їй: Їй is "to her" (їй подобається). With звати use її.
 
 ## vocab
-семьЯ | family | noun, f.
+родИна | family | noun, f. | Also: сім'я.
 мАма | mom | noun, f.
-пАпа | dad | noun, m.
+тАто | dad | noun, m.
 брат | brother | noun, m.
 сестрА | sister | noun, f.
-сын | son | noun, m.
-дочь | daughter | noun, f.
-дЕти | children | noun, plural
-родИтели | parents | noun, plural
-мой | my | pronoun | моя, моё, мои
-врач | doctor | noun, m.
-у менЯ есть | I have | phrase | Literally "by me there is".
+син | son | noun, m.
+дОнька | daughter | noun, f.
+дІти | children | noun, plural
+батькИ | parents | noun, plural
+мій | my | pronoun | моя, моє, мої
+лІкар | doctor | noun, m. | Feminine: лікарка.
+у мЕне є | I have | phrase | Literally "by me there is". Also: я маю.
 
-# lesson a1-07 | numbers | Numbers and time | Числа и время
+# lesson a1-07 | numbers | Numbers and time | Числа й час
 summary: Count to twenty, tell the time, and say your age.
-intro: After a number, Russian nouns change form: one form after 1, another after 2–4, and a third after 5–20.
+intro: After a number, Ukrainian nouns change form: one form after 1, another after 2–4, and a third after 5–20. And to tell the time, Ukrainians use "first, second, third…".
 
 ## phrases: Counting and time
-Один,|one два,|two три,|three четыре,|four пять.|five = One, two, three, four, five.
-Шесть,|six семь,|seven восемь,|eight девять,|nine десять.|ten = Six, seven, eight, nine, ten.
-Сколько|how_much сейчас|now времени?|time = What time is it?
-Сейчас|now три|three часа.|hours = It's three o'clock.
-  > After 2, 3 and 4 the word is часа; after 5–20 it's часов.
-Сейчас|now пять|five часов.|hours = It's five o'clock.
-У|by меня|me пять|five минут.|minutes = I have five minutes.
-Партия|game на|for десять|ten минут.|minutes = A ten-minute game.
-Мне|to_me двадцать|twenty лет.|years = I'm twenty years old.
-  > Age uses the dative: мне, тебе, ему, ей + the number of years.
-Какой|what сегодня|today день?|day = What day is it today?
-Сегодня|today понедельник.|Monday = Today is Monday.
+Один,|one два,|two три,|three чотири,|four п'ять.|five = One, two, three, four, five.
+Шість,|six сім,|seven вісім,|eight дев'ять,|nine десять.|ten = Six, seven, eight, nine, ten.
+Котра|which година?|hour = What time is it?
+  > Literally "which hour?" — the time is given with ordinal numbers.
+Зараз|now третя|third година.|hour = It's three o'clock.
+Зараз|now п'ята|fifth година.|hour = It's five o'clock.
+У|by мене|me п'ять|five хвилин.|minutes = I have five minutes.
+Партія|game на|for десять|ten хвилин.|minutes = A ten-minute game.
+Мені|to_me двадцять|twenty років.|years = I'm twenty years old.
+  > Age uses the dative: мені, тобі, йому, їй + the number of years.
+Який|what сьогодні|today день?|day = What day is it today?
+Сьогодні|today понеділок.|Monday = Today is Monday.
 
 ## grammar: 1, 2–4, 5+
 Nouns after numbers follow a pattern:
-**1** час, минута, год · **2–4** часа, минуты, года · **5–20** часов, минут, лет.
-Numbers that end in 1 (21, 31) behave like 1; numbers ending in 2–4 (22, 33) like 2–4.
-ex: одна минута, две минуты, пять минут = one minute, two minutes, five minutes
-ex: Мне двадцать один год. = I'm twenty-one.
+**1** рік, хвилина, година · **2–4** роки, хвилини, години · **5–20** років, хвилин, годин.
+Numbers that end in 1 (21, 31) behave like 1; numbers ending in 2–4 (22, 33) like 2–4. For the time, use ordinals: перша, друга, третя… година.
+ex: одна хвилина, дві хвилини, п'ять хвилин = one minute, two minutes, five minutes
+ex: Мені двадцять один рік. = I'm twenty-one.
 
 ## drills
-? Сейчас два ___. | часа | час, часов, часы | It's two o'clock.
-  > час: Час goes with один or alone (Сейчас час). After 2, 3, 4 use часа.
-  > часов: Часов follows 5 and up (пять часов). After два use часа.
-  > часы: Часы means "a clock, a watch". After два use часа.
-? У меня десять ___. | минут | минута, минуты, минуту | I have ten minutes.
-  > минута: Минута goes with одна. From 5 up, use the genitive plural: десять минут.
-  > минуты: Минуты follows 2, 3, 4 (две минуты). After десять: минут.
-  > минуту: Минуту is the accusative singular (через минуту). After десять: минут.
-? Мне тридцать ___. | лет | год, года, годы | I'm thirty years old.
-  > год: Год follows numbers ending in 1 (двадцать один год). After тридцать: лет.
-  > года: Года follows 2–4 (два года). After тридцать: лет.
-  > годы: Годы means "years" as in an era (90-е годы). Ages from 5 up use лет.
-? ___ сейчас времени? | Сколько | Какой, Что, Где | What time is it?
-  > Какой: Какой is "which". The time question is Сколько времени? — literally "how much time".
-  > Что: Что is "what". To ask the time, say Сколько сейчас времени?
-  > Где: Где is "where". To ask the time: Сколько времени?
+? У мене дві ___. | хвилини | хвилина, хвилин, хвилину | I have two minutes.
+  > хвилина: Хвилина goes with одна. After 2, 3, 4 use хвилини.
+  > хвилин: Хвилин follows 5 and up (п'ять хвилин). After дві use хвилини.
+  > хвилину: Хвилину is the accusative singular (за хвилину). After дві: хвилини.
+? У мене десять ___. | хвилин | хвилина, хвилини, хвилину | I have ten minutes.
+  > хвилина: Хвилина goes with одна. From 5 up, use the genitive plural: десять хвилин.
+  > хвилини: Хвилини follows 2, 3, 4 (дві хвилини). After десять: хвилин.
+  > хвилину: Хвилину is the accusative singular. After десять: хвилин.
+? Мені тридцять ___. | років | рік, роки, року | I'm thirty years old.
+  > рік: Рік follows numbers ending in 1 (двадцять один рік). After тридцять: років.
+  > роки: Роки follows 2–4 (два роки). After тридцять: років.
+  > року: Року is the genitive singular (з 2020 року). Ages from 5 up use років.
+? ___ година? | Котра | Скільки, Що, Де | What time is it?
+  > Скільки: Скільки is "how much, how many". The time question is Котра година? — "which hour?".
+  > Що: Що is "what". To ask the time, say Котра година?
+  > Де: Де is "where". To ask the time: Котра година?
 
 ## vocab
 одИн | one | number
 два | two | number
 три | three | number
-четЫре | four | number
-пять | five | number
-шесть | six | number
-семь | seven | number
-вОсемь | eight | number
-дЕвять | nine | number
+чотИри | four | number
+п'ять | five | number
+шість | six | number
+сім | seven | number
+вІсім | eight | number
+дЕв'ять | nine | number
 дЕсять | ten | number
-двАдцать | twenty | number
-час | hour, o'clock | noun, m.
-минУта | minute | noun, f.
-врЕмя | time | noun, n.
-сегОдня | today | adverb | The г is pronounced like в.
-понедЕльник | Monday | noun, m.
+двАдцять | twenty | number
+годИна | hour, o'clock | noun, f. | Котра година? = What time is it?
+хвилИна | minute | noun, f.
+час | time | noun, m. | Not "hour" — that's година.
+сьогОдні | today | adverb
+понедІлок | Monday | noun, m.
 
-# lesson a1-08 | weather | What's the weather like? | Какая погода?
+# lesson a1-08 | weather | What's the weather like? | Яка погода?
 summary: Describe the weather and the seasons, and say you're hot or cold.
-intro: Russian weather sentences have no "it": just «Холодно» — "(it's) cold". Rain and snow "go": идёт дождь.
+intro: Ukrainian weather sentences have no "it": just «Холодно» — "(it's) cold". Rain and snow "go": іде дощ.
 
 ## phrases: Weather talk
-Какая|what_kind_of сегодня|today погода?|weather = What's the weather like today?
-Сегодня|today холодно.|cold = It's cold today.
-Сегодня|today тепло|warm и|and солнечно.|sunny = It's warm and sunny today.
-Идёт|goes дождь.|rain = It's raining.
-Идёт|goes снег.|snow = It's snowing.
-На|on улице|street минус|minus десять.|ten = It's minus ten outside.
-Мне|to_me холодно.|cold = I'm cold.
-  > The person who feels cold is in the dative: мне, тебе, ему, ей холодно.
-Мне|to_me жарко.|hot = I'm hot.
-Я|I люблю|love лето.|summer = I love summer.
-Зимой|in_winter в|in Москве|Moscow очень|very холодно.|cold = In winter it's very cold in Moscow.
+Яка|what_kind_of сьогодні|today погода?|weather = What's the weather like today?
+Сьогодні|today холодно.|cold = It's cold today.
+Сьогодні|today тепло|warm і|and сонячно.|sunny = It's warm and sunny today.
+Іде|goes дощ.|rain = It's raining.
+Іде|goes сніг.|snow = It's snowing.
+Надворі|outside мінус|minus десять.|ten = It's minus ten outside.
+Мені|to_me холодно.|cold = I'm cold.
+  > The person who feels cold is in the dative: мені, тобі, йому, їй холодно.
+Мені|to_me жарко.|hot = I'm hot.
+Я|I люблю|love літо.|summer = I love summer.
+Узимку|in_winter в|in Києві|Kyiv дуже|very холодно.|cold = In winter it's very cold in Kyiv.
 
 ## grammar: Seasons and "I'm cold"
-"In winter / spring / summer / autumn" is one word in Russian: **зимой, весной, летом, осенью**.
-To say how *you* feel, use the dative: **мне** холодно, **тебе** жарко? Without мне, it describes the weather.
-ex: Летом жарко. = It's hot in summer.
-ex: Тебе не холодно? = Aren't you cold?
+"In winter / spring / summer / autumn" is one word in Ukrainian: **взимку, навесні, влітку, восени** (also узимку, улітку).
+To say how *you* feel, use the dative: **мені** холодно, **тобі** жарко? Without мені, it describes the weather.
+ex: Влітку спекотно. = It's hot in summer.
+ex: Тобі не холодно? = Aren't you cold?
 
 ## drills
-? ___ снег. | Идёт | Иду, Идёшь, Идут | It's snowing.
-  > Иду: Иду is "I go". Snow is "it", so Идёт снег.
-  > Идёшь: Идёшь is the ты form. Снег takes the он form: идёт.
-  > Идут: Идут is plural ("they go"). Снег is singular: идёт.
-? Мне ___. (I'm cold) | холодно | холодный, холодная, холод | I'm cold.
-  > холодный: Холодный is an adjective ("a cold …"). Feelings with мне use the -о form: мне холодно.
-  > холодная: Холодная is a feminine adjective. With мне use холодно.
-  > холод: Холод is the noun "the cold". "I'm cold" is Мне холодно.
-? ___ очень жарко. (in summer) | Летом | Лето, Лета, Лете | It's very hot in summer.
-  > Лето: Лето is the noun "summer". "In summer" is one word: летом.
-  > Лета: Лета is the genitive. "In summer" is летом, with no preposition.
-  > Лете: Лете is the prepositional (о лете, "about summer"). "In summer" is летом.
-? Какая сегодня ___? | погода | погоду, погоды, погоде | What's the weather like today?
-  > погоду: Погоду is the accusative (an object). Here погода is the subject: Какая погода?
-  > погоды: Погоды is the genitive. The subject stays in the plain form: погода.
-  > погоде: Погоде is the prepositional (о погоде, "about the weather"). The subject is погода.
+? ___ сніг. | Іде | Іду, Ідеш, Ідуть | It's snowing.
+  > Іду: Іду is "I go". Snow is "it", so Іде сніг.
+  > Ідеш: Ідеш is the ти form. Сніг takes the він form: іде.
+  > Ідуть: Ідуть is plural ("they go"). Сніг is singular: іде.
+? Мені ___. (I'm cold) | холодно | холодний, холодна, холод | I'm cold.
+  > холодний: Холодний is an adjective ("a cold …"). Feelings with мені use the -о form: мені холодно.
+  > холодна: Холодна is a feminine adjective. With мені use холодно.
+  > холод: Холод is the noun "the cold". "I'm cold" is Мені холодно.
+? ___ дуже спекотно. (in summer) | Влітку | Літо, Літа, Літі | It's very hot in summer.
+  > Літо: Літо is the noun "summer". "In summer" is one word: влітку.
+  > Літа: Літа is the genitive. "In summer" is влітку, with no extra word.
+  > Літі: Літі is the locative (у літі is unusual). "In summer" is влітку.
+? Яка сьогодні ___? | погода | погоду, погоди, погоді | What's the weather like today?
+  > погоду: Погоду is the accusative (an object). Here погода is the subject: Яка погода?
+  > погоди: Погоди is the genitive. The subject stays in the plain form: погода.
+  > погоді: Погоді is the locative or dative. The subject is погода.
 
 ## vocab
 погОда | weather | noun, f.
 хОлодно | (it's) cold | adverb
 теплО | (it's) warm | adverb
-жАрко | (it's) hot | adverb
-сОлнечно | (it's) sunny | adverb
-дождь | rain | noun, m.
-снег | snow | noun, m.
+спекОтно | (it's) hot (weather) | adverb
+жАрко | hot (I'm hot) | adverb
+сОнячно | (it's) sunny | adverb
+дощ | rain | noun, m.
+сніг | snow | noun, m.
 зимА | winter | noun, f.
 веснА | spring | noun, f.
-лЕто | summer | noun, n.
-Осень | autumn | noun, f.
-Улица | street | noun, f. | на улице = outside
+лІто | summer | noun, n.
+Осінь | autumn | noun, f.
+надвОрі | outside | adverb
 
-# lesson a1-09 | shopping | At the store | В магазине
+# lesson a1-09 | shopping | At the store | У магазині
 summary: Find things in a shop, ask the price and pay.
-intro: «Мне нужен…» means "I need…". Like мой, the word нужен agrees with the thing you need.
+intro: «Мені потрібен…» means "I need…". Like мій, the word потрібен agrees with the thing you need.
 
 ## phrases: Shopping
-Извините,|excuse_me где|where хлеб?|bread = Excuse me, where is the bread?
-Хлеб|bread там,|there справа.|on_the_right = The bread is over there, on the right.
-Дайте,|give пожалуйста,|please бутылку|bottle воды.|of_water = A bottle of water, please.
-  > бутылка → бутылку (the thing you ask for); вода → воды ("of water").
-Сколько|how_much стоит|costs эта|this футболка?|T-shirt = How much is this T-shirt?
-Тысяча|thousand рублей.|rubles = A thousand rubles.
-Это|this дорого.|expensive = That's expensive.
-Это|this недорого.|inexpensive = That's not expensive.
-Можно|may_I заплатить|pay картой?|by_card = Can I pay by card?
-Да,|yes конечно.|of_course = Yes, of course.
-  > конечно is pronounced [коне́шно].
-Мне|to_me нужен|needed пакет.|bag = I need a bag.
+Вибачте,|excuse_me де|where хліб?|bread = Excuse me, where is the bread?
+Хліб|bread там,|there праворуч.|on_the_right = The bread is over there, on the right.
+Дайте,|give будь|be ласка,|kind пляшку|bottle води.|of_water = A bottle of water, please.
+  > пляшка → пляшку (the thing you ask for); вода → води ("of water").
+Скільки|how_much коштує|costs ця|this футболка?|T-shirt = How much is this T-shirt?
+Чотириста|four_hundred гривень.|hryvnias = Four hundred hryvnias.
+Це|this дорого.|expensive = That's expensive.
+Це|this недорого.|inexpensive = That's not expensive.
+Можна|may_I заплатити|pay карткою?|by_card = Can I pay by card?
+Так,|yes звичайно.|of_course = Yes, of course.
+Мені|to_me потрібен|needed пакет.|bag = I need a bag.
 
-## grammar: Нужен, нужна, нужно
-**Нужен** agrees with what's needed: мне нужен пакет (m), мне нужн**а** сумка (f), мне нужн**о** молоко (n), мне нужн**ы** ключи (pl).
-With a verb, always use нужно: мне нужно идти — "I need to go".
-ex: Мне нужна вода. = I need water.
-ex: Мне нужно работать. = I need to work.
+## grammar: Потрібен, потрібна, потрібне
+**Потрібен** agrees with what's needed: мені потрібен пакет (m), мені потрібн**а** сумка (f), мені потрібн**е** молоко (n), мені потрібн**і** ключі (pl).
+With a verb, use **треба** (or потрібно): мені треба йти — "I need to go".
+ex: Мені потрібна вода. = I need water.
+ex: Мені треба працювати. = I need to work.
 
 ## drills
-? Мне ___ пакет. | нужен | нужна, нужно, нужны | I need a bag.
-  > нужна: Нужна is for feminine nouns (нужна вода). Пакет is masculine: нужен.
-  > нужно: Нужно is for neuter nouns or before a verb (нужно идти). Пакет takes нужен.
-  > нужны: Нужны is plural. One пакет: нужен.
-? Мне ___ вода. | нужна | нужен, нужно, нужны | I need water.
-  > нужен: Нужен is for masculine nouns (нужен пакет). Вода is feminine: нужна.
-  > нужно: Нужно is for neuter nouns or before a verb. Вода takes нужна.
-  > нужны: Нужны is plural. Вода is singular: нужна.
-? Можно заплатить ___? (by card) | картой | карта, карту, карты | Can I pay by card?
-  > карта: "By means of" uses the instrumental, with no preposition: картой.
-  > карту: Карту is the accusative (дайте карту, "give me the card"). "By card" is картой.
-  > карты: Карты is the genitive or plural. "By card" is картой.
-? Это ___. Слишком дорого! | дорого | дёшево, далеко, хорошо | That's expensive. Too expensive!
-  > дёшево: Дёшево means "cheap" — the opposite of слишком дорого.
+? Мені ___ пакет. | потрібен | потрібна, потрібне, потрібні | I need a bag.
+  > потрібна: Потрібна is for feminine nouns (потрібна вода). Пакет is masculine: потрібен.
+  > потрібне: Потрібне is for neuter nouns (потрібне молоко). Пакет takes потрібен.
+  > потрібні: Потрібні is plural. One пакет: потрібен.
+? Мені ___ вода. | потрібна | потрібен, потрібне, потрібні | I need water.
+  > потрібен: Потрібен is for masculine nouns (потрібен пакет). Вода is feminine: потрібна.
+  > потрібне: Потрібне is for neuter nouns. Вода takes потрібна.
+  > потрібні: Потрібні is plural. Вода is singular: потрібна.
+? Можна заплатити ___? (by card) | карткою | картка, картку, картки | Can I pay by card?
+  > картка: "By means of" uses the instrumental, with no preposition: карткою.
+  > картку: Картку is the accusative (дайте картку, "give me the card"). "By card" is карткою.
+  > картки: Картки is the genitive or plural. "By card" is карткою.
+? Це ___. Занадто дорого! | дорого | дешево, далеко, добре | That's expensive. Too expensive!
+  > дешево: Дешево means "cheap" — the opposite of занадто дорого.
   > далеко: Далеко means "far". The next sentence is about price: дорого.
-  > хорошо: Хорошо means "good". "Too expensive!" calls for дорого.
+  > добре: Добре means "good". "Too expensive!" calls for дорого.
 
 ## vocab
 магазИн | store, shop | noun, m.
-хлеб | bread | noun, m.
-где | where | adverb
+хліб | bread | noun, m.
+де | where | adverb
 там | there | adverb
-спрАва | on the right | adverb
-слЕва | on the left | adverb
-бутЫлка | bottle | noun, f.
+прАворуч | on the right | adverb
+лІворуч | on the left | adverb
+плЯшка | bottle | noun, f.
 дОрого | expensive | adverb
-дёшево | cheap | adverb
-заплатИть | to pay | verb
-кАрта | card; map | noun, f.
-конЕчно | of course | adverb | Pronounced [коне́шно].
-нУжен | needed | short adjective | нужна, нужно, нужны
+дЕшево | cheap | adverb
+заплатИти | to pay | verb
+кАртка | (bank) card | noun, f.
+звичАйно | of course | adverb
+потрІбен | needed | adjective | потрібна, потрібне, потрібні
 пакЕт | bag (plastic) | noun, m.
+трЕба | (it's) necessary | adverb | Мені треба… = I need to…
 
-# lesson a1-10 | directions | Where is the metro? | Где метро?
+# lesson a1-10 | directions | Where is the metro? | Де метро?
 summary: Ask for directions and understand the answer.
-intro: Listen for налево ("to the left") and направо ("to the right"). Compare them with слева and справа ("on the left / right").
+intro: Listen for наліво ("to the left") and направо ("to the right"). Compare them with зліва and справа ("on the left / right"). Ліворуч and праворуч work for both.
 
 ## phrases: On the street
-@formal Извините,|excuse_me где|where метро?|metro = Excuse me, where's the metro?
-@formal Идите|go прямо,|straight потом|then налево.|to_the_left = Go straight, then left.
-Это|this далеко?|far = Is it far?
-Нет,|no это|this близко.|close = No, it's close.
-Пять|five минут|minutes пешком.|on_foot = Five minutes on foot.
-Где|where здесь|here туалет?|restroom = Where's the restroom here?
-@formal Поверните|turn направо.|to_the_right = Turn right.
-Музей|museum рядом|next с|to парком.|park = The museum is next to the park.
-Я|I не|not знаю,|know где|where это.|this = I don't know where that is.
-@formal Покажите|show на|on карте,|map пожалуйста.|please = Please show me on the map.
+@formal Вибачте,|excuse_me де|where метро?|metro = Excuse me, where's the metro?
+@formal Ідіть|go прямо,|straight потім|then наліво.|to_the_left = Go straight, then left.
+Це|this далеко?|far = Is it far?
+Ні,|no це|this близько.|close = No, it's close.
+П'ять|five хвилин|minutes пішки.|on_foot = Five minutes on foot.
+Де|where тут|here туалет?|restroom = Where's the restroom here?
+@formal Поверніть|turn направо.|to_the_right = Turn right.
+Музей|museum поруч|next із|to парком.|park = The museum is next to the park.
+Я|I не|not знаю,|know де|where це.|this = I don't know where that is.
+@formal Покажіть|show на|on мапі,|map будь|be ласка.|kind = Please show me on the map.
 
 ## grammar: Where to vs where
-**Налево / направо** answer "which way?": поверните налево. **Слева / справа** answer "where?": магазин слева.
-Formal requests end in **-ите**: идите, поверните, покажите.
+**Наліво / направо** answer "which way?": поверніть наліво. **Зліва / справа** answer "where?": магазин справа. **Ліворуч / праворуч** can do both jobs.
+Formal requests end in **-іть**: ідіть, поверніть, покажіть.
 ex: Аптека справа. = The pharmacy is on the right.
-ex: Поверните налево. = Turn left.
+ex: Поверніть наліво. = Turn left.
 
 ## drills
-? Идите ___, потом направо. (straight) | прямо | право, правая, прямой | Go straight, then right.
+? Ідіть ___, потім направо. (straight) | прямо | право, права, прямий | Go straight, then right.
   > право: Право means "a right" (legal). "Straight ahead" is прямо.
-  > правая: Правая is "right-hand", an adjective. "Straight" is прямо.
-  > прямой: Прямой is an adjective ("a straight line"). With идите you need the adverb: прямо.
-? Это ___? Нет, близко. | далеко | долго, дорого, далёкий | Is it far? No, it's close.
-  > долго: Долго is "for a long time". The answer близко (close) shows the question was about distance: далеко.
-  > дорого: Дорого is "expensive". Близко answers далеко, "far".
-  > далёкий: Далёкий is an adjective ("a distant …"). After это use the adverb: далеко.
-? Музей рядом с ___. | парком | парк, парка, парке | The museum is next to the park.
-  > парк: Рядом с takes the instrumental: рядом с парком.
-  > парка: Парка is the genitive. Рядом с needs парком.
-  > парке: Парке is the prepositional (в парке, "in the park"). Рядом с needs парком.
-? Поверните ___. (to the left) | налево | слева, левый, лево | Turn left.
-  > слева: Слева means "on the left" (where something is). A direction to turn is налево.
-  > левый: Левый is an adjective ("left-hand"). The direction is налево.
-  > лево: Лево isn't used on its own. "To the left" is налево.
+  > права: Права means "rights" or "right-hand" (feminine). "Straight" is прямо.
+  > прямий: Прямий is an adjective ("a straight line"). With ідіть you need the adverb: прямо.
+? Це ___? Ні, близько. | далеко | довго, дорого, далекий | Is it far? No, it's close.
+  > довго: Довго is "for a long time". The answer близько (close) shows the question was about distance: далеко.
+  > дорого: Дорого is "expensive". Близько answers далеко, "far".
+  > далекий: Далекий is an adjective ("a distant …"). After це use the adverb: далеко.
+? Музей поруч із ___. | парком | парк, парку, парка | The museum is next to the park.
+  > парк: Поруч із takes the instrumental: поруч із парком.
+  > парку: Парку is the locative (у парку, "in the park"). Поруч із needs парком.
+  > парка: Парка is a jacket — a parka! The park, after поруч із, is парком.
+? Поверніть ___. (to the left) | наліво | зліва, лівий, ліво | Turn left.
+  > зліва: Зліва means "on the left" (where something is). A direction to turn is наліво.
+  > лівий: Лівий is an adjective ("left-hand"). The direction is наліво.
+  > ліво: Ліво isn't used on its own. "To the left" is наліво (or ліворуч).
 
 ## vocab
 метрО | metro, subway | noun, n.
 прЯмо | straight ahead | adverb
-налЕво | to the left | adverb
+налІво | to the left | adverb
 напрАво | to the right | adverb
-далекО | far | adverb
-блИзко | close, near | adverb
-пешкОм | on foot | adverb
-здесь | here | adverb
+зліва | on the left | adverb
+спрАва | on the right | adverb
+далЕко | far | adverb
+блИзько | close, near | adverb
+пІшки | on foot | adverb
+тут | here | adverb
 туалЕт | restroom | noun, m.
 музЕй | museum | noun, m.
 парк | park | noun, m.
-рЯдом | nearby, next to | adverb
-потОм | then, later | adverb
+пОруч | nearby, next to | adverb
+пОтім | then, later | adverb
+мАпа | map | noun, f.
 
-# lesson a1-11 | chess_vocab | The pieces | Фигуры на доске
-summary: Name every chess piece and the board in Russian.
-intro: Some Russian piece names are surprising: the knight is a "horse", the bishop is an "elephant", and the queen is ферзь, a word that came from Persian.
+# lesson a1-11 | chess_vocab | The pieces | Фігури на дошці
+summary: Name every chess piece and the board in Ukrainian.
+intro: Some Ukrainian piece names are surprising: the knight is a "horse" (кінь), the bishop is an "elephant" (слон), the rook is тура, and the queen is ферзь, a word that came from Persian.
 
 ## phrases: Around the board
-Это|this_is шахматная|chess доска.|board = This is a chessboard.
-Это|this_is пешка.|pawn = This is a pawn.
-Это|this_is конь,|knight а|and это|this_is слон.|bishop = This is a knight, and this is a bishop.
-  > Конь literally means "horse" and слон means "elephant".
-Ладья|rook стоит|stands в|in углу.|corner = The rook stands in the corner.
-Ферзь|queen —|(is) сильная|strong фигура.|piece = The queen is a strong piece.
-Где|where король?|king = Where's the king?
-Король|king здесь.|here = The king is here.
-Белые|white фигуры|pieces и|and чёрные|black фигуры.|pieces = White pieces and black pieces.
-У|by меня|me белые.|white = I have white.
-Сколько|how_many пешек?|pawns Восемь.|eight = How many pawns? Eight.
+Це|this_is шахова|chess дошка.|board = This is a chessboard.
+Це|this_is пішак.|pawn = This is a pawn.
+Це|this_is кінь,|knight а|and це|this_is слон.|bishop = This is a knight, and this is a bishop.
+  > Кінь literally means "horse" and слон means "elephant".
+Тура|rook стоїть|stands у|in кутку.|corner = The rook stands in the corner.
+Ферзь|queen —|(is) сильна|strong фігура.|piece = The queen is a strong piece.
+Де|where король?|king = Where's the king?
+Король|king тут.|here = The king is here.
+Білі|white фігури|pieces і|and чорні|black фігури.|pieces = White pieces and black pieces.
+У|by мене|me білі.|white = I have white.
+Скільки|how_many пішаків?|pawns Вісім.|eight = How many pawns? Eight.
 
 ## grammar: Pieces have gender
-**Пешка** and **ладья** are feminine; **конь, слон, ферзь, король** are masculine. Adjectives agree: сильн**ая** пешка, сильн**ый** конь.
-**Фигура** ("piece") is feminine, so: Ферзь — сильная фигура. Chess players never call the queen королева; it's always **ферзь**.
-ex: Это мой конь. = This is my knight.
-ex: Это моя ладья. = This is my rook.
+**Тура** is feminine; **пішак, кінь, слон, ферзь, король** are masculine. Adjectives agree: сильн**а** тура, сильн**ий** кінь.
+**Фігура** ("piece") is feminine, so: Ферзь — сильна фігура. Chess players never call the queen королева; it's always **ферзь**.
+ex: Це мій кінь. = This is my knight.
+ex: Це моя тура. = This is my rook.
 
 ## drills
-? Ферзь — ___ фигура. | сильная | сильный, сильное, сильные | The queen is a strong piece.
-  > сильный: Сильный is masculine. The adjective agrees with фигура (feminine), not ферзь: сильная.
-  > сильное: Сильное is neuter. Фигура is feminine: сильная.
-  > сильные: Сильные is plural. One фигура: сильная.
-? Это мой ___. (knight) | конь | пешка, ладья, доска | This is my knight.
-  > пешка: Пешка is a pawn (and feminine — it would be моя). Knight is конь.
-  > ладья: Ладья is a rook. Knight is конь.
-  > доска: Доска is the board. Knight is конь.
-? У меня восемь ___. (pawns) | пешек | пешка, пешки, пешку | I have eight pawns.
-  > пешка: Пешка goes with одна. From 5 up, use the genitive plural: восемь пешек.
-  > пешки: Пешки follows 2–4 (три пешки). After восемь: пешек.
-  > пешку: Пешку is the accusative singular (беру пешку). After восемь: пешек.
-? Это моя ___. (rook) | ладья | конь, слон, король | This is my rook.
-  > конь: Конь is a knight (and masculine — it would be мой). Rook is ладья.
-  > слон: Слон is a bishop. Rook is ладья.
-  > король: Король is the king. Rook is ладья.
+? Ферзь — ___ фігура. | сильна | сильний, сильне, сильні | The queen is a strong piece.
+  > сильний: Сильний is masculine. The adjective agrees with фігура (feminine), not ферзь: сильна.
+  > сильне: Сильне is neuter. Фігура is feminine: сильна.
+  > сильні: Сильні is plural. One фігура: сильна.
+? Це мій ___. (knight) | кінь | пішак, тура, дошка | This is my knight.
+  > пішак: Пішак is a pawn. Knight is кінь.
+  > тура: Тура is a rook (and feminine — it would be моя). Knight is кінь.
+  > дошка: Дошка is the board. Knight is кінь.
+? У мене вісім ___. (pawns) | пішаків | пішак, пішаки, пішака | I have eight pawns.
+  > пішак: Пішак goes with один. From 5 up, use the genitive plural: вісім пішаків.
+  > пішаки: Пішаки follows 2–4 (три пішаки). After вісім: пішаків.
+  > пішака: Пішака is the singular object (беру пішака). After вісім: пішаків.
+? Це моя ___. (rook) | тура | кінь, слон, король | This is my rook.
+  > кінь: Кінь is a knight (and masculine — it would be мій). Rook is тура.
+  > слон: Слон is a bishop. Rook is тура.
+  > король: Король is the king. Rook is тура.
 
 ## vocab
-шАхматы | chess | noun, plural
-доскА | board | noun, f.
-фигУра | piece | noun, f.
-пЕшка | pawn | noun, f.
-конь | knight | noun, m. | Literally "horse".
+шАхи | chess | noun, plural
+дошкА | board | noun, f.
+фігУра | piece | noun, f.
+пішАк | pawn | noun, m.
+кінь | knight | noun, m. | Literally "horse".
 слон | bishop | noun, m. | Literally "elephant".
-ладьЯ | rook | noun, f.
+тУра | rook | noun, f.
 ферзь | queen (chess) | noun, m.
 корОль | king | noun, m.
-бЕлые | white (pieces) | adjective, plural
-чёрные | black (pieces) | adjective, plural
-сИльный | strong | adjective
-Угол | corner | noun, m. | в углу = in the corner
+бІлі | white (pieces) | adjective, plural
+чОрні | black (pieces) | adjective, plural
+сИльний | strong | adjective
+кут | corner | noun, m. | у кутку = in the corner
 
-# lesson a1-12 | chess_talk | Let's play! | Давай сыграем!
+# lesson a1-12 | chess_talk | Let's play! | Зіграймо!
 summary: Start a game, choose colours and talk about whose move it is.
-intro: In Russian you play "with white": играть белыми. That form — the instrumental — also appears in «хожу конём», "I move my knight".
+intro: In Ukrainian you play "with white": грати білими. That form — the instrumental — also appears in «ходжу конем», "I move my knight".
 
 ## dialogue: A friendly game
-Максим: Давай|let's сыграем|play в|(at) шахматы!|chess = Let's play chess!
-Анна: Давай!|let's Ты|you играешь|play белыми|(with)_white или|or чёрными?|(with)_black = Sure! Are you playing white or black?
-Максим: Белыми.|(with)_white = White.
-Анна: Хорошо.|good Твой|your ход.|move = Okay. Your move.
-Максим: Я|I хожу|move пешкой.|(with)_a_pawn = I'm moving a pawn.
-Анна: Теперь|now мой|my ход.|move = Now it's my move.
+Максим: Давай|let's зіграємо|play в|(at) шахи!|chess = Let's play chess!
+Анна: Давай!|let's Ти|you граєш|play білими|(with)_white чи|or чорними?|(with)_black = Sure! Are you playing white or black?
+Максим: Білими.|(with)_white = White.
+Анна: Добре.|okay Твій|your хід.|move = Okay. Your move.
+Максим: Я|I ходжу|move пішаком.|(with)_a_pawn = I'm moving a pawn.
+Анна: Тепер|now мій|my хід.|move = Now it's my move.
 Максим: Шах!|check = Check!
-Анна: Ой!|oh Хороший|good ход!|move = Oh! Good move!
+Анна: Ой!|oh Гарний|good хід!|move = Oh! Good move!
 
 ## phrases: At the end
-@formal Ваш|your ход.|move = Your move. (formal)
-Хорошая|good партия!|game = Good game!
-Спасибо|thanks за|for игру!|the_game = Thanks for the game!
-Сыграем|(shall_we)_play ещё?|again = Shall we play again?
+@formal Ваш|your хід.|move = Your move. (formal)
+Гарна|good партія!|game = Good game!
+Дякую|thanks за|for гру!|the_game = Thanks for the game!
+Зіграємо|(shall_we)_play ще?|again = Shall we play again?
 
 ## grammar: Playing "with" a piece
-After **играть** (colours) and **ходить** (pieces), Russian uses the instrumental case:
-играть бел**ыми** / чёрн**ыми** · ходить пешк**ой**, кон**ём**, слон**ом**, ладь**ёй**, ферз**ём**, корол**ём**.
-ex: Я играю чёрными. = I'm playing black.
-ex: Я хожу конём. = I'm moving my knight.
+After **грати** (colours) and **ходити** (pieces), Ukrainian uses the instrumental case:
+грати біл**ими** / чорн**ими** · ходити пішак**ом**, кон**ем**, слон**ом**, тур**ою**, ферз**ем**, корол**ем**.
+ex: Я граю чорними. = I'm playing black.
+ex: Я ходжу конем. = I'm moving my knight.
 
 ## drills
-? Ты играешь ___? (white) | белыми | белые, белый, белая | Are you playing white?
-  > белые: Белые is "White" as a subject (белые выиграли). Playing a colour uses the instrumental: играть белыми.
-  > белый: Белый is the masculine adjective "white". Playing a colour: белыми.
-  > белая: Белая is the feminine adjective. Playing a colour: белыми.
-? Твой ___. | ход | ходить, хожу, ходы | Your move.
-  > ходить: Ходить is the verb "to move, to walk". "Your move" needs the noun: ход.
-  > хожу: Хожу is "I move". The noun is ход: Твой ход.
-  > ходы: Ходы is plural ("moves") and would need твои. One move: ход.
-? Я хожу ___. (конь) | конём | конь, коня, коню | I'm moving my knight.
-  > конь: Moving a piece uses the instrumental: ходить конём.
-  > коня: Коня is the accusative (беру коня, "I take the knight"). Moving it: конём.
-  > коню: Коню is the dative ("to the knight"). Moving it: конём.
-? Спасибо за ___! | игру | игра, игры, игре | Thanks for the game!
-  > игра: За meaning "for" takes the accusative: спасибо за игру.
-  > игры: Игры is the genitive or plural. За needs игру.
-  > игре: Игре is the prepositional (об игре). За needs игру.
+? Ти граєш ___? (white) | білими | білі, білий, біла | Are you playing white?
+  > білі: Білі is "White" as a subject (білі виграли). Playing a colour uses the instrumental: грати білими.
+  > білий: Білий is the masculine adjective "white". Playing a colour: білими.
+  > біла: Біла is the feminine adjective. Playing a colour: білими.
+? Твій ___. | хід | ходити, ходжу, ходи | Your move.
+  > ходити: Ходити is the verb "to move, to walk". "Your move" needs the noun: хід.
+  > ходжу: Ходжу is "I move". The noun is хід: Твій хід.
+  > ходи: Ходи is plural ("moves") and would need твої. One move: хід.
+? Я ходжу ___. (кінь) | конем | кінь, коня, коневі | I'm moving my knight.
+  > кінь: Moving a piece uses the instrumental: ходити конем.
+  > коня: Коня is the accusative (беру коня, "I take the knight"). Moving it: конем.
+  > коневі: Коневі is the dative ("to the knight"). Moving it: конем.
+? Дякую за ___! | гру | гра, гри, грі | Thanks for the game!
+  > гра: За meaning "for" takes the accusative: дякую за гру.
+  > гри: Гри is the genitive. За needs гру.
+  > грі: Грі is the locative (у грі). За needs гру.
 
 ## vocab
-игрАть | to play | verb
-сыгрАть | to play (a game) | verb | Perfective of играть.
-ход | move, turn | noun, m.
-твой | your (ты) | pronoun
-ваш | your (вы) | pronoun
+грАти | to play | verb
+зігрАти | to play (a game) | verb | Perfective of грати.
+хід | move, turn | noun, m.
+твій | your (ти) | pronoun
+ваш | your (ви) | pronoun
 шах | check | noun, m.
 мат | checkmate | noun, m.
-пАртия | game (of chess) | noun, f.
-игрА | game | noun, f.
-ходИть | to move (a piece); to walk | verb | я хожу, ты ходишь
+пАртія | game (of chess) | noun, f.
+гра | game | noun, f.
+ходИти | to move (a piece); to walk | verb | я ходжу, ти ходиш
 давАй | let's | particle
-тепЕрь | now | adverb
+тепЕр | now | adverb
 
-# lesson a1-13 | hobbies | Hobbies | Хобби
-summary: Say what you like doing — and learn the difference between играть в and играть на.
-intro: Two common ways to say "I like": я люблю (I love, I like doing) and мне нравится (it pleases me).
+# lesson a1-13 | hobbies | Hobbies | Хобі
+summary: Say what you like doing — and learn the difference between грати в and грати на.
+intro: Two common ways to say "I like": я люблю (I love, I like doing) and мені подобається (it pleases me).
 
 ## phrases: Free time
-Что|what ты|you любишь|like делать?|to_do = What do you like to do?
-Я|I люблю|like музыку|music и|and спорт.|sport = I love music and sports.
-Я|I играю|play в|(at) шахматы|chess и|and в|(at) футбол.|football = I play chess and soccer.
-  > Games and sports: играть в + the game.
-Я|I играю|play на|on гитаре.|guitar = I play the guitar.
-  > Instruments: играть на + the instrument.
-Мне|to_me нравится|is_pleasing читать.|to_read = I like reading.
-Мне|to_me нравятся|are_pleasing фильмы.|films = I like movies.
-  > нравится for one thing or an activity; нравятся for several things.
-Ты|you любишь|like готовить?|to_cook = Do you like cooking?
-Не|not очень.|very = Not really.
-По|on выходным|weekends я|I гуляю|stroll в|in парке.|park = On weekends I go for walks in the park.
+Що|what ти|you любиш|like робити?|to_do = What do you like to do?
+Я|I люблю|like музику|music і|and спорт.|sport = I love music and sports.
+Я|I граю|play в|(at) шахи|chess і|and у|(at) футбол.|football = I play chess and soccer.
+  > Games and sports: грати в (or у) + the game.
+Я|I граю|play на|on гітарі.|guitar = I play the guitar.
+  > Instruments: грати на + the instrument.
+Мені|to_me подобається|is_pleasing читати.|to_read = I like reading.
+Мені|to_me подобаються|are_pleasing фільми.|films = I like movies.
+  > подобається for one thing or an activity; подобаються for several things.
+Ти|you любиш|like готувати?|to_cook = Do you like cooking?
+Не|not дуже.|very = Not really.
+На|on вихідних|weekend я|I гуляю|stroll в|in парку.|park = On weekends I go for walks in the park.
 
 ## grammar: В or на?
-**Играть в** + game or sport: в шахматы, в футбол, в теннис.
-**Играть на** + musical instrument: на гитаре, на пианино.
-**Мне нравится** + one thing or a verb; **мне нравятся** + several things.
-ex: Мне нравится этот город. = I like this city.
-ex: Мне нравятся эти книги. = I like these books.
+**Грати в** + game or sport: в шахи, у футбол, у теніс.
+**Грати на** + musical instrument: на гітарі, на піаніно.
+**Мені подобається** + one thing or a verb; **мені подобаються** + several things.
+ex: Мені подобається це місто. = I like this city.
+ex: Мені подобаються ці книжки. = I like these books.
 
 ## drills
-? Я играю ___ шахматы. | в | на, с, о | I play chess.
-  > на: Играть на is for musical instruments (на гитаре). Games take в: играть в шахматы.
-  > с: С means "with". Games take в: играть в шахматы.
-  > о: О means "about". Games take в: играть в шахматы.
-? Я играю ___ пианино. | на | в, с, о | I play the piano.
-  > в: Играть в is for games and sports (в шахматы). Instruments take на: играть на пианино.
-  > с: С means "with". Instruments take на: играть на пианино.
-  > о: О means "about". Instruments take на: играть на пианино.
-? Мне ___ фильмы. | нравятся | нравится, нравлюсь, нравишься | I like movies.
-  > нравится: Нравится is for one thing. Фильмы is plural: нравятся.
-  > нравлюсь: Нравлюсь means "I am liked" (я нравлюсь). The films are what's liked: нравятся.
-  > нравишься: Нравишься is "you are liked" (ты мне нравишься — I like you). Films take нравятся.
-? Что ты ___ делать? | любишь | люблю, любит, любить | What do you like to do?
-  > люблю: Люблю is the я form. With ты use любишь.
-  > любит: Любит is the он/она form. With ты use любишь.
-  > любить: Любить is the infinitive. With ты use любишь.
+? Я граю ___ шахи. | в | на, з, про | I play chess.
+  > на: Грати на is for musical instruments (на гітарі). Games take в: грати в шахи.
+  > з: З means "with". Games take в: грати в шахи.
+  > про: Про means "about". Games take в: грати в шахи.
+? Я граю ___ піаніно. | на | в, з, про | I play the piano.
+  > в: Грати в is for games and sports (в шахи). Instruments take на: грати на піаніно.
+  > з: З means "with". Instruments take на: грати на піаніно.
+  > про: Про means "about". Instruments take на: грати на піаніно.
+? Мені ___ фільми. | подобаються | подобається, подобаюся, подобаєшся | I like movies.
+  > подобається: Подобається is for one thing. Фільми is plural: подобаються.
+  > подобаюся: Подобаюся means "I am liked" (я подобаюся). The films are what's liked: подобаються.
+  > подобаєшся: Подобаєшся is "you are liked" (ти мені подобаєшся — I like you). Films take подобаються.
+? Що ти ___ робити? | любиш | люблю, любить, любити | What do you like to do?
+  > люблю: Люблю is the я form. With ти use любиш.
+  > любить: Любить is the він/вона form. With ти use любиш.
+  > любити: Любити is the infinitive. With ти use любиш.
 
 ## vocab
-любИть | to love, to like | verb | я люблю, ты любишь
-мУзыка | music | noun, f.
+любИти | to love, to like | verb | я люблю, ти любиш
+мУзика | music | noun, f.
 спорт | sport | noun, m.
 футбОл | soccer, football | noun, m.
-гитАра | guitar | noun, f.
-нрАвиться | to be pleasing | verb | мне нравится = I like
-фильм | film, movie | noun, m.
-готОвить | to cook; to prepare | verb
-гулЯть | to stroll, to walk | verb
-выходнЫе | weekend | noun, plural
+гітАра | guitar | noun, f.
+подОбатися | to be pleasing | verb | мені подобається = I like
+фільм | film, movie | noun, m.
+готувАти | to cook; to prepare | verb
+гулЯти | to stroll, to walk | verb
+вихіднІ | weekend | noun, plural
 
-# lesson a1-14 | grammar | He, she, it: gender | Он, она, оно
-summary: Every Russian noun has a gender. Learn to spot it and use the right pronoun.
-intro: Things are "he", "she" or "it" in Russian depending on the word's ending, not on what they are.
+# lesson a1-14 | grammar | He, she, it: gender | Він, вона, воно
+summary: Every Ukrainian noun has a gender. Learn to spot it and use the right pronoun.
+intro: Things are "he", "she" or "it" in Ukrainian depending on the word's ending, not on what they are.
 
 ## phrases: Who and what
-Я|I играю,|play ты|you играешь.|play = I play, you play.
-Он|he играет,|plays она|she играет.|plays = He plays, she plays.
-Мы|we играем,|play вы|you играете,|play они|they играют.|play = We play, you play, they play.
-Это|this_is мой|my стол.|table = This is my table.
-Это|this_is моя|my книга.|book = This is my book.
-Это|this_is моё|my окно.|window = This is my window.
-Это|this_is мои|my друзья.|friends = These are my friends.
-Где|where телефон?|phone Вот|here_is он.|it = Where's the phone? Here it is.
-  > Телефон is masculine, so "it" is он.
-Где|where книга?|book Вот|here_is она.|it = Where's the book? Here it is.
+Я|I граю,|play ти|you граєш.|play = I play, you play.
+Він|he грає,|plays вона|she грає.|plays = He plays, she plays.
+Ми|we граємо,|play ви|you граєте,|play вони|they грають.|play = We play, you play, they play.
+Це|this_is мій|my стіл.|table = This is my table.
+Це|this_is моя|my книжка.|book = This is my book.
+Це|this_is моє|my вікно.|window = This is my window.
+Це|this_is мої|my друзі.|friends = These are my friends.
+Де|where телефон?|phone Ось|here_is він.|it = Where's the phone? Here it is.
+  > Телефон is masculine, so "it" is він.
+Де|where книжка?|book Ось|here_is вона.|it = Where's the book? Here it is.
 
 ## grammar: Three genders
-**Masculine:** ends in a consonant or -й (стол, музей), sometimes -ь (конь). **Feminine:** ends in -а / -я (книга, неделя), sometimes -ь (ночь, дверь). **Neuter:** ends in -о / -е (окно, море).
-For a word ending in -ь, check the dictionary. The pronoun matches the noun: стол → он, книга → она, окно → оно.
-ex: Где окно? Вот оно. = Where's the window? Here it is.
-ex: Где мой конь? Вот он. = Where's my knight? Here it is.
+**Masculine:** ends in a consonant or -й (стіл, музей), sometimes -ь (кінь, день). **Feminine:** ends in -а / -я (книжка, неділя), sometimes -ь (ніч, сіль). **Neuter:** ends in -о / -е (вікно, море) or -я with a doubled consonant (життя).
+For a word ending in -ь, check the dictionary. The pronoun matches the noun: стіл → він, книжка → вона, вікно → воно.
+ex: Де вікно? Ось воно. = Where's the window? Here it is.
+ex: Де мій кінь? Ось він. = Where's my knight? Here it is.
 
 ## drills
-? Где окно? Вот ___. | оно | он, она, они | Where's the window? Here it is.
-  > он: Он replaces masculine nouns. Окно is neuter (ends in -о): оно.
-  > она: Она replaces feminine nouns. Окно is neuter: оно.
-  > они: Они is plural. One окно: оно.
-? Где книга? Вот ___. | она | он, оно, они | Where's the book? Here it is.
-  > он: Он replaces masculine nouns. Книга is feminine (ends in -а): она.
-  > оно: Оно replaces neuter nouns. Книга is feminine: она.
-  > они: Они is plural. One книга: она.
-? Они ___ в шахматы. | играют | играет, играем, играешь | They play chess.
-  > играет: Играет is the он/она form. With они use играют.
-  > играем: Играем is the мы form. With они use играют.
-  > играешь: Играешь is the ты form. With они use играют.
-? Это ___ друзья. | мои | мой, моя, моё | These are my friends.
-  > мой: Мой is masculine singular. Друзья is plural: мои.
-  > моя: Моя is feminine singular. Друзья is plural: мои.
-  > моё: Моё is neuter singular. Друзья is plural: мои.
+? Де вікно? Ось ___. | воно | він, вона, вони | Where's the window? Here it is.
+  > він: Він replaces masculine nouns. Вікно is neuter (ends in -о): воно.
+  > вона: Вона replaces feminine nouns. Вікно is neuter: воно.
+  > вони: Вони is plural. One вікно: воно.
+? Де книжка? Ось ___. | вона | він, воно, вони | Where's the book? Here it is.
+  > він: Він replaces masculine nouns. Книжка is feminine (ends in -а): вона.
+  > воно: Воно replaces neuter nouns. Книжка is feminine: вона.
+  > вони: Вони is plural. One книжка: вона.
+? Вони ___ в шахи. | грають | грає, граємо, граєш | They play chess.
+  > грає: Грає is the він/вона form. With вони use грають.
+  > граємо: Граємо is the ми form. With вони use грають.
+  > граєш: Граєш is the ти form. With вони use грають.
+? Це ___ друзі. | мої | мій, моя, моє | These are my friends.
+  > мій: Мій is masculine singular. Друзі is plural: мої.
+  > моя: Моя is feminine singular. Друзі is plural: мої.
+  > моє: Моє is neuter singular. Друзі is plural: мої.
 
 ## vocab
 я | I | pronoun
-ты | you (informal) | pronoun
-он | he, it | pronoun
-онА | she, it | pronoun
-онО | it | pronoun
-мы | we | pronoun
-вы | you (formal, plural) | pronoun
-онИ | they | pronoun
-стол | table | noun, m.
-окнО | window | noun, n.
-друг | friend | noun, m. | Plural: друзья.
+ти | you (informal) | pronoun
+він | he, it | pronoun
+вонА | she, it | pronoun
+вонО | it | pronoun
+ми | we | pronoun
+ви | you (formal, plural) | pronoun
+вонИ | they | pronoun
+стіл | table | noun, m.
+вікнО | window | noun, n.
+друг | friend | noun, m. | Plural: друзі.
 телефОн | phone | noun, m.
-вот | here is | particle
+ось | here is | particle
 
-# lesson a1-15 | meeting | Where do you live? | Где ты живёшь?
+# lesson a1-15 | meeting | Where do you live? | Де ти живеш?
 summary: Say where you live, when you moved, who you live with and what's near your home.
 intro: A conversation lesson: every answer leads to the next question. Listen to each question and answer separately, say the answers out loud, and look at the follow-up questions under each answer — they show where the conversation could go next.
 partner: Anya, your new neighbour
 
 ## conversation: A new neighbour
-Аня: Где|where ты|you живёшь?|live = Where do you live?
-Алекс: Я|I живу|live во|in Флориде.|Florida Здесь|here всегда|always тепло!|warm = I live in Florida. It's always warm here!
-  > Флорида → во Флориде: after в (in), a place takes the prepositional case, usually -е. В becomes во before в or ф plus a consonant.
-  + Тебе нравится жара? = Do you like the heat?
-  + Тебе нравится твой район? = Do you like your neighbourhood?
-Аня: Ты|you давно|long во|in Флориде?|Florida = Have you been in Florida long?
-Алекс: Нет,|no я|I переехал{переехала}|moved недавно.|recently = No, I moved here recently.
-  > Переехал (a woman says переехала) is the past of переехать — to move to a new home or city. Давно = for a long time, недавно = recently.
-  + Где ты жил{жила} раньше? = Where did you live before?
-  + Тебе здесь нравится? = Do you like it here?
-Аня: Почему|why ты|you переехал{переехала}|moved во|to Флориду?|Florida = Why did you move to Florida?
-Алекс: Потому|because что|(that) здесь|here есть|there_is работа|work и|and тепло.|warmth = Because there's work here, and it's warm.
-  > Почему? — Потому что… is the standard why/because pair. Motion to a place takes the accusative: во Флориду. Being there takes the prepositional: во Флориде.
-  + Чем ты занимаешься? = What do you do?
-  + Ты скучаешь по дому? = Do you miss home?
-Аня: С|with кем|whom ты|you живёшь?|live = Who do you live with?
-Алекс: С|with другом.|friend Мы|we вместе|together снимаем|rent квартиру.|apartment = With a friend. We rent an apartment together.
-  > С (with) takes the instrumental case: друг → с другом, подруга → с подругой. Снимать квартиру = to rent an apartment.
-  + Где живёт твоя семья? = Where does your family live?
-  + Вы давно знакомы? = Have you known each other long?
-Аня: У|by вас|you большая|big квартира?|apartment = Is your apartment big?
-Алекс: Нет,|no небольшая,|smallish но|but удобная.|comfortable = No, it's smallish, but comfortable.
-  > Квартира is feminine, so its adjectives end in -ая: большая, небольшая, удобная. Небольшая is a softer "not big".
-  + Сколько у вас комнат? = How many rooms do you have?
-  + У вас есть балкон? = Do you have a balcony?
-Аня: Тебе|to_you нравится|pleases твой|your район?|neighbourhood = Do you like your neighbourhood?
-Алекс: Да,|yes очень.|very_much Здесь|here тихо,|quiet и|and рядом|nearby есть|there_is парк.|park = Yes, very much. It's quiet here, and there's a park nearby.
-  > Тебе нравится…? is literally "does it please you?": the thing you like is the subject. Мне нравится район = I like the neighbourhood.
-  + Ты часто гуляешь в парке? = Do you often walk in the park?
-  + Как ты отдыхаешь? = How do you relax?
-Аня: А|and что|what ещё|else есть|there_is рядом|near с|with домом?|home = And what else is near your home?
-Алекс: Магазин,|shop кафе|café и|and спортзал.|gym Например,|for_example в|to спортзал|gym я|I хожу|go пешком.|on_foot = A shop, a café and a gym. For example, I walk to the gym.
-  > Рядом с домом = near the house (с + instrumental). Например (for example) adds a detail — and gives the other person something to ask about.
-  + Что ты делаешь после работы? = What do you do after work?
-  + Ты часто ходишь в спортзал? = Do you often go to the gym?
+Аня: Де|where ти|you живеш?|live = Where do you live?
+Алекс: Я|I живу|live у|in Флориді.|Florida Тут|here завжди|always тепло!|warm = I live in Florida. It's always warm here!
+  > Флорида → у Флориді: after у/в (in), a place takes the locative case, usually -і. Before в or ф, Ukrainian prefers у: у Флориді.
+  + Тобі подобається спека? = Do you like the heat?
+  + Тобі подобається твій район? = Do you like your neighbourhood?
+Аня: Ти|you давно|long у|in Флориді?|Florida = Have you been in Florida long?
+Алекс: Ні,|no я|I переїхав{переїхала}|moved нещодавно.|recently = No, I moved here recently.
+  > Переїхав (a woman says переїхала) is the past of переїхати — to move to a new home or city. Давно = for a long time, нещодавно = recently.
+  + Де ти жив{жила} раніше? = Where did you live before?
+  + Тобі тут подобається? = Do you like it here?
+Аня: Чому|why ти|you переїхав{переїхала}|moved до|to Флориди?|Florida = Why did you move to Florida?
+Алекс: Тому|because що|(that) тут|here є|there_is робота|work і|and тепло.|warmth = Because there's work here, and it's warm.
+  > Чому? — Тому що… is the standard why/because pair. Moving to a place: до + genitive (до Флориди). Being there: у Флориді.
+  + Чим ти займаєшся? = What do you do?
+  + Ти сумуєш за домом? = Do you miss home?
+Аня: З|with ким|whom ти|you живеш?|live = Who do you live with?
+Алекс: З|with другом.|friend Ми|we разом|together винаймаємо|rent квартиру.|apartment = With a friend. We rent an apartment together.
+  > З (with) takes the instrumental case: друг → з другом, подруга → з подругою. Винаймати квартиру = to rent an apartment.
+  + Де живе твоя родина? = Where does your family live?
+  + Ви давно знайомі? = Have you known each other long?
+Аня: У|by вас|you велика|big квартира?|apartment = Is your apartment big?
+Алекс: Ні,|no невелика,|smallish але|but зручна.|comfortable = No, it's smallish, but comfortable.
+  > Квартира is feminine, so its adjectives end in -а: велика, невелика, зручна. Невелика is a softer "not big".
+  + Скільки у вас кімнат? = How many rooms do you have?
+  + У вас є балкон? = Do you have a balcony?
+Аня: Тобі|to_you подобається|pleases твій|your район?|neighbourhood = Do you like your neighbourhood?
+Алекс: Так,|yes дуже.|very_much Тут|here тихо,|quiet і|and поруч|nearby є|there_is парк.|park = Yes, very much. It's quiet here, and there's a park nearby.
+  > Тобі подобається…? is literally "does it please you?": the thing you like is the subject. Мені подобається район = I like the neighbourhood.
+  + Ти часто гуляєш у парку? = Do you often walk in the park?
+  + Як ти відпочиваєш? = How do you relax?
+Аня: А|and що|what ще|else є|there_is біля|near дому?|home = And what else is near your home?
+Алекс: Магазин,|shop кафе|café і|and спортзал.|gym Наприклад,|for_example у|to спортзал|gym я|I ходжу|go пішки.|on_foot = A shop, a café and a gym. For example, I walk to the gym.
+  > Біля дому = near the house (біля + genitive). Наприклад (for example) adds a detail — and gives the other person something to ask about.
+  + Що ти робиш після роботи? = What do you do after work?
+  + Ти часто ходиш у спортзал? = Do you often go to the gym?
 
-## grammar: Where? — the prepositional case
-To say where something is, use **в** or **на** + the prepositional case. Most nouns change their ending to **-е**: Москва → в Москве, город → в городе, парк → в парке. Words ending in -ия take **-ии**: Россия → в России.
-**Во** replaces в before в or ф plus a consonant: во Флориде, во Франции. Movement "to" a place uses the accusative instead: Я переехал во Флориду.
-ex: Я живу в Москве. = I live in Moscow.
-ex: Мы гуляем в парке. = We walk in the park.
-ex: Я переехал во Флориду. = I moved to Florida.
+## grammar: Where? — the locative case
+To say where something is, use **в/у** or **на** + the locative case. Most nouns change their ending to **-і**: Київ → у Києві, місто → у місті, Флорида → у Флориді. Some masculine nouns take **-у**: парк → у парку.
+**У** and **в** mean the same; Ukrainians pick whichever is easier to say: у Флориді, в Києві. Movement "to" a place often uses **до** + genitive: Я переїхав до Флориди.
+ex: Я живу в Києві. = I live in Kyiv.
+ex: Ми гуляємо в парку. = We walk in the park.
+ex: Я переїхав до Флориди. = I moved to Florida.
 
-## grammar: Linking words: потому что, например
-**Потому что** (because) answers почему (why): Почему ты переехал? — Потому что здесь есть работа.
-**Например** (for example) adds a concrete example. Put a comma after it. Short answers sound more natural with one more sentence that starts with a linking word.
-ex: Мне нравится район, потому что здесь тихо. = I like the area because it's quiet.
-ex: Здесь всё рядом. Например, магазин и кафе. = Everything's close. For example, the shop and the café.
+## grammar: Linking words: тому що, наприклад
+**Тому що** (because) answers чому (why): Чому ти переїхав? — Тому що тут є робота.
+**Наприклад** (for example) adds a concrete example. Put a comma after it. Short answers sound more natural with one more sentence that starts with a linking word.
+ex: Мені подобається район, тому що тут тихо. = I like the area because it's quiet.
+ex: Тут усе поруч. Наприклад, магазин і кафе. = Everything's close. For example, the shop and the café.
 
 ## drills
-? Я живу ___ Флориде. | во | в, на, из | I live in Florida.
-  > в: Before в or ф plus a consonant, в becomes во: во Флориде.
-  > на: На is for open spaces and events (на работе, на улице). States and cities take в/во.
-  > из: Из means "from" and takes the genitive: из Флориды. To say "in", use во.
-? Почему ты переехал? — ___ здесь есть работа. | Потому что | Поэтому, Например, Почему | Why did you move? — Because there's work here.
-  > Поэтому: Поэтому means "that's why" and comes after the reason. To answer почему, start with потому что.
-  > Например: Например means "for example". The answer to почему begins with потому что.
-  > Почему: Почему is the question word "why". The answer starts with потому что.
-? Я живу с ___. | другом | друг, друга, другу | I live with a friend.
-  > друг: After с (with) the noun takes the instrumental case: с другом.
-  > друга: Друга is the accusative or genitive. С (with) needs the instrumental: с другом.
-  > другу: Другу is the dative ("to a friend"). С (with) needs the instrumental: с другом.
+? Я живу ___ Флориді. | у | на, з, до | I live in Florida.
+  > на: На is for open spaces and events (на роботі, на вулиці). States and cities take у/в.
+  > з: З means "from" and takes the genitive: з Флориди. To say "in", use у.
+  > до: До means "to" (a direction) and takes the genitive: до Флориди. "In" is у Флориді.
+? Чому ти переїхав? — ___ тут є робота. | Тому що | Тож, Наприклад, Чому | Why did you move? — Because there's work here.
+  > Тож: Тож means "so" and comes after the reason. To answer чому, start with тому що.
+  > Наприклад: Наприклад means "for example". The answer to чому begins with тому що.
+  > Чому: Чому is the question word "why". The answer starts with тому що.
+? Я живу з ___. | другом | друг, друга, другові | I live with a friend.
+  > друг: After з (with) the noun takes the instrumental case: з другом.
+  > друга: Друга is the accusative or genitive. З (with) needs the instrumental: з другом.
+  > другові: Другові is the dative ("to a friend"). З (with) needs the instrumental: з другом.
 
 ## vocab
 давнО | for a long time | adverb
-недАвно | recently | adverb
-переЕхать | to move (house) | verb | я перее́хал(а)
-почемУ | why | adverb
-потомУ что | because | conjunction
-вмЕсте | together | adverb
-снимАть квартИру | to rent an apartment | phrase
+нещодАвно | recently | adverb
+переЇхати | to move (house) | verb | я переїхав(ла)
+чомУ | why | adverb
+томУ що | because | conjunction
+рАзом | together | adverb
+винаймАти квартИру | to rent an apartment | phrase
 квартИра | apartment | noun, f.
-удОбный | comfortable, convenient | adjective
+зрУчний | comfortable, convenient | adjective
 райОн | neighbourhood, area | noun, m.
 тИхо | quiet, quietly | adverb
-рЯдом | nearby | adverb | ря́дом с + instrumental
-напримЕр | for example | adverb
-пешкОм | on foot | adverb
+бІля | near | preposition | + genitive: біля дому
+напрИклад | for example | adverb
 
-# lesson a1-16 | work | What do you do? | Чем ты занимаешься?
+# lesson a1-16 | work | What do you do? | Чим ти займаєшся?
 summary: Talk about your job: what you do, where it is, how you get there and when you're free.
-intro: Russians rarely ask "What's your job?" directly. They ask Чем ты занимаешься? — "What do you occupy yourself with?" Watch how each answer about work leads naturally to the next question.
+intro: Ukrainians often ask about work with Чим ти займаєшся? — "What do you occupy yourself with?" Watch how each answer about work leads naturally to the next question.
 partner: Dima, a friend of a friend at a party
 
 ## conversation: At a party
-Дима: Чем|(with)_what ты|you занимаешься?|occupy_yourself = What do you do?
-Алекс: Я|I работаю|work в|in мебельном|furniture магазине.|store = I work at a furniture store.
-  > Чем ты занимаешься? asks about your job or studies. В магазине — "in a store": the prepositional case. Мебельный (furniture) is the adjective from мебель.
-  + Тебе нравится твоя работа? = Do you like your job?
-  + Это далеко от дома? = Is it far from home?
-Дима: А|and что|what ты|you там|there делаешь?|do = And what do you do there?
-Алекс: Я|I работаю|work продавцом.|salesperson Я|I помогаю|help людям|people выбирать|choose мебель.|furniture = I work as a salesperson. I help people choose furniture.
-  > Работать кем? — the job takes the instrumental case: продавец → продавцом, водитель → водителем. Помогать takes the dative: помогаю людям.
-  + Тебе нравится общаться с людьми? = Do you like talking to people?
-  + Что самое сложное в твоей работе? = What's the hardest thing about your job?
-Дима: Где|where находится|is_located твой|your магазин?|store = Where is your store?
-Алекс: В|in центре|centre города,|of_the_city недалеко|not_far от|from моего|my дома.|home = In the city centre, not far from my home.
-  > Находиться = to be located. Недалеко от + genitive: от дома, от работы, от центра.
-  + Это удобно? = Is that convenient?
-  + А что ещё есть рядом с домом? = And what else is near your home?
-Дима: Как|how ты|you ездишь|travel на|to работу?|work = How do you get to work?
-Алекс: Обычно|usually на|by машине,|car но|but иногда|sometimes на|by автобусе.|bus = Usually by car, but sometimes by bus.
-  > Ездить на + prepositional = to travel by: на машине, на автобусе, на метро. On foot is пешком.
-  + Сколько времени ты едешь на работу? = How long does it take you to get to work?
-  + У тебя есть машина? = Do you have a car?
-Дима: Во|at сколько|what_time ты|you начинаешь|start работать?|to_work = What time do you start work?
-Алекс: В|at девять|nine утра,|in_the_morning поэтому|so я|I встаю|get_up в|at семь.|seven = At nine in the morning, so I get up at seven.
-  > Во сколько? = at what time? Поэтому (so, that's why) comes after the reason and before the result.
-  + Во сколько ты обычно просыпаешься? = What time do you usually wake up?
-  + Во сколько ты заканчиваешь? = What time do you finish?
-Дима: Ты|you работаешь|work по|on субботам?|Saturdays = Do you work on Saturdays?
-Алекс: Да,|yes по|on субботам|Saturdays у|by нас|us много|many клиентов.|customers = Yes, on Saturdays we have a lot of customers.
-  > По субботам = on Saturdays, every Saturday (по + dative plural). Много + genitive plural: много клиентов, много людей.
-  + Ты устаёшь после работы? = Do you get tired after work?
-  + Тебе нравится работать по выходным? = Do you like working weekends?
-Дима: А|and когда|when у|by тебя|you выходной?|day_off = And when's your day off?
-Алекс: В|on понедельник|Monday и|and вторник.|Tuesday Кстати,|by_the_way ты|you свободен|free в|on понедельник?|Monday = Monday and Tuesday. By the way, are you free on Monday?
-  > В понедельник = on Monday (в + accusative). Кстати (by the way) moves the conversation somewhere new — here, it turns the question back to Dima.
-  + Какие у тебя планы на выходные? = What are your plans for the weekend?
-  + Хочешь сыграть со мной? = Do you want to play with me?
+Діма: Чим|(with)_what ти|you займаєшся?|occupy_yourself = What do you do?
+Алекс: Я|I працюю|work в|in меблевому|furniture магазині.|store = I work at a furniture store.
+  > Чим ти займаєшся? asks about your job or studies. У магазині — "in a store": the locative case. Меблевий (furniture) is the adjective from меблі.
+  + Тобі подобається твоя робота? = Do you like your job?
+  + Це далеко від дому? = Is it far from home?
+Діма: А|and що|what ти|you там|there робиш?|do = And what do you do there?
+Алекс: Я|I працюю|work продавцем.|salesperson Я|I допомагаю|help людям|people вибирати|choose меблі.|furniture = I work as a salesperson. I help people choose furniture.
+  > Працювати ким? — the job takes the instrumental case: продавець → продавцем, водій → водієм. Допомагати takes the dative: допомагаю людям.
+  + Тобі подобається спілкуватися з людьми? = Do you like talking to people?
+  + Що найскладніше у твоїй роботі? = What's the hardest thing about your job?
+Діма: Де|where знаходиться|is_located твій|your магазин?|store = Where is your store?
+Алекс: У|in центрі|centre міста,|of_the_city недалеко|not_far від|from мого|my дому.|home = In the city centre, not far from my home.
+  > Знаходитися = to be located. Недалеко від + genitive: від дому, від роботи, від центру.
+  + Це зручно? = Is that convenient?
+  + А що ще є біля дому? = And what else is near your home?
+Діма: Як|how ти|you їздиш|travel на|to роботу?|work = How do you get to work?
+Алекс: Зазвичай|usually машиною,|by_car але|but іноді|sometimes автобусом.|by_bus = Usually by car, but sometimes by bus.
+  > "By car / by bus" is simply the instrumental: машиною, автобусом. You'll also hear на машині. On foot is пішки.
+  + Скільки часу ти їдеш на роботу? = How long does it take you to get to work?
+  + У тебе є машина? = Do you have a car?
+Діма: О|at котрій|which ти|you починаєш|start працювати?|to_work = What time do you start work?
+Алекс: О|at дев'ятій|nine ранку,|in_the_morning тож|so я|I встаю|get_up о|at сьомій.|seven = At nine in the morning, so I get up at seven.
+  > О котрій? = at what time? Ukrainian uses ordinals for the time: о дев'ятій, о сьомій. Тож (so) comes after the reason and before the result.
+  + О котрій ти зазвичай прокидаєшся? = What time do you usually wake up?
+  + О котрій ти закінчуєш? = What time do you finish?
+Діма: Ти|you працюєш|work по|on суботах?|Saturdays = Do you work on Saturdays?
+Алекс: Так,|yes по|on суботах|Saturdays у|by нас|us багато|many клієнтів.|customers = Yes, on Saturdays we have a lot of customers.
+  > По суботах = on Saturdays, every Saturday (по + locative plural). Багато + genitive plural: багато клієнтів, багато людей.
+  + Ти втомлюєшся після роботи? = Do you get tired after work?
+  + Тобі подобається працювати на вихідних? = Do you like working weekends?
+Діма: А|and коли|when у|by тебе|you вихідний?|day_off = And when's your day off?
+Алекс: У|on понеділок|Monday і|and вівторок.|Tuesday До|by речі,|the_way ти|you вільний|free у|on понеділок?|Monday = Monday and Tuesday. By the way, are you free on Monday?
+  > У понеділок = on Monday (у + accusative). До речі (by the way) moves the conversation somewhere new — here, it turns the question back to Діма.
+  + Які в тебе плани на вихідні? = What are your plans for the weekend?
+  + Хочеш зіграти зі мною? = Do you want to play with me?
 
-## grammar: Jobs: кем and чем
-Questions about jobs use the instrumental case. **Чем ты занимаешься?** — what do you do? **Кем ты работаешь?** — what do you work as? The answer takes the same case: Я работаю **продавцом**, **водителем**, **врачом**.
-Masculine nouns add **-ом** (or **-ем** after a soft consonant); feminine nouns change -а to **-ой**: продавщица → продавщицей.
-ex: Я работаю менеджером. = I work as a manager.
-ex: Она работает учительницей. = She works as a teacher.
+## grammar: Jobs: ким and чим
+Questions about jobs use the instrumental case. **Чим ти займаєшся?** — what do you do? **Ким ти працюєш?** — what do you work as? The answer takes the same case: Я працюю **продавцем**, **водієм**, **лікарем**.
+Masculine nouns add **-ом** (or **-ем** after a soft consonant and ж, ч, ш, щ); feminine nouns change -а to **-ою** and -я to **-ею**: вчителька → вчителькою, продавчиня → продавчинею.
+ex: Я працюю менеджером. = I work as a manager.
+ex: Вона працює вчителькою. = She works as a teacher.
 
-## grammar: Linking words: поэтому, кстати
-**Поэтому** means "so, that's why". It follows the reason: Я начинаю в девять, **поэтому** встаю в семь.
-**Кстати** means "by the way". Use it to change the topic or ask something back: Кстати, ты свободен в понедельник?
-ex: Магазин недалеко, поэтому я хожу пешком. = The store is close, so I walk.
-ex: Кстати, где ты работаешь? = By the way, where do you work?
+## grammar: Linking words: тож, до речі
+**Тож** means "so, that's why". It follows the reason: Я починаю о дев'ятій, **тож** встаю о сьомій. You'll also hear **тому** in the same job.
+**До речі** means "by the way". Use it to change the topic or ask something back: До речі, ти вільний у понеділок?
+ex: Магазин недалеко, тож я ходжу пішки. = The store is close, so I walk.
+ex: До речі, де ти працюєш? = By the way, where do you work?
 
 ## drills
-? Я работаю ___. | продавцом | продавец, продавца, продавцу | I work as a salesperson.
-  > продавец: After работать (as a job) use the instrumental: продавцом.
-  > продавца: Продавца is the accusative or genitive. A job after работать takes the instrumental: продавцом.
-  > продавцу: Продавцу is the dative ("to the salesperson"). Use the instrumental: продавцом.
-? Обычно я езжу на работу на ___. | машине | машина, машину, машиной | I usually drive to work.
-  > машина: After на (by) the vehicle takes the prepositional: на машине.
-  > машину: Машину is the accusative ("buy a car"). Travelling by car is на машине.
-  > машиной: Машиной is the instrumental. "By car" in Russian is на машине.
-? Я начинаю в девять, ___ встаю в семь. | поэтому | потому что, например, кстати | I start at nine, so I get up at seven.
-  > потому что: Потому что introduces a reason. The second part here is the result, so use поэтому.
-  > например: Например introduces an example, not a result. Use поэтому (so).
-  > кстати: Кстати (by the way) changes the topic. The result of starting at nine needs поэтому.
+? Я працюю ___. | продавцем | продавець, продавця, продавцеві | I work as a salesperson.
+  > продавець: After працювати (as a job) use the instrumental: продавцем.
+  > продавця: Продавця is the accusative or genitive. A job after працювати takes the instrumental: продавцем.
+  > продавцеві: Продавцеві is the dative ("to the salesperson"). Use the instrumental: продавцем.
+? Зазвичай я їжджу на роботу ___. | машиною | машина, машину, машині | I usually drive to work.
+  > машина: "By car" uses the instrumental, with no preposition: машиною.
+  > машину: Машину is the accusative ("buy a car"). Travelling by car is машиною.
+  > машині: Машині is the locative — it needs на in front: на машині. On its own, "by car" is машиною.
+? Я починаю о дев'ятій, ___ встаю о сьомій. | тож | тому що, наприклад, до речі | I start at nine, so I get up at seven.
+  > тому що: Тому що introduces a reason. The second part here is the result, so use тож.
+  > наприклад: Наприклад introduces an example, not a result. Use тож (so).
+  > до речі: До речі (by the way) changes the topic. The result of starting at nine needs тож.
 
 ## vocab
-занимАться | to do, to be busy with | verb | Чем ты занима́ешься?
-мЕбельный | furniture (adj.) | adjective | from ме́бель
-мЕбель | furniture | noun, f.
-продавЕц | salesperson | noun, m. | f. продавщи́ца
-помогАть | to help | verb | + dative
-выбирАть | to choose | verb
-находИться | to be located | verb
-недалекО от | not far from | phrase | + genitive
-Ездить | to go (by transport), to drive | verb | я е́зжу
-обЫчно | usually | adverb
-иногдА | sometimes | adverb
-начинАть | to start | verb
-вставАть | to get up | verb | я встаю́
-поЭтому | so, that's why | adverb
-клиЕнт | customer, client | noun, m.
-выходнОй | day off | noun, m.
-кстАти | by the way | adverb
-свобОден | free (not busy) | short adjective | свобо́дна (f.)
+займАтися | to do, to be busy with | verb | Чим ти займаєшся?
+меблЕвий | furniture (adj.) | adjective | from меблі
+мЕблі | furniture | noun, plural
+продавЕць | salesperson | noun, m. | f. продавчиня
+допомагАти | to help | verb | + dative
+вибирАти | to choose | verb
+знахОдитися | to be located | verb
+недалЕко від | not far from | phrase | + genitive
+Їздити | to go (by transport), to drive | verb | я їжджу
+зазвичАй | usually | adverb
+інОді | sometimes | adverb
+починАти | to start | verb
+вставАти | to get up | verb | я встаю
+тож | so, that's why | conjunction
+кліЄнт | customer, client | noun, m.
+вихіднИй | day off | noun, m.
+до рЕчі | by the way | phrase
+вІльний | free (not busy) | adjective | вільна (f.)
 
-# lesson a1-17 | routines | From morning to evening | С утра до вечера
+# lesson a1-17 | routines | From morning to evening | Зранку до вечора
 summary: Describe your day in order — first, then, after that — from waking up to going to bed.
-intro: In this conversation you walk a colleague through your day. Notice how сначала, потом and после этого turn a list of actions into a little story.
-partner: Lena, a colleague on a coffee break
+intro: In this conversation you walk a colleague through your day. Notice how спочатку, потім and після цього turn a list of actions into a little story.
+partner: Olena, a colleague on a coffee break
 
 ## conversation: On a coffee break
-Лена: Во|at сколько|what_time ты|you обычно|usually просыпаешься?|wake_up = What time do you usually wake up?
-Алекс: Обычно|usually я|I просыпаюсь|wake_up в|at семь|seven утра.|in_the_morning = I usually wake up at seven in the morning.
-  > Просыпаться = to wake up; вставать = to get up (out of bed). The -ся ending stays in every form: я просыпаюсь, ты просыпаешься.
-  + Тебе легко вставать утром? = Is it easy for you to get up in the morning?
-  + Ты жаворонок или сова? = Are you a morning person or a night owl?
-Лена: А|and что|what ты|you делаешь|do сначала?|first = And what do you do first?
-Алекс: Сначала|first я|I пью|drink кофе,|coffee потом|then принимаю|take душ.|shower = First I have coffee, then I take a shower.
-  > Сначала… потом… = first… then… Принимать душ = to take a shower.
-  + Что ты пьёшь утром, чай или кофе? = What do you drink in the morning, tea or coffee?
-  + Ты делаешь зарядку? = Do you do morning exercises?
-Лена: Что|what ты|you обычно|usually ешь|eat на|for завтрак?|breakfast = What do you usually eat for breakfast?
-Алекс: Обычно|usually я|I ем|eat яйца|eggs и|and тосты.|toast = I usually eat eggs and toast.
-  > Есть (to eat) is irregular: я ем, ты ешь, он ест. На завтрак = for breakfast; на обед, на ужин.
-  + Ты часто готовишь дома? = Do you often cook at home?
-  + Какое твоё любимое блюдо? = What's your favourite dish?
-Лена: Ты|you обедаешь|have_lunch на|at работе?|work = Do you have lunch at work?
-Алекс: Да,|yes я|I беру|take обед|lunch с|with собой.|myself = Yes, I bring my lunch with me.
-  > Брать с собой = to take with you: я беру, ты берёшь. Обедать = to have lunch; обед = lunch.
-  + Где ты обычно покупаешь продукты? = Where do you usually buy groceries?
-  + Сколько у тебя времени на обед? = How much time do you have for lunch?
-Лена: Что|what ты|you делаешь|do после|after работы?|work = What do you do after work?
-Алекс: Обычно|usually я|I иду|go в|to спортзал.|gym После|after этого|that я|I готовлю|cook ужин.|dinner = I usually go to the gym. After that I cook dinner.
-  > После + genitive: после работы, после ужина. После этого (after that) links two actions in order.
-  + Ты часто ходишь в спортзал? = Do you often go to the gym?
-  + Как ты отдыхаешь? = How do you relax?
-Лена: Ты|you поздно|late ложишься|lie_down спать?|to_sleep = Do you go to bed late?
-Алекс: Нет,|no обычно|usually в|at одиннадцать,|eleven потому|because что|(that) я|I рано|early встаю.|get_up = No, usually at eleven, because I get up early.
-  > Ложиться спать = to go to bed. Поздно = late, рано = early.
-  + Сколько часов ты спишь? = How many hours do you sleep?
-  + Ты смотришь что-нибудь перед сном? = Do you watch anything before bed?
-Лена: Ты|you сегодня|today занят{занята}?|busy = Are you busy today?
-Алекс: Нет,|no сегодня|today у|by меня|me свободный|free вечер.|evening = No, I have a free evening today.
-  > Занят (to a woman: занята) is a short adjective. У меня свободный вечер = I have a free evening.
-  + Хочешь сыграть со мной? = Do you want to play with me?
-  + Что ты будешь делать вечером? = What will you do this evening?
+Олена: О|at котрій|which ти|you зазвичай|usually прокидаєшся?|wake_up = What time do you usually wake up?
+Алекс: Зазвичай|usually я|I прокидаюся|wake_up о|at сьомій|seven ранку.|in_the_morning = I usually wake up at seven in the morning.
+  > Прокидатися = to wake up; вставати = to get up (out of bed). The -ся ending stays in every form: я прокидаюся, ти прокидаєшся.
+  + Тобі легко вставати вранці? = Is it easy for you to get up in the morning?
+  + Ти жайворонок чи сова? = Are you a morning person or a night owl?
+Олена: А|and що|what ти|you робиш|do спочатку?|first = And what do you do first?
+Алекс: Спочатку|first я|I п'ю|drink каву,|coffee потім|then приймаю|take душ.|shower = First I have coffee, then I take a shower.
+  > Спочатку… потім… = first… then… Приймати душ = to take a shower.
+  + Що ти п'єш уранці, чай чи каву? = What do you drink in the morning, tea or coffee?
+  + Ти робиш зарядку? = Do you do morning exercises?
+Олена: Що|what ти|you зазвичай|usually їси|eat на|for сніданок?|breakfast = What do you usually eat for breakfast?
+Алекс: Зазвичай|usually я|I їм|eat яйця|eggs і|and тости.|toast = I usually eat eggs and toast.
+  > Їсти (to eat) is irregular: я їм, ти їси, він їсть. На сніданок = for breakfast; на обід, на вечерю.
+  + Ти часто готуєш удома? = Do you often cook at home?
+  + Яка твоя улюблена страва? = What's your favourite dish?
+Олена: Ти|you обідаєш|have_lunch на|at роботі?|work = Do you have lunch at work?
+Алекс: Так,|yes я|I беру|take обід|lunch із|with собою.|myself = Yes, I bring my lunch with me.
+  > Брати із собою = to take with you: я беру, ти береш. Обідати = to have lunch; обід = lunch.
+  + Де ти зазвичай купуєш продукти? = Where do you usually buy groceries?
+  + Скільки в тебе часу на обід? = How much time do you have for lunch?
+Олена: Що|what ти|you робиш|do після|after роботи?|work = What do you do after work?
+Алекс: Зазвичай|usually я|I іду|go в|to спортзал.|gym Після|after цього|that я|I готую|cook вечерю.|dinner = I usually go to the gym. After that I cook dinner.
+  > Після + genitive: після роботи, після вечері. Після цього (after that) links two actions in order.
+  + Ти часто ходиш у спортзал? = Do you often go to the gym?
+  + Як ти відпочиваєш? = How do you relax?
+Олена: Ти|you пізно|late лягаєш|lie_down спати?|to_sleep = Do you go to bed late?
+Алекс: Ні,|no зазвичай|usually об|at одинадцятій,|eleven тому|because що|(that) я|I рано|early встаю.|get_up = No, usually at eleven, because I get up early.
+  > Лягати спати = to go to bed. Пізно = late, рано = early. Before a vowel, о becomes об: об одинадцятій.
+  + Скільки годин ти спиш? = How many hours do you sleep?
+  + Ти дивишся щось перед сном? = Do you watch anything before bed?
+Олена: Ти|you сьогодні|today зайнятий{зайнята}?|busy = Are you busy today?
+Алекс: Ні,|no сьогодні|today у|by мене|me вільний|free вечір.|evening = No, I have a free evening today.
+  > Зайнятий (to a woman: зайнята) agrees with the person. У мене вільний вечір = I have a free evening.
+  + Хочеш зіграти зі мною? = Do you want to play with me?
+  + Що ти робитимеш увечері? = What will you do this evening?
 
 ## grammar: Verbs ending in -ся
-Many everyday verbs end in **-ся**: просыпаться (to wake up), заниматься (to do, to practise), ложиться (to lie down). Conjugate the verb as usual, then add **-сь** after a vowel or **-ся** after a consonant: я просыпаю**сь**, ты просыпаешь**ся**, мы просыпаем**ся**.
-ex: Я просыпаюсь в семь. = I wake up at seven.
-ex: Во сколько ты ложишься спать? = What time do you go to bed?
+Many everyday verbs end in **-ся**: прокидатися (to wake up), займатися (to do, to practise), вчитися (to study). Conjugate the verb as usual, then add **-ся**: я прокидаю**ся**, ти прокидаєш**ся**, ми прокидаємо**ся**. In casual speech you'll also hear -сь: я прокидаюсь.
+ex: Я прокидаюся о сьомій. = I wake up at seven.
+ex: О котрій ти лягаєш спати? = What time do you go to bed?
 
-## grammar: Telling a story: сначала, потом, после этого
-**Сначала** (first), **потом** (then) and **после этого** (after that) put actions in order. They make a list sound like a story.
-ex: Сначала я завтракаю, потом иду на работу. = First I have breakfast, then I go to work.
-ex: После этого я отдыхаю. = After that I rest.
+## grammar: Telling a story: спочатку, потім, після цього
+**Спочатку** (first), **потім** (then) and **після цього** (after that) put actions in order. They make a list sound like a story.
+ex: Спочатку я снідаю, потім іду на роботу. = First I have breakfast, then I go to work.
+ex: Після цього я відпочиваю. = After that I rest.
 
 ## drills
-? Обычно я ___ в семь утра. | просыпаюсь | просыпается, просыпаешься, просыпаться | I usually wake up at seven.
-  > просыпается: Просыпается is the он/она form. With я use просыпаюсь.
-  > просыпаешься: Просыпаешься is the ты form. With я use просыпаюсь.
-  > просыпаться: Просыпаться is the infinitive. After я you need the conjugated form: просыпаюсь.
-? На завтрак я ___ яйца. | ем | ест, ешь, есть | I eat eggs for breakfast.
-  > ест: Ест is the он/она form. With я use ем.
-  > ешь: Ешь is the ты form. With я use ем.
-  > есть: Есть is the infinitive ("to eat"). With я use ем.
-? Сначала я пью кофе, ___ принимаю душ. | потом | после, поэтому, потому что | First I drink coffee, then I take a shower.
-  > после: После needs a noun after it (после работы). On its own, "then" is потом.
-  > поэтому: Поэтому means "so, that's why" — a result, not the next step. Use потом.
-  > потому что: Потому что gives a reason. The next step in order is потом.
+? Зазвичай я ___ о сьомій ранку. | прокидаюся | прокидається, прокидаєшся, прокидатися | I usually wake up at seven.
+  > прокидається: Прокидається is the він/вона form. With я use прокидаюся.
+  > прокидаєшся: Прокидаєшся is the ти form. With я use прокидаюся.
+  > прокидатися: Прокидатися is the infinitive. After я you need the conjugated form: прокидаюся.
+? На сніданок я ___ яйця. | їм | їсть, їси, їсти | I eat eggs for breakfast.
+  > їсть: Їсть is the він/вона form. With я use їм.
+  > їси: Їси is the ти form. With я use їм.
+  > їсти: Їсти is the infinitive ("to eat"). With я use їм.
+? Спочатку я п'ю каву, ___ приймаю душ. | потім | після, тож, тому що | First I drink coffee, then I take a shower.
+  > після: Після needs a noun after it (після роботи). On its own, "then" is потім.
+  > тож: Тож means "so, that's why" — a result, not the next step. Use потім.
+  > тому що: Тому що gives a reason. The next step in order is потім.
 
 ## vocab
-просыпАться | to wake up | verb | я просыпа́юсь
-сначАла | first, at first | adverb
-потОм | then, afterwards | adverb
-принимАть дУш | to take a shower | phrase
-зАвтрак | breakfast | noun, m.
-Есть | to eat | verb | я ем, ты ешь, он ест
-яйцО | egg | noun, n. | plural я́йца
-обЕдать | to have lunch | verb
-обЕд | lunch | noun, m.
-пОсле Этого | after that | phrase
-Ужин | dinner | noun, m.
-ложИться спАть | to go to bed | phrase
-пОздно | late | adverb
+прокидАтися | to wake up | verb | я прокидаюся
+спочАтку | first, at first | adverb
+приймАти душ | to take a shower | phrase
+снідАнок | breakfast | noun, m.
+яйцЕ | egg | noun, n. | plural яйця
+обІдати | to have lunch | verb
+обІд | lunch | noun, m.
+пІсля цьОго | after that | phrase
+вечЕря | dinner | noun, f.
+лягАти спАти | to go to bed | phrase
+пІзно | late | adverb
 рАно | early | adverb
-зАнят | busy | short adjective | занята́ (f.)
+зайнЯтий | busy | adjective | зайнята (f.)
 
-# lesson a1-18 | cooking | Food you love | Любимая еда
-summary: Talk about cooking, your favourite food, Russian dishes and where you shop.
+# lesson a1-18 | cooking | Food you love | Улюблена їжа
+summary: Talk about cooking, your favourite food, Ukrainian dishes and where you shop.
 intro: Food is one of the easiest ways to keep a conversation going. Here every answer gives your friend something new to ask about.
 partner: Olya, a friend who loves to cook
 
 ## conversation: Talking about food
-Оля: Ты|you часто|often готовишь|cook дома?|at_home = Do you often cook at home?
-Алекс: Да,|yes почти|almost каждый|every день.|day Особенно|especially я|I люблю|love готовить|to_cook мясо|meat и|and рис.|rice = Yes, almost every day. I especially love cooking meat and rice.
-  > Любить + infinitive = to love doing something: люблю готовить. Особенно = especially.
-  + Кто тебя научил готовить? = Who taught you to cook?
-  + Что ты готовишь чаще всего? = What do you cook most often?
-Оля: Какое|which твоё|your любимое|favourite блюдо?|dish = What's your favourite dish?
-Алекс: Мне|to_me очень|very нравится|pleases паста|pasta с|with курицей.|chicken = I really like pasta with chicken.
-  > Блюдо is neuter, so the question uses какое, твоё, любимое. С + instrumental: с курицей, с сыром, с молоком.
-  + Ты умеешь готовить пасту? = Can you make pasta?
-  + Какая еда тебе не нравится? = What food don't you like?
-Оля: Ты|you пробовал{пробовала}|tried русскую|Russian кухню?|cuisine = Have you tried Russian food?
-Алекс: Да,|yes я|I пробовал{пробовала}|tried борщ|borscht и|and блины.|pancakes Было|it_was очень|very вкусно!|tasty = Yes, I've tried borscht and blini. It was delicious!
-  > Пробовал (a woman: пробовала) is the past of пробовать, "to try (food)". Было вкусно = it was tasty — the impersonal past uses было.
-  + Хочешь попробовать пельмени? = Do you want to try pelmeni?
-  + Где ты их пробовал{пробовала}? = Where did you try them?
-Оля: Что|what ты|you пьёшь|drink утром,|in_the_morning чай|tea или|or кофе?|coffee = What do you drink in the morning, tea or coffee?
-Алекс: Кофе,|coffee конечно!|of_course Без|without кофе|coffee я|I не|not могу|can проснуться.|wake_up = Coffee, of course! I can't wake up without coffee.
-  > Без + genitive = without: без молока, без сахара. Кофе never changes its ending — and it's masculine: чёрный кофе.
-  + Ты пьёшь кофе с молоком? = Do you take your coffee with milk?
-  + Сколько чашек кофе ты пьёшь в день? = How many cups of coffee do you drink a day?
-Оля: Ты|you любишь|love сладкое?|sweet_things = Do you like sweets?
-Алекс: Не|not очень.|very Но|but иногда|sometimes я|I ем|eat мороженое.|ice_cream = Not really. But sometimes I have ice cream.
-  > Сладкое = sweet things (an adjective used as a noun). Мороженое (ice cream) works the same way. Не очень = not really.
-  + Какое мороженое ты любишь? = What ice cream do you like?
-  + Ты умеешь печь торты? = Can you bake cakes?
-Оля: Где|where ты|you обычно|usually покупаешь|buy продукты?|groceries = Where do you usually buy groceries?
-Алекс: В|in супермаркете|supermarket рядом|near с|with домом.|home Там|there есть|there_is всё.|everything = At the supermarket near my home. They have everything there.
-  > Продукты means groceries, not "products". Там есть всё = there's everything there.
-  + Сколько ты тратишь на продукты? = How much do you spend on groceries?
-  + На что ты обычно тратишь деньги? = What do you usually spend money on?
-Оля: Хочешь|want научиться|to_learn готовить|to_cook блины?|pancakes = Do you want to learn to make blini?
-Алекс: Да,|yes очень!|very_much Ты|you можешь|can меня|me научить?|teach = Yes, I'd love to! Can you teach me?
-  > Научиться = to learn (a skill); научить = to teach. Меня научить = to teach me (accusative).
-  + Когда тебе удобно? = When is good for you?
-  + Что нужно купить для блинов? = What do we need to buy for blini?
+Оля: Ти|you часто|often готуєш|cook удома?|at_home = Do you often cook at home?
+Алекс: Так,|yes майже|almost щодня.|every_day Особливо|especially я|I люблю|love готувати|to_cook м'ясо|meat і|and рис.|rice = Yes, almost every day. I especially love cooking meat and rice.
+  > Любити + infinitive = to love doing something: люблю готувати. Особливо = especially.
+  + Хто тебе навчив готувати? = Who taught you to cook?
+  + Що ти готуєш найчастіше? = What do you cook most often?
+Оля: Яка|which твоя|your улюблена|favourite страва?|dish = What's your favourite dish?
+Алекс: Мені|to_me дуже|very подобається|pleases паста|pasta з|with куркою.|chicken = I really like pasta with chicken.
+  > Страва is feminine, so the question uses яка, твоя, улюблена. З + instrumental: з куркою, із сиром, з молоком.
+  + Ти вмієш готувати пасту? = Can you make pasta?
+  + Яка їжа тобі не подобається? = What food don't you like?
+Оля: Ти|you пробував{пробувала}|tried українську|Ukrainian кухню?|cuisine = Have you tried Ukrainian food?
+Алекс: Так,|yes я|I пробував{пробувала}|tried борщ|borscht і|and вареники.|dumplings Було|it_was дуже|very смачно!|tasty = Yes, I've tried borscht and varenyky. It was delicious!
+  > Пробував (a woman: пробувала) is the past of пробувати, "to try (food)". Було смачно = it was tasty — the impersonal past uses було.
+  + Хочеш спробувати деруни? = Do you want to try deruny?
+  + Де ти їх пробував{пробувала}? = Where did you try them?
+Оля: Що|what ти|you п'єш|drink уранці,|in_the_morning чай|tea чи|or каву?|coffee = What do you drink in the morning, tea or coffee?
+Алекс: Каву,|coffee звичайно!|of_course Без|without кави|coffee я|I не|not можу|can прокинутися.|wake_up = Coffee, of course! I can't wake up without coffee.
+  > Без + genitive = without: без кави, без молока, без цукру. What you drink is accusative: п'ю каву.
+  + Ти п'єш каву з молоком? = Do you take your coffee with milk?
+  + Скільки чашок кави ти п'єш на день? = How many cups of coffee do you drink a day?
+Оля: Ти|you любиш|love солодке?|sweet_things = Do you like sweets?
+Алекс: Не|not дуже.|very Але|but іноді|sometimes я|I їм|eat морозиво.|ice_cream = Not really. But sometimes I have ice cream.
+  > Солодке = sweet things (an adjective used as a noun). Морозиво (ice cream) is neuter. Не дуже = not really.
+  + Яке морозиво ти любиш? = What ice cream do you like?
+  + Ти вмієш пекти торти? = Can you bake cakes?
+Оля: Де|where ти|you зазвичай|usually купуєш|buy продукти?|groceries = Where do you usually buy groceries?
+Алекс: У|in супермаркеті|supermarket біля|near дому.|home Там|there є|there_is усе.|everything = At the supermarket near my home. They have everything there.
+  > Продукти means groceries, not "products". Там є все = there's everything there.
+  + Скільки ти витрачаєш на продукти? = How much do you spend on groceries?
+  + На що ти зазвичай витрачаєш гроші? = What do you usually spend money on?
+Оля: Хочеш|want навчитися|to_learn готувати|to_cook вареники?|dumplings = Do you want to learn to make varenyky?
+Алекс: Так,|yes дуже!|very_much Ти|you можеш|can мене|me навчити?|teach = Yes, I'd love to! Can you teach me?
+  > Навчитися = to learn (a skill); навчити = to teach. Мене навчити = to teach me (accusative).
+  + Коли тобі зручно? = When is good for you?
+  + Що треба купити для вареників? = What do we need to buy for varenyky?
 
-## grammar: Liking things: люблю and мне нравится
-**Я люблю** + a noun or an infinitive says what you love in general: Я люблю мясо. Я люблю готовить.
-**Мне нравится** is softer — "I like". The thing you like is the subject, so with plural things the verb is plural: Мне нравятся блины.
-ex: Я люблю готовить. = I love cooking.
-ex: Мне нравятся блины. = I like blini.
+## grammar: Liking things: люблю and мені подобається
+**Я люблю** + a noun or an infinitive says what you love in general: Я люблю м'ясо. Я люблю готувати.
+**Мені подобається** is softer — "I like". The thing you like is the subject, so with plural things the verb is plural: Мені подобаються вареники.
+ex: Я люблю готувати. = I love cooking.
+ex: Мені подобаються вареники. = I like varenyky.
 
-## grammar: С and без
-**С** (with) takes the instrumental: с курицей, с молоком. **Без** (without) takes the genitive: без молока, без сахара.
-ex: Кофе с молоком, пожалуйста. = Coffee with milk, please.
-ex: Чай без сахара. = Tea without sugar.
+## grammar: З and без
+**З** (with) takes the instrumental: з куркою, з молоком. **Без** (without) takes the genitive: без молока, без цукру.
+ex: Каву з молоком, будь ласка. = Coffee with milk, please.
+ex: Чай без цукру. = Tea without sugar.
 
 ## drills
-? Мне очень ___ блины. | нравятся | нравится, люблю, любит | I really like blini.
-  > нравится: Блины is plural, so the verb is plural too: нравятся.
-  > люблю: Люблю needs я, not мне: Я люблю блины. With мне use нравятся.
-  > любит: Любит is the он/она form and doesn't go with мне. Use нравятся.
-? Чай без ___, пожалуйста. | сахара | сахар, сахаром, сахару | Tea without sugar, please.
-  > сахар: Без (without) takes the genitive: без сахара.
-  > сахаром: Сахаром is the instrumental — it goes with с: с сахаром. Без needs сахара.
-  > сахару: Сахару is the dative. Без (without) takes the genitive: сахара.
-? Паста с ___. | курицей | курица, курицу, курицы | Pasta with chicken.
-  > курица: After с (with) use the instrumental: с курицей.
-  > курицу: Курицу is the accusative ("I'm buying chicken"). After с (with) use курицей.
-  > курицы: Курицы is the genitive — it goes with без: без курицы. With с use курицей.
+? Мені дуже ___ вареники. | подобаються | подобається, люблю, любить | I really like varenyky.
+  > подобається: Вареники is plural, so the verb is plural too: подобаються.
+  > люблю: Люблю needs я, not мені: Я люблю вареники. With мені use подобаються.
+  > любить: Любить is the він/вона form and doesn't go with мені. Use подобаються.
+? Чай без ___, будь ласка. | цукру | цукор, цукром, цукрові | Tea without sugar, please.
+  > цукор: Без (without) takes the genitive: без цукру.
+  > цукром: Цукром is the instrumental — it goes with з: з цукром. Без needs цукру.
+  > цукрові: Цукрові is the dative. Без (without) takes the genitive: цукру.
+? Паста з ___. | куркою | курка, курку, курки | Pasta with chicken.
+  > курка: After з (with) use the instrumental: з куркою.
+  > курку: Курку is the accusative ("I'm buying chicken"). After з (with) use куркою.
+  > курки: Курки is the genitive — it goes with без: без курки. With з use куркою.
 
 ## vocab
-готОвить | to cook | verb
-почтИ | almost | adverb
-осОбенно | especially | adverb
-мЯсо | meat | noun, n.
+мАйже | almost | adverb
+особлИво | especially | adverb
+м'Ясо | meat | noun, n.
 рис | rice | noun, m.
-блЮдо | dish | noun, n.
-кУрица | chicken | noun, f.
-прОбовать | to try (food) | verb
+стрАва | dish | noun, f.
+кУрка | chicken | noun, f.
+пробувАти | to try (food) | verb
 кУхня | cuisine; kitchen | noun, f.
-блинЫ | blini, pancakes | noun, plural | singular блин
-вкУсно | tasty | adverb
-слАдкое | sweet things | noun, n.
-морОженое | ice cream | noun, n.
-продУкты | groceries | noun, plural
-научИться | to learn (a skill) | verb
-научИть | to teach | verb
+варЕники | varenyky (dumplings) | noun, plural
+смАчно | tasty | adverb
+солОдке | sweet things | noun, n.
+морОзиво | ice cream | noun, n.
+продУкти | groceries | noun, plural
+навчИтися | to learn (a skill) | verb
+навчИти | to teach | verb
 
-# lesson a1-19 | hobbies | Getting to know you | Давай познакомимся поближе
+# lesson a1-19 | hobbies | Getting to know you | Познайомимося ближче
 summary: Ask about someone's day, free time, music, films and travel — and keep the conversation going.
 intro: When you're getting to know someone, the best questions come from their last answer. Each answer here contains a "hook" for the next question.
-partner: Katya, a new friend from the chess club
+partner: Katia, a new friend from the chess club
 
 ## conversation: Getting to know each other
-Катя: Как|how прошёл|went твой|your день?|day = How was your day?
-Алекс: Хорошо,|well но|but я|I немного|a_little устал{устала}.|tired = Good, but I'm a little tired.
-  > Как прошёл день? is literally "how did the day pass?" Устал (a woman: устала) is past tense but means "I'm tired" right now.
-  + Что ты делал{делала} сегодня? = What did you do today?
-  + Ты много работал{работала}? = Did you work a lot?
-Катя: Как|how ты|you отдыхаешь?|relax = How do you relax?
-Алекс: Мне|to_me нравится|pleases гулять,|to_walk заниматься|to_do спортом|sport и|and смотреть|to_watch фильмы.|films = I like walking, doing sport and watching films.
-  > Мне нравится + infinitive = I like doing: мне нравится гулять. Заниматься takes the instrumental: заниматься спортом.
-  + Где ты любишь гулять? = Where do you like to walk?
-  + Каким спортом ты занимаешься? = What sport do you do?
-Катя: Какую|what_kind_of музыку|music ты|you слушаешь?|listen_to = What kind of music do you listen to?
-Алекс: Разную.|different Например,|for_example рок|rock и|and хип-хоп.|hip-hop = All kinds. For example, rock and hip-hop.
-  > Слушать takes the accusative: музыка → какую музыку. Разную (музыку) = various kinds.
-  + У тебя есть любимая группа? = Do you have a favourite band?
-  + Ты играешь на гитаре? = Do you play the guitar?
-Катя: Какой|which твой|your любимый|favourite фильм?|film = What's your favourite film?
-Алекс: Мне|to_me нравятся|please научно-фантастические|science-fiction фильмы.|films = I like science fiction films.
-  > Фильмы is plural, so нравятся is plural too. Научно-фантастический = science fiction; the whole genre is фантастика.
-  + Ты часто ходишь в кино? = Do you go to the cinema often?
-  + Какой фильм ты смотрел{смотрела} последним? = What's the last film you saw?
-Катя: Ты|you любишь|love путешествовать?|to_travel = Do you like travelling?
-Алекс: Да,|yes я|I люблю|love открывать|to_discover новые|new места.|places = Yes, I love discovering new places.
-  > Место (place) is neuter: plural места, новые места. Путешествовать: я путешествую, ты путешествуешь.
-  + Ты когда-нибудь был{была} в Европе? = Have you ever been to Europe?
-  + Куда ты хочешь поехать? = Where do you want to go?
-Катя: Ты|you давно|long играешь|play в|(at) шахматы?|chess = Have you been playing chess long?
-Алекс: Нет,|no я|I начал{начала}|started недавно.|recently Но|but я|I играю|play каждый|every день!|day = No, I started recently. But I play every day!
-  > Games take играть в + accusative: в шахматы, в футбол. Instruments take играть на: на гитаре. Давно + present tense = "have been … for a long time".
-  + Где ты играешь? = Where do you play?
-  + Ты играешь онлайн? = Do you play online?
-Катя: Хочешь|want сыграть|to_play со|with мной?|me = Do you want to play with me?
-Алекс: Конечно!|of_course Только|only я|I ещё|still плохо|badly играю.|play = Sure! Only I don't play very well yet.
-  > Сыграть = to play (one game) — the completed form of играть. Со мной = with me: с becomes со before мной.
-  + Ты хочешь играть белыми? = Do you want to play white?
-  + Когда тебе удобно? = When is good for you?
+Катя: Як|how минув|went твій|your день?|day = How was your day?
+Алекс: Добре,|well але|but я|I трохи|a_little втомився{втомилася}.|tired = Good, but I'm a little tired.
+  > Як минув день? is literally "how did the day pass?" Втомився (a woman: втомилася) is past tense but means "I'm tired" right now.
+  + Що ти робив{робила} сьогодні? = What did you do today?
+  + Ти багато працював{працювала}? = Did you work a lot?
+Катя: Як|how ти|you відпочиваєш?|relax = How do you relax?
+Алекс: Мені|to_me подобається|pleases гуляти,|to_walk займатися|to_do спортом|sport і|and дивитися|to_watch фільми.|films = I like walking, doing sport and watching films.
+  > Мені подобається + infinitive = I like doing: мені подобається гуляти. Займатися takes the instrumental: займатися спортом.
+  + Де ти любиш гуляти? = Where do you like to walk?
+  + Яким спортом ти займаєшся? = What sport do you do?
+Катя: Яку|what_kind_of музику|music ти|you слухаєш?|listen_to = What kind of music do you listen to?
+Алекс: Різну.|various Наприклад,|for_example рок|rock і|and хіп-хоп.|hip-hop = All kinds. For example, rock and hip-hop.
+  > Слухати takes the accusative: музика → яку музику. Різну (музику) = various kinds.
+  + У тебе є улюблений гурт? = Do you have a favourite band?
+  + Ти граєш на гітарі? = Do you play the guitar?
+Катя: Який|which твій|your улюблений|favourite фільм?|film = What's your favourite film?
+Алекс: Мені|to_me подобаються|please науково-фантастичні|science-fiction фільми.|films = I like science fiction films.
+  > Фільми is plural, so подобаються is plural too. Науково-фантастичний = science fiction; the whole genre is фантастика.
+  + Ти часто ходиш у кіно? = Do you go to the cinema often?
+  + Який фільм ти дивився{дивилася} останнім? = What's the last film you saw?
+Катя: Ти|you любиш|love подорожувати?|to_travel = Do you like travelling?
+Алекс: Так,|yes я|I люблю|love відкривати|to_discover нові|new місця.|places = Yes, I love discovering new places.
+  > Місце (place) is neuter: plural місця, нові місця. Подорожувати: я подорожую, ти подорожуєш.
+  + Ти коли-небудь був{була} в Європі? = Have you ever been to Europe?
+  + Куди ти хочеш поїхати? = Where do you want to go?
+Катя: Ти|you давно|long граєш|play у|(at) шахи?|chess = Have you been playing chess long?
+Алекс: Ні,|no я|I почав{почала}|started нещодавно.|recently Але|but я|I граю|play щодня!|every_day = No, I started recently. But I play every day!
+  > Games take грати в (у) + accusative: у шахи, у футбол. Instruments take грати на: на гітарі. Давно + present tense = "have been … for a long time".
+  + Де ти граєш? = Where do you play?
+  + Ти граєш онлайн? = Do you play online?
+Катя: Хочеш|want зіграти|to_play зі|with мною?|me = Do you want to play with me?
+Алекс: Звичайно!|of_course Тільки|only я|I ще|still погано|badly граю.|play = Sure! Only I don't play very well yet.
+  > Зіграти = to play (one game) — the completed form of грати. Зі мною = with me: з becomes зі before мною.
+  + Ти хочеш грати білими? = Do you want to play white?
+  + Коли тобі зручно? = When is good for you?
 
-## grammar: Asking "which?" — какой
-**Какой** agrees with its noun like an adjective: какой фильм (m.), какая музыка (f.), какое блюдо (n.), какие фильмы (pl.). After a verb like слушать or смотреть, use the accusative: Какую музыку ты слушаешь?
-ex: Какой твой любимый фильм? = What's your favourite film?
-ex: Какую музыку ты любишь? = What music do you like?
+## grammar: Asking "which?" — який
+**Який** agrees with its noun like an adjective: який фільм (m.), яка музика (f.), яке місто (n.), які фільми (pl.). After a verb like слухати or дивитися, use the accusative: Яку музику ти слухаєш?
+ex: Який твій улюблений фільм? = What's your favourite film?
+ex: Яку музику ти любиш? = What music do you like?
 
-## grammar: Играть в or играть на?
-Games and sports take **в** + accusative: играть в шахматы, в футбол, в теннис. Musical instruments take **на** + prepositional: играть на гитаре, на пианино.
-ex: Я играю в шахматы. = I play chess.
-ex: Он играет на гитаре. = He plays the guitar.
+## grammar: Грати в or грати на?
+Games and sports take **в / у** + accusative: грати в шахи, у футбол, у теніс. Musical instruments take **на** + locative: грати на гітарі, на піаніно.
+ex: Я граю в шахи. = I play chess.
+ex: Він грає на гітарі. = He plays the guitar.
 
 ## drills
-? Какую ___ ты слушаешь? | музыку | музыка, музыки, музыкой | What music do you listen to?
-  > музыка: After слушать the noun takes the accusative: какую музыку.
-  > музыки: Музыки is the genitive. Слушать takes the accusative: музыку.
-  > музыкой: Музыкой is the instrumental. Слушать takes the accusative: музыку.
-? Я играю ___ шахматы. | в | на, с, о | I play chess.
-  > на: На is for instruments (на гитаре). Games take в: в шахматы.
-  > с: С means "with": я играю с другом. For the game itself use в.
-  > о: О means "about". The game you play takes в: в шахматы.
-? Хочешь сыграть ___ мной? | со | с, у, на | Do you want to play with me?
-  > с: Before мной, с becomes со so it's easier to say: со мной.
-  > у: У means "by, at" (у меня). "With me" is со мной.
-  > на: На means "on, at". "With me" is со мной.
+? Яку ___ ти слухаєш? | музику | музика, музики, музикою | What music do you listen to?
+  > музика: After слухати the noun takes the accusative: яку музику.
+  > музики: Музики is the genitive. Слухати takes the accusative: музику.
+  > музикою: Музикою is the instrumental. Слухати takes the accusative: музику.
+? Він грає ___ футбол. | у | на, з, про | He plays soccer.
+  > на: На is for instruments (на гітарі). Games take у (or в): у футбол.
+  > з: З means "with": він грає з другом. For the game itself use у.
+  > про: Про means "about". The game you play takes у: у футбол.
+? Хочеш зіграти ___ мною? | зі | з, у, на | Do you want to play with me?
+  > з: Before мною, з becomes зі so it's easier to say: зі мною.
+  > у: У means "by, at" (у мене). "With me" is зі мною.
+  > на: На means "on, at". "With me" is зі мною.
 
 ## vocab
-устАть | to get tired | verb | я уста́л(а) = I'm tired
-отдыхАть | to rest, to relax | verb
-гулЯть | to walk, to go for a walk | verb
-занимАться спОртом | to do sport | phrase
-мУзыка | music | noun, f.
-слУшать | to listen to | verb
-рАзный | different, various | adjective
-любИмый | favourite | adjective
-путешЕствовать | to travel | verb
-мЕсто | place | noun, n. | plural места́
-начАть | to start | verb | я на́чал, она начала́
-сыгрАть | to play (a game) | verb | completed form of игра́ть
-тОлько | only | adverb
-плОхо | badly | adverb
+втомИтися | to get tired | verb | я втомився(лася) = I'm tired
+дивИтися | to watch | verb | я дивлюся, ти дивишся
+займАтися спОртом | to do sport | phrase
+слУхати | to listen to | verb
+рІзний | different, various | adjective
+улЮблений | favourite | adjective
+подорожувАти | to travel | verb
+мІсце | place | noun, n. | plural місця
+почАти | to start | verb | я почав, вона почала
+тІльки | only | adverb
+пОгано | badly | adverb
+гурт | band (music) | noun, m.
 
-# lesson a1-20 | shopping | At a clothes shop | В магазине одежды
+# lesson a1-20 | shopping | At a clothes shop | У магазині одягу
 summary: Answer a shop assistant's questions, try something on, ask for another size and pay.
-intro: In a shop the assistant asks most of the questions. Your answers can include small questions of your own — Можно посмотреть? У вас есть другой размер? — so you stay in control.
+intro: In a shop the assistant asks most of the questions. Your answers can include small questions of your own — Можна подивитися? У вас є інший розмір? — so you stay in control.
 partner: a shop assistant in a clothes shop
 
 ## conversation: Buying a jacket
-Продавец: Вам|to_you помочь?|help = Can I help you?
-Алекс: Да,|yes спасибо.|thanks Я|I ищу|look_for куртку.|jacket = Yes, thanks. I'm looking for a jacket.
-  > Помочь takes the dative: вам помочь. Искать: я ищу, ты ищешь. Куртка → куртку (accusative).
-  + Для себя или в подарок? = For yourself or as a gift?
-  + Какой цвет вы хотите? = What colour would you like?
-Продавец: Какой|what у|by вас|you размер?|size = What size are you?
-Алекс: Сорок|forty восьмой.|eighth Можно|may_I посмотреть|look_at вот|here эту?|this_one = Forty-eight. Can I look at this one?
-  > Russian clothing sizes are numbers: 46 ≈ S, 48 ≈ M, 50 ≈ L. Можно + infinitive = may I…? Эту (куртку) is accusative.
-  + Вам нравится этот цвет? = Do you like this colour?
-  + Хотите посмотреть другие модели? = Would you like to see other styles?
-Продавец: Хотите|want примерить?|to_try_on = Would you like to try it on?
-Алекс: Да,|yes спасибо.|thanks Где|where у|by вас|you примерочная?|fitting_room = Yes, thanks. Where's the fitting room?
-  > Примерить = to try on (clothes); примерочная = fitting room. Где у вас…? is a polite way to ask where something is in a shop.
-  + Вам принести другой размер? = Shall I bring you another size?
-  + Хотите примерить что-нибудь ещё? = Would you like to try anything else on?
-Продавец: Ну|well как?|how Подходит?|fits = Well? Does it fit?
-Алекс: Немного|a_little маленькая.|small У|by вас|you есть|is_there другой|another размер?|size = It's a bit small. Do you have another size?
-  > Подходить = to fit, to suit. Куртка is feminine: маленькая, большая. У вас есть…? = do you have…?
-  + Вам принести пятидесятый? = Shall I bring you a fifty?
-  + Может, другую модель? = Maybe a different style?
-Продавец: Вот|here_is пятидесятый.|fiftieth Так|this_way лучше?|better = Here's a fifty. Is that better?
-Алекс: Да,|yes намного|much лучше!|better Сколько|how_much она|it стоит?|costs = Yes, much better! How much is it?
-  > Намного лучше = much better. Она = куртка (feminine): Сколько она стоит?
-  + Будете брать? = Will you take it?
-  + Хотите посмотреть что-нибудь ещё? = Would you like to see anything else?
-Продавец: Сто|hundred долларов.|dollars Как|how будете|will платить?|pay = A hundred dollars. How would you like to pay?
-Алекс: Картой,|by_card если|if можно.|possible = By card, if that's OK.
-  > Платить картой = to pay by card (instrumental). Если можно = if possible — a polite softener for any request.
-  + У вас есть карта скидок? = Do you have a discount card?
-  + Вам нужен чек? = Do you need the receipt?
-Продавец: Пакет|bag нужен?|needed = Do you need a bag?
-Алекс: Нет,|no спасибо,|thanks не|not нужно.|necessary До|until свидания!|meeting = No thanks, I don't need one. Goodbye!
-  > Нужен (m.), нужна (f.), нужно (n.), нужны (pl.) agree with the thing that's needed: пакет нужен. Не нужно = there's no need.
-  + Вы у нас первый раз? = Is this your first time here?
-  + Хотите оставить отзыв? = Would you like to leave a review?
+Продавець: Вам|to_you допомогти?|help = Can I help you?
+Алекс: Так,|yes дякую.|thanks Я|I шукаю|look_for куртку.|jacket = Yes, thanks. I'm looking for a jacket.
+  > Допомогти takes the dative: вам допомогти. Шукати: я шукаю, ти шукаєш. Куртка → куртку (accusative).
+  + Для себе чи на подарунок? = For yourself or as a gift?
+  + Який колір ви хочете? = What colour would you like?
+Продавець: Який|what у|by вас|you розмір?|size = What size are you?
+Алекс: Сорок|forty восьмий.|eighth Можна|may_I подивитися|look_at ось|here цю?|this_one = Forty-eight. Can I look at this one?
+  > Clothing sizes are numbers: 46 ≈ S, 48 ≈ M, 50 ≈ L. Можна + infinitive = may I…? Цю (куртку) is accusative.
+  + Вам подобається цей колір? = Do you like this colour?
+  + Хочете подивитися інші моделі? = Would you like to see other styles?
+Продавець: Хочете|want приміряти?|to_try_on = Would you like to try it on?
+Алекс: Так,|yes дякую.|thanks Де|where у|by вас|you примірочна?|fitting_room = Yes, thanks. Where's the fitting room?
+  > Приміряти = to try on (clothes); примірочна = fitting room. Де у вас…? is a polite way to ask where something is in a shop.
+  + Вам принести інший розмір? = Shall I bring you another size?
+  + Хочете приміряти щось іще? = Would you like to try anything else on?
+Продавець: Ну|well як?|how Підходить?|fits = Well? Does it fit?
+Алекс: Трохи|a_little замала.|too_small У|by вас|you є|is_there інший|another розмір?|size = It's a bit small. Do you have another size?
+  > Підходити = to fit, to suit. Куртка is feminine: мала, велика; за- adds "too": замала. У вас є…? = do you have…?
+  + Вам принести п'ятдесятий? = Shall I bring you a fifty?
+  + Може, іншу модель? = Maybe a different style?
+Продавець: Ось|here_is п'ятдесятий.|fiftieth Так|this_way краще?|better = Here's a fifty. Is that better?
+Алекс: Так,|yes набагато|much краще!|better Скільки|how_much вона|it коштує?|costs = Yes, much better! How much is it?
+  > Набагато краще = much better. Вона = куртка (feminine): Скільки вона коштує?
+  + Будете брати? = Will you take it?
+  + Хочете подивитися щось іще? = Would you like to see anything else?
+Продавець: Сто|a_hundred доларів.|dollars Як|how будете|will платити?|pay = A hundred dollars. How would you like to pay?
+Алекс: Карткою,|by_card якщо|if можна.|possible = By card, if that's OK.
+  > Платити карткою = to pay by card (instrumental). Якщо можна = if possible — a polite softener for any request.
+  + У вас є картка знижок? = Do you have a discount card?
+  + Вам потрібен чек? = Do you need the receipt?
+Продавець: Пакет|bag потрібен?|needed = Do you need a bag?
+Алекс: Ні,|no дякую,|thanks не|not треба.|necessary До|until побачення!|seeing = No thanks, I don't need one. Goodbye!
+  > Потрібен (m.), потрібна (f.), потрібне (n.), потрібні (pl.) agree with the thing that's needed: пакет потрібен. Не треба = there's no need.
+  + Ви в нас уперше? = Is this your first time here?
+  + Хочете залишити відгук? = Would you like to leave a review?
 
-## grammar: Polite questions: можно…? and у вас есть…?
-**Можно** + infinitive asks permission: Можно посмотреть? Можно примерить? Можно оплатить картой? On its own, Можно? means "May I?".
-**У вас есть…?** asks whether a shop has something: У вас есть другой размер? Answers: Да, есть. / Нет, к сожалению, нет.
-ex: Можно примерить? = Can I try it on?
-ex: У вас есть другой цвет? = Do you have another colour?
+## grammar: Polite questions: можна…? and у вас є…?
+**Можна** + infinitive asks permission: Можна подивитися? Можна приміряти? Можна оплатити карткою? On its own, Можна? means "May I?".
+**У вас є…?** asks whether a shop has something: У вас є інший розмір? Answers: Так, є. / Ні, на жаль, немає.
+ex: Можна приміряти? = Can I try it on?
+ex: У вас є інший колір? = Do you have another colour?
 
-## grammar: Linking words: если
-**Если** means "if". In everyday speech **если можно** (if possible) softens any request: Картой, если можно.
-ex: Если можно, я примерю. = If I may, I'll try it on.
-ex: Если есть, дайте пятидесятый. = If you have one, give me a fifty.
+## grammar: Linking words: якщо
+**Якщо** means "if". In everyday speech **якщо можна** (if possible) softens any request: Карткою, якщо можна.
+ex: Якщо можна, я приміряю. = If I may, I'll try it on.
+ex: Якщо є, дайте п'ятдесятий. = If you have one, give me a fifty.
 
 ## drills
-? Я ищу ___. | куртку | куртка, куртки, курткой | I'm looking for a jacket.
-  > куртка: Искать takes the accusative: -а becomes -у, куртку.
-  > куртки: Куртки is the genitive or the plural. "I'm looking for a jacket" is ищу куртку.
-  > курткой: Курткой is the instrumental. Искать takes the accusative: куртку.
-? ___ примерить? | Можно | Нужно, Надо, Хотите | May I try it on?
-  > Нужно: Нужно means "it's necessary". To ask permission, use можно.
-  > Надо: Надо also means "need to". "May I…?" is Можно…?
-  > Хотите: Хотите примерить? is what the assistant asks ("Would you like to…?"). To ask permission yourself: Можно примерить?
-? Пакет ___? | нужен | нужна, нужно, нужны | Do you need a bag?
-  > нужна: Нужна goes with feminine nouns (нужна сумка). Пакет is masculine: нужен.
-  > нужно: Нужно goes with neuter nouns or with a verb. Пакет is masculine: нужен.
-  > нужны: Нужны goes with plurals (нужны пакеты). One пакет: нужен.
+? Я шукаю ___. | куртку | куртка, куртки, курткою | I'm looking for a jacket.
+  > куртка: Шукати takes the accusative: -а becomes -у, куртку.
+  > куртки: Куртки is the genitive or the plural. "I'm looking for a jacket" is шукаю куртку.
+  > курткою: Курткою is the instrumental. Шукати takes the accusative: куртку.
+? ___ приміряти? | Можна | Треба, Потрібно, Хочете | May I try it on?
+  > Треба: Треба means "it's necessary". To ask permission, use можна.
+  > Потрібно: Потрібно also means "need to". "May I…?" is Можна…?
+  > Хочете: Хочете приміряти? is what the assistant asks ("Would you like to…?"). To ask permission yourself: Можна приміряти?
+? Пакет ___? | потрібен | потрібна, потрібне, потрібні | Do you need a bag?
+  > потрібна: Потрібна goes with feminine nouns (потрібна сумка). Пакет is masculine: потрібен.
+  > потрібне: Потрібне goes with neuter nouns. Пакет is masculine: потрібен.
+  > потрібні: Потрібні goes with plurals (потрібні пакети). One пакет: потрібен.
 
 ## vocab
-помОчь | to help | verb | + dative: вам помо́чь
-искАть | to look for | verb | я ищу́, ты и́щешь
+допомогтИ | to help | verb | + dative: вам допомогти
+шукАти | to look for | verb
 кУртка | jacket | noun, f.
-размЕр | size | noun, m.
+розмІр | size | noun, m.
 сОрок | forty | number
-примЕрить | to try on | verb
-примЕрочная | fitting room | noun, f.
-подходИть | to fit, to suit | verb
-намнОго | much (with "better", "bigger") | adverb
-лУчше | better | adverb
-платИть | to pay | verb | плати́ть ка́ртой = to pay by card
-кАрта | card | noun, f.
-Если | if | conjunction
-пакЕт | (plastic) bag | noun, m.
-нУжен | needed | short adjective | нужна́, ну́жно, нужны́
-одЕжда | clothes | noun, f.
+примІряти | to try on | verb
+примІрочна | fitting room | noun, f.
+підхОдити | to fit, to suit | verb
+набагАто | much (with "better", "bigger") | adverb
+крАще | better | adverb
+платИти | to pay | verb | платити карткою = to pay by card
+якщО | if | conjunction
+Одяг | clothes | noun, m.
 
-# lesson a1-21 | essentials | Can you help me? | Ты можешь мне помочь?
+# lesson a1-21 | essentials | Can you help me? | Ти можеш мені допомогти?
 summary: Ask for help, ask the way, ask someone to slow down and say thank you.
 intro: When you're lost or don't understand, a few short questions solve almost everything. A friendly local helps you here — and your answers contain the questions you'll need most.
 partner: Sasha, a friendly local on the street
 
 ## conversation: Lost in town
-Саша: Ты|you что-то|something ищешь?|look_for = Are you looking for something?
-Алекс: Да,|yes я|I ищу|look_for аптеку.|pharmacy Ты|you можешь|can мне|me помочь?|help = Yes, I'm looking for a pharmacy. Can you help me?
-  > Помочь takes the dative: мне помочь. With a stranger who is older, use вы: Вы можете мне помочь?
-  + Что случилось? = What happened?
-  + Тебе плохо? = Are you feeling unwell?
-Саша: Конечно!|of_course Ты|you знаешь|know адрес?|address = Sure! Do you know the address?
-Алекс: Нет,|no не|not знаю.|know Как|how мне|me туда|there добраться?|to_get = No, I don't. How do I get there?
-  > Как мне туда добраться? is literally "how to me to get there?" Туда = (to) there, with movement; там = there, no movement.
-  + Ты на машине? = Are you by car?
-  + Тебе нужна ближайшая аптека? = Do you need the nearest pharmacy?
-Саша: Иди|go прямо,|straight потом|then направо.|right Понятно?|clear = Go straight, then turn right. Got it?
-Алекс: Не|not совсем.|quite Говори,|speak пожалуйста,|please медленнее.|more_slowly = Not quite. Please speak more slowly.
-  > Медленнее = more slowly (from медленно). Говори is the ты command; to a stranger say Говорите, пожалуйста, медленнее.
-  + Ты меня понимаешь? = Do you understand me?
-  + Повторить? = Shall I say it again?
-Саша: Прямо,|straight а|and потом|then направо.|right Теперь|now понятно?|clear = Straight, and then right. Clear now?
-Алекс: Да,|yes теперь|now понятно.|clear Это|it далеко?|far = Yes, I've got it now. Is it far?
-  > Понятно ("it's clear") is the most common way to say "I understand" or "got it". Далеко = far, близко = near.
-  + Показать тебе на карте? = Shall I show you on the map?
-  + Ты пешком? = Are you on foot?
-Саша: Нет,|no пять|five минут|minutes пешком.|on_foot Ты|you не|not местный{местная}?|local = No, five minutes on foot. You're not from around here?
-Алекс: Нет,|no я|I здесь|here первый|first раз.|time Я|I плохо|badly знаю|know город.|city = No, it's my first time here. I don't know the city well.
-  > Первый раз = the first time. Плохо знаю ("know badly") is how Russians say "don't know well".
-  + Откуда ты приехал{приехала}? = Where have you come from?
-  + Тебе нравится наш город? = Do you like our city?
-Саша: Но|but ты|you хорошо|well говоришь|speak по-русски!|in_Russian Ты|you учишь|learn русский?|Russian = But you speak Russian well! Are you learning Russian?
-Алекс: Спасибо!|thanks Да,|yes учу,|learn но|but пока|for_now говорю|speak медленно.|slowly = Thanks! Yes, I am, but for now I speak slowly.
-  > Учить русский = to learn Russian (the language); говорить по-русски = to speak Russian. Пока = for now, so far.
-  + Почему ты учишь русский? = Why are you learning Russian?
-  + Ты давно учишь русский? = Have you been learning Russian long?
-Саша: Что|what ещё|else тебе|to_you нужно?|needed = What else do you need?
-Алекс: Больше|more ничего,|nothing спасибо!|thanks Ты|you мне|me очень|very_much помог.|helped = Nothing else, thanks! You've been a big help.
-  > Ты мне очень помог — to a woman, помогла. Больше ничего = nothing more. Russian happily uses double negatives: мне ничего не нужно.
-  + Хочешь, я тебя провожу? = Want me to walk you there?
-  + Может, выпьем кофе? = Shall we grab a coffee?
+Саша: Ти|you щось|something шукаєш?|look_for = Are you looking for something?
+Алекс: Так,|yes я|I шукаю|look_for аптеку.|pharmacy Ти|you можеш|can мені|me допомогти?|help = Yes, I'm looking for a pharmacy. Can you help me?
+  > Допомогти takes the dative: мені допомогти. With a stranger who is older, use ви: Ви можете мені допомогти?
+  + Що сталося? = What happened?
+  + Тобі погано? = Are you feeling unwell?
+Саша: Звичайно!|of_course Ти|you знаєш|know адресу?|address = Sure! Do you know the address?
+Алекс: Ні,|no не|not знаю.|know Як|how мені|me туди|there дістатися?|to_get = No, I don't. How do I get there?
+  > Як мені туди дістатися? is literally "how to me to get there?" Туди = (to) there, with movement; там = there, no movement.
+  + Ти на машині? = Are you by car?
+  + Тобі потрібна найближча аптека? = Do you need the nearest pharmacy?
+Саша: Іди|go прямо,|straight потім|then направо.|right Зрозуміло?|clear = Go straight, then turn right. Got it?
+Алекс: Не|not зовсім.|quite Говори,|speak будь|be ласка,|kind повільніше.|more_slowly = Not quite. Please speak more slowly.
+  > Повільніше = more slowly (from повільно). Говори is the ти command; to a stranger say Говоріть, будь ласка, повільніше.
+  + Ти мене розумієш? = Do you understand me?
+  + Повторити? = Shall I say it again?
+Саша: Прямо,|straight а|and потім|then направо.|right Тепер|now зрозуміло?|clear = Straight, and then right. Clear now?
+Алекс: Так,|yes тепер|now зрозуміло.|clear Це|it далеко?|far = Yes, I've got it now. Is it far?
+  > Зрозуміло ("it's clear") is the most common way to say "I understand" or "got it". Далеко = far, близько = near.
+  + Показати тобі на мапі? = Shall I show you on the map?
+  + Ти пішки? = Are you on foot?
+Саша: Ні,|no п'ять|five хвилин|minutes пішки.|on_foot Ти|you не|not місцевий{місцева}?|local = No, five minutes on foot. You're not from around here?
+Алекс: Ні,|no я|I тут|here уперше.|for_the_first_time Я|I погано|badly знаю|know місто.|city = No, it's my first time here. I don't know the city well.
+  > Уперше = for the first time. Погано знаю ("know badly") is how Ukrainians say "don't know well".
+  + Звідки ти приїхав{приїхала}? = Where have you come from?
+  + Тобі подобається наше місто? = Do you like our city?
+Саша: Але|but ти|you добре|well розмовляєш|speak українською!|in_Ukrainian Ти|you вчиш|learn українську?|Ukrainian = But you speak Ukrainian well! Are you learning Ukrainian?
+Алекс: Дякую!|thanks Так,|yes вчу,|learn але|but поки|for_now говорю|speak повільно.|slowly = Thanks! Yes, I am, but for now I speak slowly.
+  > Вчити українську = to learn Ukrainian (the language); розмовляти українською = to speak Ukrainian. Поки = for now, so far.
+  + Чому ти вчиш українську? = Why are you learning Ukrainian?
+  + Ти давно вчиш українську? = Have you been learning Ukrainian long?
+Саша: Що|what ще|else тобі|to_you потрібно?|needed = What else do you need?
+Алекс: Більше|more нічого,|nothing дякую!|thanks Ти|you мені|me дуже|very_much допоміг.|helped = Nothing else, thanks! You've been a big help.
+  > Ти мені дуже допоміг — to a woman, допомогла. Більше нічого = nothing more. Ukrainian happily uses double negatives: мені нічого не треба.
+  + Хочеш, я тебе проведу? = Want me to walk you there?
+  + Може, вип'ємо кави? = Shall we grab a coffee?
 
 ## grammar: Asking for help
 Three questions that rescue any conversation:
-**Ты можешь мне помочь?** / **Вы можете мне помочь?** — Can you help me?
-**Говори медленнее, пожалуйста.** — Please speak more slowly. **Повтори, пожалуйста.** — Please say it again.
-**Как это называется по-русски?** — What's this called in Russian?
-ex: Вы можете мне помочь? = Can you help me? (formal)
-ex: Как это называется по-русски? = What's this called in Russian?
-ex: Повторите, пожалуйста. = Please say it again. (formal)
+**Ти можеш мені допомогти?** / **Ви можете мені допомогти?** — Can you help me?
+**Говори повільніше, будь ласка.** — Please speak more slowly. **Повтори, будь ласка.** — Please say it again.
+**Як це називається українською?** — What's this called in Ukrainian?
+ex: Ви можете мені допомогти? = Can you help me? (formal)
+ex: Як це називається українською? = What's this called in Ukrainian?
+ex: Повторіть, будь ласка. = Please say it again. (formal)
 
-## grammar: Там or туда? Где or куда?
-Russian separates location from direction. **Где?** (where?) → **там** (there), **здесь** (here). **Куда?** (where to?) → **туда** (to there), **сюда** (to here).
+## grammar: Там or туди? Де or куди?
+Ukrainian separates location from direction. **Де?** (where?) → **там** (there), **тут** (here). **Куди?** (where to?) → **туди** (to there), **сюди** (to here).
 ex: Аптека там. = The pharmacy is there.
-ex: Как мне туда добраться? = How do I get there?
+ex: Як мені туди дістатися? = How do I get there?
 
 ## drills
-? Ты можешь ___ помочь? | мне | меня, я, мной | Can you help me?
-  > меня: Помочь takes the dative: мне, тебе, вам. Меня is the accusative.
-  > я: Я is the subject form. "Help me" is помочь мне (dative).
-  > мной: Мной is the instrumental (со мной). Помочь takes the dative: мне.
-? Как мне ___ добраться? | туда | там, где, тут | How do I get there?
-  > там: Там means "there" with no movement. Getting somewhere is movement: туда.
-  > где: Где is the question word "where?". Here you need "(to) there": туда.
-  > тут: Тут means "here". To get "there", use туда.
-? Говори, пожалуйста, ___. | медленнее | медленно, медленный, медленная | Please speak more slowly.
-  > медленно: Медленно means "slowly". To ask for "more slowly", use медленнее.
-  > медленный: Медленный is an adjective (a slow train). After a verb you need an adverb: медленнее.
-  > медленная: Медленная is a feminine adjective. After говори you need the adverb медленнее.
+? Ти можеш ___ допомогти? | мені | мене, я, мною | Can you help me?
+  > мене: Допомогти takes the dative: мені, тобі, вам. Мене is the accusative.
+  > я: Я is the subject form. "Help me" is допомогти мені (dative).
+  > мною: Мною is the instrumental (зі мною). Допомогти takes the dative: мені.
+? Як мені ___ дістатися? | туди | там, де, тут | How do I get there?
+  > там: Там means "there" with no movement. Getting somewhere is movement: туди.
+  > де: Де is the question word "where?". Here you need "(to) there": туди.
+  > тут: Тут means "here". To get "there", use туди.
+? Говори, будь ласка, ___. | повільніше | повільно, повільний, повільна | Please speak more slowly.
+  > повільно: Повільно means "slowly". To ask for "more slowly", use повільніше.
+  > повільний: Повільний is an adjective (a slow train). After a verb you need an adverb: повільніше.
+  > повільна: Повільна is a feminine adjective. After говори you need the adverb повільніше.
 
 ## vocab
 аптЕка | pharmacy | noun, f.
-Адрес | address | noun, m.
-добрАться | to get to, to reach | verb
-тудА | (to) there | adverb
-прЯмо | straight ahead | adverb
-напрАво | (to the) right | adverb
-налЕво | (to the) left | adverb
-понЯтно | clear, understood | adverb
-совсЕм | completely, quite | adverb | не совсе́м = not quite
-мЕдленно | slowly | adverb | ме́дленнее = more slowly
-мЕстный | local | adjective
-учИть | to learn, to study | verb | учи́ть ру́сский
-покА | for now, so far | adverb
-ничегО | nothing | pronoun
+адрЕса | address | noun, f.
+дістАтися | to get to, to reach | verb
+тудИ | (to) there | adverb
+зрозумІло | clear, understood | adverb
+зовсІм | completely, quite | adverb | не зовсім = not quite
+повІльно | slowly | adverb | повільніше = more slowly
+місцЕвий | local | adjective
+покИ | for now, so far | adverb
+нічОго | nothing | pronoun
 
-# lesson a1-22 | family | The people close to you | Мои близкие
+# lesson a1-22 | family | The people close to you | Мої рідні
 summary: Talk about where your family lives, brothers and sisters, your parents' jobs and staying in touch.
-intro: Family comes up in almost every friendly conversation with Russians. Notice how each answer gives a detail the other person can ask about next.
+intro: Family comes up in almost every friendly conversation with Ukrainians. Notice how each answer gives a detail the other person can ask about next.
 partner: Misha, a friend from work
 
 ## conversation: Family and home
-Миша: Где|where живёт|lives твоя|your семья?|family = Where does your family live?
-Алекс: Мои|my родители|parents живут|live в|in другом|another штате,|state далеко|far отсюда.|from_here = My parents live in another state, far from here.
-  > Другой (another) → в другом штате: the prepositional case. Отсюда = from here.
-  + В каком штате? = Which state?
-  + Ты родился{родилась} там? = Were you born there?
-Миша: Ты|you часто|often их|them видишь?|see = Do you see them often?
-Алекс: Не|not очень|very часто,|often поэтому|so я|I звоню|call им|them каждую|every неделю.|week = Not very often, so I call them every week.
-  > Звонить takes the dative: звоню им, звоню маме. Каждую неделю = every week (time takes the accusative).
-  + Ты скучаешь по ним? = Do you miss them?
-  + Когда ты их видел{видела} в последний раз? = When did you last see them?
-Миша: У|by тебя|you есть|are_there братья|brothers или|or сёстры?|sisters = Do you have any brothers or sisters?
-Алекс: Да,|yes у|by меня|me есть|there_is младший|younger брат.|brother = Yes, I have a younger brother.
-  > У меня есть = I have. Младший = younger, старший = older: старшая сестра, младший брат.
-  + Как его зовут? = What's his name?
-  + Вы дружите? = Do you get along?
-Миша: Сколько|how_many ему|to_him лет?|years = How old is he?
-Алекс: Ему|to_him пятнадцать|fifteen лет.|years Он|he ещё|still учится|studies в|at школе.|school = He's fifteen. He's still at school.
-  > Age uses the dative: ему пятнадцать лет — "to him fifteen years". Год (1) → года (2–4) → лет (5 and up).
-  + Он хорошо учится? = Does he do well at school?
-  + Чем он увлекается? = What's he into?
-Миша: Вы|you похожи?|alike = Are you alike?
-Алекс: Немного.|a_little Например,|for_example мы|we оба|both любим|love спорт.|sport = A little. For example, we both love sport.
-  > Похожи = alike (a short adjective in the plural). Оба = both (men or mixed); обе for two women.
-  + Вы вместе играете в шахматы? = Do you play chess together?
-  + Вы часто ссоритесь? = Do you argue often?
-Миша: Чем|(with)_what занимаются|are_busy_with твои|your родители?|parents = What do your parents do?
-Алекс: Мама|mum работает|works в|at больнице,|hospital а|and папа|dad — водитель.|driver = Mum works at a hospital, and Dad is a driver.
-  > The dash stands in for "is" between two nouns: папа — водитель. А (and, while) sets two people side by side.
-  + Им нравится их работа? = Do they like their jobs?
-  + Твоя мама врач? = Is your mum a doctor?
-Миша: Ты|you скучаешь|miss по|(for) ним?|them = Do you miss them?
-Алекс: Да,|yes конечно.|of_course Но|but мы|we часто|often говорим|talk по|by видео.|video = Yes, of course. But we often talk on video.
-  > Скучать по + dative = to miss someone: скучаю по маме, по ним. По видео = on a video call.
-  + Когда ты к ним поедешь? = When are you going to see them?
-  + Они приедут к тебе в гости? = Will they come and visit you?
+Миша: Де|where живе|lives твоя|your родина?|family = Where does your family live?
+Алекс: Мої|my батьки|parents живуть|live в|in іншому|another штаті,|state далеко|far звідси.|from_here = My parents live in another state, far from here.
+  > Інший (another) → в іншому штаті: the locative case. Звідси = from here.
+  + У якому штаті? = Which state?
+  + Ти народився{народилася} там? = Were you born there?
+Миша: Ти|you часто|often їх|them бачиш?|see = Do you see them often?
+Алекс: Не|not дуже|very часто,|often тож|so я|I телефоную|call їм|them щотижня.|every_week = Not very often, so I call them every week.
+  > Телефонувати (or дзвонити) takes the dative: телефоную їм, телефоную мамі. Щотижня = every week.
+  + Ти сумуєш за ними? = Do you miss them?
+  + Коли ти їх бачив{бачила} востаннє? = When did you last see them?
+Миша: У|by тебе|you є|are_there брати|brothers чи|or сестри?|sisters = Do you have any brothers or sisters?
+Алекс: Так,|yes у|by мене|me є|there_is молодший|younger брат.|brother = Yes, I have a younger brother.
+  > У мене є = I have. Молодший = younger, старший = older: старша сестра, молодший брат.
+  + Як його звати? = What's his name?
+  + Ви дружите? = Do you get along?
+Миша: Скільки|how_many йому|to_him років?|years = How old is he?
+Алекс: Йому|to_him п'ятнадцять|fifteen років.|years Він|he ще|still навчається|studies в|at школі.|school = He's fifteen. He's still at school.
+  > Age uses the dative: йому п'ятнадцять років — "to him fifteen years". Рік (1) → роки (2–4) → років (5 and up).
+  + Він добре вчиться? = Does he do well at school?
+  + Чим він захоплюється? = What's he into?
+Миша: Ви|you схожі?|alike = Are you alike?
+Алекс: Трохи.|a_little Наприклад,|for_example ми|we обидва|both любимо|love спорт.|sport = A little. For example, we both love sport.
+  > Схожі = alike (plural). Обидва = both (men or mixed); обидві for two women.
+  + Ви разом граєте в шахи? = Do you play chess together?
+  + Ви часто сваритеся? = Do you argue often?
+Миша: Чим|(with)_what займаються|are_busy_with твої|your батьки?|parents = What do your parents do?
+Алекс: Мама|mum працює|works в|at лікарні,|hospital а|and тато|dad —|(is) водій.|driver = Mum works at a hospital, and Dad is a driver.
+  > The dash stands in for "is" between two nouns: тато — водій. А (and, while) sets two people side by side.
+  + Їм подобається їхня робота? = Do they like their jobs?
+  + Твоя мама лікарка? = Is your mum a doctor?
+Миша: Ти|you сумуєш|miss за|(for) ними?|them = Do you miss them?
+Алекс: Так,|yes звичайно.|of_course Але|but ми|we часто|often говоримо|talk по|by відео.|video = Yes, of course. But we often talk on video.
+  > Сумувати за + instrumental = to miss someone: сумую за мамою, за ними. По відео = on a video call.
+  + Коли ти до них поїдеш? = When are you going to see them?
+  + Вони приїдуть до тебе в гості? = Will they come and visit you?
 
 ## grammar: Saying someone's age
-Age uses the **dative**: мне двадцать лет (I'm 20), ему пятнадцать лет, ей тридцать лет. The word for "years" changes with the number: 1 → **год** (двадцать один год), 2–4 → **года** (два года), 5–20 → **лет** (пять лет).
-ex: Сколько тебе лет? = How old are you?
-ex: Мне двадцать пять лет. = I'm twenty-five.
-ex: Ему три года. = He's three.
+Age uses the **dative**: мені двадцять років (I'm 20), йому п'ятнадцять років, їй тридцять років. The word for "years" changes with the number: 1 → **рік** (двадцять один рік), 2–4 → **роки** (два роки), 5–20 → **років** (п'ять років).
+ex: Скільки тобі років? = How old are you?
+ex: Мені двадцять п'ять років. = I'm twenty-five.
+ex: Йому три роки. = He's three.
 
-## grammar: А or и?
-**И** joins similar things: мама и папа. **А** sets two things side by side or contrasts them: Мама работает в больнице, **а** папа — водитель. It's also how you turn a question back: А ты?
-ex: Я живу здесь, а они живут далеко. = I live here, and they live far away.
-ex: А у тебя есть сестра? = And do you have a sister?
+## grammar: А or і?
+**І** joins similar things: мама і тато. **А** sets two things side by side or contrasts them: Мама працює в лікарні, **а** тато — водій. It's also how you turn a question back: А ти?
+ex: Я живу тут, а вони живуть далеко. = I live here, and they live far away.
+ex: А в тебе є сестра? = And do you have a sister?
 
 ## drills
-? Я звоню ___ каждую неделю. | им | их, они, ими | I call them every week.
-  > их: Их is the accusative. Звонить takes the dative: им.
-  > они: Они is the subject form. Звонить (to call) takes the dative: им.
-  > ими: Ими is the instrumental (с ними). Звонить takes the dative: им.
-? Ему пятнадцать ___. | лет | год, года, годы | He's fifteen.
-  > год: Год goes with 1 (and 21, 31…). After 5–20 use лет.
-  > года: Года goes with 2, 3, 4. After пятнадцать use лет.
-  > годы: Годы means "years" as a period (the nineties), not age. Use лет.
-? Я скучаю по ___. | маме | мама, маму, мамой | I miss my mum.
-  > мама: After скучать по the noun takes the dative: по маме.
-  > маму: Маму is the accusative. Скучать по takes the dative: маме.
-  > мамой: Мамой is the instrumental. Скучать по takes the dative: маме.
+? Я телефоную ___ щотижня. | їм | їх, вони, ними | I call them every week.
+  > їх: Їх is the accusative. Телефонувати takes the dative: їм.
+  > вони: Вони is the subject form. Телефонувати (to call) takes the dative: їм.
+  > ними: Ними is the instrumental (з ними). Телефонувати takes the dative: їм.
+? Йому п'ятнадцять ___. | років | рік, роки, року | He's fifteen.
+  > рік: Рік goes with 1 (and 21, 31…). After 5–20 use років.
+  > роки: Роки goes with 2, 3, 4. After п'ятнадцять use років.
+  > року: Року is the genitive singular (з 2010 року), not an age form. Use років.
+? Я сумую за ___. | мамою | мама, маму, мамі | I miss my mum.
+  > мама: After сумувати за the noun takes the instrumental: за мамою.
+  > маму: Маму is the accusative. Сумувати за takes the instrumental: мамою.
+  > мамі: Мамі is the dative or locative. Сумувати за needs the instrumental: мамою.
 
 ## vocab
-семьЯ | family | noun, f.
-родИтели | parents | noun, plural
 штат | state | noun, m.
-отсЮда | from here | adverb
-звонИть | to call (on the phone) | verb | + dative
-кАждый | every, each | adjective
-брат | brother | noun, m.
-сестрА | sister | noun, f. | plural сёстры
-млАдший | younger | adjective
+звІдси | from here | adverb
+телефонувАти | to call (on the phone) | verb | + dative
+щотИжня | every week | adverb
+молОдший | younger | adjective
 стАрший | older | adjective
-учИться | to study (at school) | verb
-похОжи | alike | short adjective
-Оба | both | number | о́бе (f.)
-больнИца | hospital | noun, f.
-водИтель | driver | noun, m.
-скучАть по | to miss (someone) | verb | + dative
+схОжий | similar, alike | adjective | plural схожі
+обИдва | both | number | обидві (f.)
+лікАрня | hospital | noun, f.
+водІй | driver | noun, m.
+сумувАти за | to miss (someone) | verb | + instrumental

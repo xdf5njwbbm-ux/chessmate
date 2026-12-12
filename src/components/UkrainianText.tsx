@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Bookmark, BookmarkCheck, Eye, EyeOff, Mic } from "lucide-react";
-import { bare, normalizeRu, plain, pronunciationTips, syllables, translit } from "../lib/russian";
+import { bare, normalizeRu, plain, pronunciationTips, syllables, translit } from "../lib/ukrainian";
 import { api, isPremiumError } from "../lib/api";
 import type { Line, Word } from "../lib/types";
 import { useSession } from "../state/session";
@@ -10,10 +10,10 @@ import { Sheet } from "./ui";
 
 export type StressMap = Map<string, string>; // plain lowercase word -> stressed form
 
-const TAG_LABEL = { formal: "вы · formal", informal: "ты · informal", spoken: "spoken" } as const;
+const TAG_LABEL = { formal: "ви · formal", informal: "ти · informal", spoken: "spoken" } as const;
 
-/** One Russian sentence with clickable words, audio, translation, transliteration and speaking practice. */
-export function RussianLine({
+/** One Ukrainian sentence with clickable words, audio, translation, transliteration and speaking practice. */
+export function UkrainianLine({
   line,
   stress,
   showEn: showEnDefault = false,
@@ -131,7 +131,7 @@ export function WordSheet({ word, stress, onClose }: { word: (Word & { stressed?
   if (!word) return null;
   const w = bare(word.ru);
   const stressed = word.stressed ?? stress?.get(plain(w).toLowerCase()) ?? w;
-  const hasStress = stressed.includes("́") || /ё/i.test(stressed);
+  const hasStress = stressed.includes("́");
   const syl = syllables(stressed);
   const tips = pronunciationTips(stressed);
   return (

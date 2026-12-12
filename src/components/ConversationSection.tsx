@@ -3,7 +3,7 @@ import { CornerDownRight, Lightbulb, Link2 } from "lucide-react";
 import type { FollowUp, Line } from "../lib/types";
 import { connectorsIn } from "../lib/connectors";
 import { useSession } from "../state/session";
-import { RussianLine, type StressMap } from "./RussianText";
+import { UkrainianLine, type StressMap } from "./UkrainianText";
 import { AudioButtons } from "./Audio";
 
 /**
@@ -31,11 +31,11 @@ export function ConversationSection({ section, lessonId, stress }: { section: { 
           <div key={n} className="card overflow-hidden" data-exchange={q.x}>
             <div className="p-5 pb-4">
               <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-sky">Question {n + 1}</div>
-              <RussianLine line={q} stress={stress} saveSource="lesson" practiceRef={`lesson:${lessonId}`} />
+              <UkrainianLine line={q} stress={stress} saveSource="lesson" practiceRef={`lesson:${lessonId}`} />
             </div>
             <div className="border-t border-white/[0.06] bg-white/[0.015] p-5">
               <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-accent-soft">Answer</div>
-              <RussianLine line={{ ...a, note: undefined }} stress={stress} saveSource="lesson" practiceRef={`lesson:${lessonId}`} />
+              <UkrainianLine line={{ ...a, note: undefined }} stress={stress} saveSource="lesson" practiceRef={`lesson:${lessonId}`} />
               {a.note && (
                 <div className="mt-3 flex gap-2 rounded-xl border border-white/[0.06] bg-white/[0.02] px-3 py-2 text-sm text-fog">
                   <Lightbulb className="mt-0.5 size-4 shrink-0 text-gold" /> <span>{a.note}</span>

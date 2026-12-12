@@ -24,7 +24,7 @@ for (const x of xs) {
   assert.ok(x.follow.length + (x.next ? 1 : 0) >= 2, `${x.id}: at least two ways to continue`);
   for (const side of [x.q, x.a]) {
     assert.ok(side.en && side.words.length, `${x.id}: translation and word glosses`);
-    for (const w of side.words) if (/[а-яё]/i.test(w.ru)) assert.ok(w.en, `${x.id}: gloss for «${w.ru}»`);
+    for (const w of side.words) if (/[а-яєіїґ]/i.test(w.ru)) assert.ok(w.en, `${x.id}: gloss for «${w.ru}»`);
     if (side.ruF) assert.equal(side.ruF.split(" ").length, side.ru.split(" ").length, `${x.id}: feminine form lines up word for word`);
   }
   if (x.next) assert.ok(ids.has(x.next), `${x.id}: next exists`);
@@ -45,10 +45,11 @@ for (const lesson of new Set(xs.map((x) => x.lesson))) {
 for (const c of CONNECTORS) assert.ok(xs.filter((x) => x.connectors.includes(c.ru)).length >= 2, `«${c.ru}» taught at least twice`);
 assert.ok(xs.reduce((n, x) => n + x.follow.filter((f) => f.link).length, 0) >= 20, "conversations link into each other");
 
-// linking-word detection: whole words only, stress marks and ё ignored
-assert.deepEqual(connectorsIn("Потому что здесь тепло.").map((c) => c.ru), ["потому что"]);
-assert.deepEqual(connectorsIn("Потом я иду домой."), [{ ru: "потом", en: "then" }]);
-assert.deepEqual(connectorsIn("С одно́й стороны́, да, а с другой стороны — нет.").map((c) => c.ru), ["с одной стороны", "с другой стороны"]);
-assert.equal(connectorsIn("Хотите чаю?").length, 0, "хотите is not хотя");
+// linking-word detection: whole words only, stress marks and apostrophes ignored
+assert.deepEqual(connectorsIn("Тому що тут тепло.").map((c) => c.ru), ["тому що"]);
+assert.deepEqual(connectorsIn("Потім я йду додому."), [{ ru: "потім", en: "then" }]);
+assert.deepEqual(connectorsIn("З одно́го бо́ку, так, а з іншого боку — ні.").map((c) => c.ru), ["з одного боку", "з іншого боку"]);
+assert.equal(connectorsIn("Хочете чаю?").length, 0, "хочете is not хоча");
+assert.equal(connectorsIn("Рік тому я був у Києві.").length, 0, "тому (ago) is not тому що");
 
 console.log(`talk bank ok: ${xs.length} questions (A1 ${a1}, A2 ${a2})`);

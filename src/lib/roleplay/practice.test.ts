@@ -21,7 +21,7 @@ const mem = newMemory();
 const first = (): State => open(newState({ mode: "normal", partner: "nastya", forms: "m", level: "A1" }), mem, { myName: "Грант", rand: () => 0.1 }).st;
 
 t("rotation: six answers in a row use six different practices", () => {
-  const can: Can = { models: [{ ru: "Хорошо, спасибо! А у тебя?", en: "" }], voice: true, structured: true };
+  const can: Can = { models: [{ ru: "Добре, дякую! А в тебе?", en: "" }], voice: true, structured: true };
   const kinds = Array.from({ length: 6 }, (_, n) => practiceFor(n, ALL, can));
   assert.equal(new Set(kinds).size, 6, kinds.join(","));
   assert.equal(practiceFor(6, ALL, can), kinds[0]);
@@ -30,10 +30,10 @@ t("rotation: six answers in a row use six different practices", () => {
 t("rotation: skips what can't work here, falls back to typing", () => {
   const none: Can = { models: [], voice: false, structured: true };
   for (let n = 0; n < 6; n++) assert.equal(practiceFor(n, ALL, none), "type");
-  const noVoice: Can = { models: [{ ru: "Хорошо, спасибо! А у тебя?", en: "" }], voice: false, structured: true };
+  const noVoice: Can = { models: [{ ru: "Добре, дякую! А в тебе?", en: "" }], voice: false, structured: true };
   for (let n = 0; n < 12; n++) assert.notEqual(practiceFor(n, ALL, noVoice), "say");
   // challenge and quick modes: only your own words (typed or spoken)
-  const free: Can = { models: [{ ru: "Хорошо, спасибо! А у тебя?", en: "" }], voice: true, structured: false };
+  const free: Can = { models: [{ ru: "Добре, дякую! А в тебе?", en: "" }], voice: true, structured: false };
   for (let n = 0; n < 12; n++) assert.ok(["type", "say"].includes(practiceFor(n, ALL, free)));
   // switched off in settings
   const only: Practice[] = ["type", "build"];
@@ -41,12 +41,12 @@ t("rotation: skips what can't work here, falls back to typing", () => {
 });
 
 t("another way: cycles through every possible kind and comes back", () => {
-  const can: Can = { models: [{ ru: "Я живу во Флориде с другом.", en: "" }], voice: true, structured: true };
+  const can: Can = { models: [{ ru: "Я живу у Флориді з другом.", en: "" }], voice: true, structured: true };
   let k: Practice = "pick";
   const seen = new Set<Practice>([k]);
   for (let i = 0; i < 6; i++) seen.add((k = nextPractice(k, ALL, can)));
   assert.equal(seen.size, 6);
-  assert.equal(possible("build", { models: [{ ru: "Да.", en: "" }], voice: false, structured: true }), false);
+  assert.equal(possible("build", { models: [{ ru: "Так.", en: "" }], voice: false, structured: true }), false);
 });
 
 t("pick: one right reply and two from other conversations, stable for the same question", () => {
@@ -83,24 +83,24 @@ t("pick: works for questions across the whole bank", () => {
 
 t("build: tiles are the answer's words, never already in order", () => {
   for (let seed = 1; seed < 200; seed++) {
-    const b = buildTask([{ ru: "Хорошо, спасибо! А у тебя?", en: "Fine, thanks! And you?" }], seed)!;
-    assert.deepEqual([...b.tiles].sort(), ["Хорошо,", "спасибо!", "А", "у", "тебя?"].sort());
+    const b = buildTask([{ ru: "Добре, дякую! А в тебе?", en: "Fine, thanks! And you?" }], seed)!;
+    assert.deepEqual([...b.tiles].sort(), ["Добре,", "дякую!", "А", "в", "тебе?"].sort());
     assert.ok(!sameWords(b.tiles.join(" "), b.target.ru), b.tiles.join(" "));
   }
-  assert.equal(buildTask([{ ru: "Да, конечно.", en: "" }, { ru: "Нет.", en: "" }], 1), null);
+  assert.equal(buildTask([{ ru: "Так, звичайно.", en: "" }, { ru: "Ні.", en: "" }], 1), null);
 });
 
 t("fill: blanks a real word (not the first), punctuation stays outside, three different options", () => {
   for (let seed = 1; seed < 100; seed++) {
-    const f = fillTask([{ ru: "Я живу во Флориде с другом.", en: "I live in Florida with a friend." }], seed)!;
-    assert.equal(f.answer, "Флориде");
-    assert.equal(`${f.before} ${f.answer}${f.after}`, "Я живу во Флориде с другом.");
+    const f = fillTask([{ ru: "Я живу у Флориді з другом.", en: "I live in Florida with a friend." }], seed)!;
+    assert.equal(f.answer, "Флориді");
+    assert.equal(`${f.before} ${f.answer}${f.after}`, "Я живу у Флориді з другом.");
     assert.equal(new Set(f.options).size, 3);
     assert.ok(f.options.includes(f.answer));
   }
-  const g = fillTask([{ ru: "Хорошо, спасибо! А у тебя?", en: "" }], 3)!;
-  assert.equal(g.answer, "спасибо");
-  assert.equal(`${g.before} ${g.answer}${g.after}`, "Хорошо, спасибо! А у тебя?");
+  const g = fillTask([{ ru: "Добре, дякую! А в тебе?", en: "" }], 3)!;
+  assert.equal(g.answer, "дякую");
+  assert.equal(`${g.before} ${g.answer}${g.after}`, "Добре, дякую! А в тебе?");
 });
 
 t("fill and build: every scenario's first question has something to practise", () => {

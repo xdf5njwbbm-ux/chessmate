@@ -15,7 +15,7 @@ export const PRACTICES: { v: Practice; label: string; about: string }[] = [
   { v: "fill", label: "Fill the gap", about: "Choose the missing word." },
   { v: "listen", label: "Listen and answer", about: "Hear the question with the text hidden, then pick your reply." },
   { v: "say", label: "Say it out loud", about: "Answer with your voice." },
-  { v: "type", label: "Type your answer", about: "Write your own answer in Russian." },
+  { v: "type", label: "Type your answer", about: "Write your own answer in Ukrainian." },
 ];
 
 /** The order questions rotate through, so no two in a row are answered the same way. */
@@ -39,7 +39,7 @@ function shuffle<X>(a: X[], r: () => number): X[] {
   return out;
 }
 
-/** Same words in the same order, ignoring case, ё/е, stress marks and punctuation. */
+/** Same words in the same order, ignoring case, apostrophes, stress marks and punctuation. */
 export const sameWords = (a: string, b: string) => tokens(a).join(" ") === tokens(b).join(" ");
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean);
@@ -188,7 +188,7 @@ export type FillTask = { target: T; before: string; after: string; answer: strin
 /** Word pool for wrong options: every plain word in the example answers. */
 let WORDS: string[] | null = null;
 function wordPool() {
-  WORDS ??= [...new Set(allBeats().flatMap(({ beat }) => beat.models.flatMap((m) => words(m.ru))).map((w) => w.replace(/^[^\p{L}]+|[^\p{L}-]+$/gu, "")).filter((w) => /^[а-яё-]{3,}$/.test(w)))];
+  WORDS ??= [...new Set(allBeats().flatMap(({ beat }) => beat.models.flatMap((m) => words(m.ru))).map((w) => w.replace(/^[^\p{L}]+|[^\p{L}-]+$/gu, "")).filter((w) => /^[а-яєіїґ'-]{3,}$/.test(w)))];
   return WORDS;
 }
 

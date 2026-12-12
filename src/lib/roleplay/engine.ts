@@ -12,12 +12,12 @@ import { LEVELS, lvlRank } from "./types.ts";
 
 export type Mode = "normal" | "roleplay" | "quick" | "challenge" | "native" | "beginner";
 export const MODES: { v: Mode; label: string; ru: string; about: string }[] = [
-  { v: "normal", label: "Conversation", ru: "Разговор", about: "Talk naturally while you play. Mention something and they'll ask more about it." },
-  { v: "roleplay", label: "Role-play", ru: "Ролевая игра", about: "Practise a real situation: a first date, a restaurant, a furniture store, your job…" },
-  { v: "quick", label: "Quick answers", ru: "Быстрые ответы", about: "Short, spontaneous questions. Answer fast — speed counts." },
-  { v: "challenge", label: "Challenge", ru: "Вызов", about: "Keep the conversation going for 10 exchanges — no English, no hints." },
-  { v: "native", label: "Native speaker", ru: "Как носитель", about: "Natural speed, slang and everyday expressions. English only when you tap." },
-  { v: "beginner", label: "Beginner", ru: "Для начинающих", about: "Slow Russian, simple words, English always shown, answers you can tap." },
+  { v: "normal", label: "Conversation", ru: "Розмова", about: "Talk naturally while you play. Mention something and they'll ask more about it." },
+  { v: "roleplay", label: "Role-play", ru: "Рольова гра", about: "Practise a real situation: a first date, a restaurant, a furniture store, your job…" },
+  { v: "quick", label: "Quick answers", ru: "Швидкі відповіді", about: "Short, spontaneous questions. Answer fast — speed counts." },
+  { v: "challenge", label: "Challenge", ru: "Виклик", about: "Keep the conversation going for 10 exchanges — no English, no hints." },
+  { v: "native", label: "Native speaker", ru: "Як носій мови", about: "Natural speed, slang and everyday expressions. English only when you tap." },
+  { v: "beginner", label: "Beginner", ru: "Для початківців", about: "Slow Ukrainian, simple words, English always shown, answers you can tap." },
 ];
 
 export type Line = { ru: string; en: string; kind: "ask" | "say" | "remark" | "end" | "note"; words?: { ru: string; en: string }[]; tip?: string };
@@ -133,9 +133,9 @@ export function hints(st: State, mem: Memory, myName?: string | null): (T & { wh
 // ---------------------------------------------------------------- start
 
 const HELLO_BACK: T[] = [
-  { ru: "О, привет снова[, name]! {{Рад|Рада}} тебя видеть. Как дела?", en: "Oh, hi again! Glad to see you. How are you?" },
-  { ru: "Привет[, name]! Давно не виделись. Как ты?", en: "Hi! Long time no see. How are you?" },
-  { ru: "Привет-привет[, name]! Ну, как жизнь?", en: "Hi there! So, how's life?" },
+  { ru: "О, знову привіт[, name]! {{Радий|Рада}} тебе бачити. Як справи?", en: "Oh, hi again! Glad to see you. How are you?" },
+  { ru: "Привіт[, name]! Давно не бачилися. Як ти?", en: "Hi! Long time no see. How are you?" },
+  { ru: "Привіт-привіт[, name]! Ну, як життя?", en: "Hi there! So, how's life?" },
 ];
 
 export function newState(o: { mode: Mode; scenario?: string | null; partner?: string; forms: "m" | "f"; level: Lvl }): State {
@@ -185,15 +185,15 @@ function ask(b: Beat, st: State, mem: Memory, myName?: string | null): Line {
 
 const NUDGE: Beat = {
   id: "nudge", ask: true,
-  ai: { ru: "Слушай, а ты меня ни о чём не спрашиваешь! Спроси меня что-нибудь.", en: "Hey, you're not asking me anything! Ask me something." },
-  easy: { ru: "Спроси меня что-нибудь! (Ask me something: «А ты как?»)", en: "Ask me something!" },
+  ai: { ru: "Слухай, а ти мене ні про що не питаєш! Запитай мене щось.", en: "Hey, you're not asking me anything! Ask me something." },
+  easy: { ru: "Запитай мене щось! (Ask me something: «А ти як?»)", en: "Ask me something!" },
   models: [
-    { ru: "А ты как?", en: "And how are you?" },
-    { ru: "А что ты любишь делать?", en: "And what do you like to do?" },
-    { ru: "А как прошёл твой день?", en: "And how was your day?" },
+    { ru: "А ти як?", en: "And how are you?" },
+    { ru: "А що ти любиш робити?", en: "And what do you like to do?" },
+    { ru: "А як минув твій день?", en: "And how was your day?" },
   ],
-  reactions: [{ when: ["q"], say: { ru: "Вот, другое дело!", en: "There we go!" } }, { when: "else", say: { ru: "Ну ладно, тогда я спрошу.", en: "OK, then I'll ask." } }],
-  words: [], tip: "Ask back: «А ты?», «А у тебя?», «А ты что любишь?» — a conversation goes both ways.",
+  reactions: [{ when: ["q"], say: { ru: "Ось, інша справа!", en: "There we go!" } }, { when: "else", say: { ru: "Ну гаразд, тоді я запитаю.", en: "OK, then I'll ask." } }],
+  words: [], tip: "Ask back: «А ти?», «А в тебе?», «А ти що любиш?» — a conversation goes both ways.",
 };
 
 const FOLLOW: Record<string, number> = { day: 0.85, hobbies: 0.6, work: 0.5, family: 0.5, weekend: 0.4, travel: 0.4, movies: 0.35, goals: 0.3, feelings: 0.2, meet: 0.35, crush: 0.3, date: 0.3 };
@@ -318,18 +318,18 @@ export function nextScenario(id: string | null, mem: Memory) {
 // ---------------------------------------------------------------- reacting
 
 const GENERIC: Record<string, T[]> = {
-  good: [{ ru: "Отлично!", en: "Great!" }, { ru: "Здорово!", en: "Wonderful!" }, { ru: "Как хорошо!", en: "How good!" }],
-  bad: [{ ru: "Ой, сочувствую.", en: "Oh, I'm sorry." }, { ru: "Эх, бывает.", en: "Ah, it happens." }, { ru: "Держись!", en: "Hang in there!" }],
-  ok: [{ ru: "Понятно.", en: "I see." }, { ru: "Ну, нормально — это тоже хорошо.", en: "Well, fine is good too." }],
-  yes: [{ ru: "Здорово!", en: "Great!" }, { ru: "Класс!", en: "Cool!" }],
-  no: [{ ru: "Понятно.", en: "I see." }, { ru: "Ничего страшного.", en: "No big deal." }],
-  dontknow: [{ ru: "Ничего, бывает.", en: "That's OK, it happens." }, { ru: "Ну, подумай ещё!", en: "Well, have another think!" }],
-  else: [{ ru: "Понятно!", en: "I see!" }, { ru: "Интересно!", en: "Interesting!" }, { ru: "Ясно!", en: "Got it!" }, { ru: "Ага!", en: "Aha!" }],
+  good: [{ ru: "Чудово!", en: "Great!" }, { ru: "Класно!", en: "Wonderful!" }, { ru: "Як добре!", en: "How good!" }],
+  bad: [{ ru: "Ой, співчуваю.", en: "Oh, I'm sorry." }, { ru: "Ех, буває.", en: "Ah, it happens." }, { ru: "Тримайся!", en: "Hang in there!" }],
+  ok: [{ ru: "Зрозуміло.", en: "I see." }, { ru: "Ну, нормально — це теж добре.", en: "Well, fine is good too." }],
+  yes: [{ ru: "Чудово!", en: "Great!" }, { ru: "Клас!", en: "Cool!" }],
+  no: [{ ru: "Зрозуміло.", en: "I see." }, { ru: "Нічого страшного.", en: "No big deal." }],
+  dontknow: [{ ru: "Нічого, буває.", en: "That's OK, it happens." }, { ru: "Ну, подумай ще!", en: "Well, have another think!" }],
+  else: [{ ru: "Зрозуміло!", en: "I see!" }, { ru: "Цікаво!", en: "Interesting!" }, { ru: "Ясно!", en: "Got it!" }, { ru: "Ага!", en: "Aha!" }],
 };
-const NATIVE: T[] = [{ ru: "Круто!", en: "Cool!" }, { ru: "Да ладно!", en: "No way!" }, { ru: "Класс!", en: "Nice!" }, { ru: "Ну ты даёшь!", en: "You're something else!" }, { ru: "Офигеть!", en: "Wow!" }];
+const NATIVE: T[] = [{ ru: "Круто!", en: "Cool!" }, { ru: "Та ну!", en: "No way!" }, { ru: "Клас!", en: "Nice!" }, { ru: "Ну ти даєш!", en: "You're something else!" }, { ru: "Офігеть!", en: "Wow!" }];
 const RU_PLEASE: T[] = [
-  { ru: "По-русски, пожалуйста!", en: "In Russian, please!" },
-  { ru: "Ой, а можно по-русски?", en: "Oh, can you say that in Russian?" },
+  { ru: "Українською, будь ласка!", en: "In Ukrainian, please!" },
+  { ru: "Ой, а можна українською?", en: "Oh, can you say that in Ukrainian?" },
 ];
 
 function matches(c: Cond, m: Meaning): boolean {
@@ -364,12 +364,12 @@ export function respond(st0: State, mem: Memory, text: string, o: Opts = {}): { 
   const turn: Turn = { said: m.text, translit: m.translit, english: m.english, fixes: [], corrected: m.text, natural: null, perfect: false, score: 0, understood: false, notes: [], reaction: [], next: [], events: [] };
   if (st.mode === "quick" && st.curAt) turn.ms = Math.max(0, now - st.curAt);
 
-  // ---- English: ask again, in Russian
+  // ---- English: ask again, in Ukrainian
   if (m.english) {
     turn.reaction.push({ ...pick(RU_PLEASE, r), kind: "say" });
     if (b) {
       const best = b.models[0];
-      if (best) turn.natural = { ...render(best, st, mem, o.myName), why: "Here's one way to say it in Russian." };
+      if (best) turn.natural = { ...render(best, st, mem, o.myName), why: "Here's one way to say it in Ukrainian." };
     }
     mem.stats.english++;
     if (st.mode === "challenge" && st.streak > 0) {
@@ -409,7 +409,7 @@ export function respond(st0: State, mem: Memory, text: string, o: Opts = {}): { 
     if (alt.s >= 0.85 && !real.length) turn.perfect = true;
     else {
       let why = alt.x.why ?? "";
-      if (am.askback && !m.askback && !b?.ask) why = "It asks back — «А у тебя?» / «А ты?» keeps the conversation going. Russians expect it.";
+      if (am.askback && !m.askback && !b?.ask) why = "It asks back — «А в тебе?» / «А ти?» keeps the conversation going. Ukrainians expect it.";
       else if (m.words.length <= 2 && tokens(alt.x.ru).length > 3) why = why || "A full sentence sounds friendlier than one or two words.";
       turn.natural = { ru: alt.x.ru, en: alt.x.en, why: why || "This is how a native speaker would typically put it." };
     }
@@ -447,7 +447,7 @@ export function respond(st0: State, mem: Memory, text: string, o: Opts = {}): { 
   st.sinceQuestion = m.q ? 0 : st.sinceQuestion + 1;
   if (b?.topic) st.topicRuns[b.topic] = (st.topicRuns[b.topic] ?? 0) + 1;
   if (b?.id.startsWith("cb.")) st.sinceCallback = 0;
-  if (m.askback) turn.notes.push("You asked back — that's exactly what Russians do.");
+  if (m.askback) turn.notes.push("You asked back — that's exactly what Ukrainians do.");
   else if (m.q && !b?.ask) turn.notes.push("Nice — you asked a question too.");
 
   // ---- adaptive level
@@ -554,22 +554,22 @@ export function respond(st0: State, mem: Memory, text: string, o: Opts = {}): { 
 type Who = "me" | "opp";
 const RIVAL: Record<string, Partial<Record<Who, T[]>>> = {
   check: {
-    opp: [{ ru: "Шах! Осторожно.", en: "Check! Careful." }, { ru: "А вот и шах!", en: "And here's check!" }],
-    me: [{ ru: "Ой, шах! Дай подумать…", en: "Oh, check! Let me think…" }, { ru: "Шах? Ну ты даёшь!", en: "Check? You're something else!" }],
+    opp: [{ ru: "Шах! Обережно.", en: "Check! Careful." }, { ru: "А ось і шах!", en: "And here's check!" }],
+    me: [{ ru: "Ой, шах! Дай подумати…", en: "Oh, check! Let me think…" }, { ru: "Шах? Ну ти даєш!", en: "Check? You're something else!" }],
   },
   capture: {
-    opp: [{ ru: "Спасибо за подарок!", en: "Thanks for the gift!" }, { ru: "Извини, это моё!", en: "Sorry, that's mine!" }],
-    me: [{ ru: "Эй! Это была моя фигура!", en: "Hey! That was my piece!" }, { ru: "Ох… Хороший ход.", en: "Oh… Good move." }],
+    opp: [{ ru: "Дякую за подарунок!", en: "Thanks for the gift!" }, { ru: "Вибач, це моє!", en: "Sorry, that's mine!" }],
+    me: [{ ru: "Гей! Це була моя фігура!", en: "Hey! That was my piece!" }, { ru: "Ох… Гарний хід.", en: "Oh… Good move." }],
   },
-  castle: { me: [{ ru: "Рокировка — правильно, король в безопасности.", en: "Castling — right, the king is safe." }], opp: [{ ru: "Спрячу-ка я короля.", en: "I think I'll hide my king." }] },
-  promotion: { opp: [{ ru: "Новый ферзь! Ха!", en: "A new queen! Ha!" }], me: [{ ru: "Ого, новый ферзь! Это нечестно!", en: "Whoa, a new queen! That's not fair!" }] },
-  threat: { opp: [{ ru: "Видишь угрозу?", en: "Do you see the threat?" }] },
+  castle: { me: [{ ru: "Рокіровка — правильно, король у безпеці.", en: "Castling — right, the king is safe." }], opp: [{ ru: "Сховаю-но я короля.", en: "I think I'll hide my king." }] },
+  promotion: { opp: [{ ru: "Новий ферзь! Ха!", en: "A new queen! Ha!" }], me: [{ ru: "Ого, новий ферзь! Це нечесно!", en: "Whoa, a new queen! That's not fair!" }] },
+  threat: { opp: [{ ru: "Бачиш загрозу?", en: "Do you see the threat?" }] },
 };
 const BUDDY: Record<string, Partial<Record<Who, T[]>>> = {
-  check: { opp: [{ ru: "Ой, тебе шах!", en: "Oh, you're in check!" }], me: [{ ru: "Шах! Отлично!", en: "Check! Excellent!" }] },
-  capture: { opp: [{ ru: "Ай, ты потерял{|а} фигуру.", en: "Ouch, you lost a piece." }], me: [{ ru: "Отличный размен!", en: "Great trade!" }, { ru: "Хороший улов!", en: "Nice catch!" }] },
-  castle: { me: [{ ru: "Рокировка — молодец!", en: "Castling — well done!" }] },
-  promotion: { me: [{ ru: "Новый ферзь! Красиво!", en: "A new queen! Beautiful!" }], opp: [{ ru: "Ой, у соперника новый ферзь…", en: "Uh-oh, your opponent has a new queen…" }] },
+  check: { opp: [{ ru: "Ой, тобі шах!", en: "Oh, you're in check!" }], me: [{ ru: "Шах! Чудово!", en: "Check! Excellent!" }] },
+  capture: { opp: [{ ru: "Ай, ти втрати{в|ла} фігуру.", en: "Ouch, you lost a piece." }], me: [{ ru: "Чудовий розмін!", en: "Great trade!" }, { ru: "Гарний улов!", en: "Nice catch!" }] },
+  castle: { me: [{ ru: "Рокіровка — молодець!", en: "Castling — well done!" }] },
+  promotion: { me: [{ ru: "Новий ферзь! Красиво!", en: "A new queen! Beautiful!" }], opp: [{ ru: "Ой, у суперника новий ферзь…", en: "Uh-oh, your opponent has a new queen…" }] },
 };
 
 /** Now and then, the partner reacts to what happened on the board (no answer needed). */

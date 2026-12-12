@@ -1,7 +1,7 @@
 {
-  "name": "Russian Chess Academy",
+  "name": "Ukrainian Chess Academy",
   "short_name": "Chess Academy",
-  "description": "Learn Russian. Think in Russian. Play chess.",
+  "description": "Learn Ukrainian. Think in Ukrainian. Play chess.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

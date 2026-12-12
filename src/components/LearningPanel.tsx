@@ -3,13 +3,13 @@ import { BookOpen, Check, ChevronDown, ChevronUp, GraduationCap, Lightbulb, X } 
 import type { MoveCard, Phrase } from "../lib/movePhrases";
 import type { Intensity, Line } from "../lib/types";
 import { api } from "../lib/api";
-import { bare, plain } from "../lib/russian";
+import { bare, plain } from "../lib/ukrainian";
 import { INTENSITY } from "../lib/constants";
 import { pref, setPref } from "../lib/format";
 import { useEntitlements, useSession } from "../state/session";
 import { useLive } from "../state/live";
 import { useToast } from "../state/toast";
-import { RussianLine, stressMapFrom } from "./RussianText";
+import { UkrainianLine, stressMapFrom } from "./UkrainianText";
 import { AudioButtons } from "./Audio";
 import { Segmented } from "./ui";
 import { MoveQuestionCard, useMoveQuestions } from "./MoveQuestion";
@@ -62,7 +62,7 @@ const WHO = { me: "You", ai: "Stockfish", opponent: "Opponent" } as const;
 type FocusWord = { id: string; ru: string; stressed: string; en: string };
 
 /**
- * The compact panel next to the board: one short Russian lesson per move,
+ * The compact panel next to the board: one short Ukrainian lesson per move,
  * at the learner's level and chosen intensity.
  */
 export function LearningPanel({ cards, focus, onIntensity }: { cards: { ply: number; card: MoveCard }[]; focus?: FocusWord[]; onIntensity?: (i: Intensity) => void }) {
@@ -83,10 +83,10 @@ export function LearningPanel({ cards, focus, onIntensity }: { cards: { ply: num
   };
 
   return (
-    <section className="card overflow-hidden" aria-label="Russian for this move">
+    <section className="card overflow-hidden" aria-label="Ukrainian for this move">
       <div className="flex items-center gap-2 border-b border-white/[0.06] px-4 py-2.5">
         <GraduationCap className="size-[18px] text-accent" />
-        <div className="flex-1 text-sm font-semibold">Russian for every move</div>
+        <div className="flex-1 text-sm font-semibold">Ukrainian for every move</div>
         {open && (
           <Segmented
             size="sm"
@@ -111,7 +111,7 @@ export function LearningPanel({ cards, focus, onIntensity }: { cards: { ply: num
           <BetweenMovesSwitch mode={between.mode} onChange={between.setMode} />
           {between.node && <div className="mb-4">{between.node}</div>}
           {!latest ? (
-            <div className="text-sm text-mist">Make a move. Each move gives you a short Russian phrase about what just happened on the board, pitched at your level ({profile?.ru_level}).</div>
+            <div className="text-sm text-mist">Make a move. Each move gives you a short Ukrainian phrase about what just happened on the board, pitched at your level ({profile?.ru_level}).</div>
           ) : (
           <>
           <CardView key={latest.ply} ply={latest.ply} card={latest.card} intensity={intensity} focus={focus} />
@@ -216,7 +216,7 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
             style={{ marginTop: top, maxHeight: `calc(100dvh - ${top + 12}px)` }}
             className="mx-auto flex max-w-[560px] animate-pop flex-col overflow-hidden rounded-2xl border border-white/10 bg-ink-900 shadow-[0_24px_64px_-12px_rgba(0,0,0,0.9)]"
             role="dialog"
-            aria-label="Russian for this move"
+            aria-label="Ukrainian for this move"
           >
             <div className="flex shrink-0 items-center gap-2 border-b border-white/[0.06] py-1 pl-3 pr-1.5">
               <GraduationCap className="size-[18px] shrink-0 text-accent" />
@@ -237,7 +237,7 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
               {lesson && between.mode === "talk" ? (
                 <div className="mt-4 border-t border-white/[0.06] pt-2">
                   <button className="flex items-center gap-1 text-xs font-semibold text-mist hover:text-fog" onClick={() => setMore(!more)}>
-                    {more ? <ChevronUp className="size-3.5" /> : <ChevronDown className="size-3.5" />} These moves in Russian
+                    {more ? <ChevronUp className="size-3.5" /> : <ChevronDown className="size-3.5" />} These moves in Ukrainian
                   </button>
                   {more && (
                     <div className="mt-2 grid gap-1.5">
@@ -249,7 +249,7 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
                 </div>
               ) : lesson ? (
                 <div className="mt-4">
-                  <div className="mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-mist">These moves in Russian</div>
+                  <div className="mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-mist">These moves in Ukrainian</div>
                   <div className="grid gap-1.5">
                     {prev && prev.card.speaker === "me" && <MiniLine label="You" phrase={prev.card.phrase} showEn={standard} />}
                     <MiniLine label={WHO[latest.card.speaker]} phrase={latest.card.phrase} showEn={standard} />
@@ -284,7 +284,7 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
               )}
             </button>
             <AudioButtons text={talkLine?.ru ?? latest.card.phrase.ru} compact />
-            <button className="grid size-9 shrink-0 place-items-center rounded-lg text-mist hover:bg-white/5" onClick={() => setOpen(true)} aria-label="Show the Russian for this move">
+            <button className="grid size-9 shrink-0 place-items-center rounded-lg text-mist hover:bg-white/5" onClick={() => setOpen(true)} aria-label="Show the Ukrainian for this move">
               <ChevronUp className="size-5" />
             </button>
             {!auto && (
@@ -319,7 +319,7 @@ function CardView({ ply, card, intensity, focus }: { ply: number; card: MoveCard
         </div>
       )}
 
-      <RussianLine key={card.phrase.ru} line={toLine(card.phrase)} stress={stress} showEn={standard} size="lg" saveSource="game" practiceRef={`move:${card.key}`} />
+      <UkrainianLine key={card.phrase.ru} line={toLine(card.phrase)} stress={stress} showEn={standard} size="lg" saveSource="game" practiceRef={`move:${card.key}`} />
 
       {standard && card.vocab.length > 0 && (
         <div className="mt-4">

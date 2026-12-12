@@ -277,7 +277,7 @@ export default function ComputerGame() {
           <div ref={endCard} className="card mt-4 animate-rise scroll-mb-24 p-5 text-center">
             <div className={`font-display text-3xl font-semibold ${won ? "text-gold" : ""}`}>{draw ? "Draw" : won ? "You won!" : "Stockfish won"}</div>
             <div className="mt-1 text-sm text-mist">{TERMINATION[ended.termination] ?? ""} · practice game, no rating change{undos ? ` · ${undos} undo${undos > 1 ? "s" : ""}` : ""}</div>
-            {learner && <div className="ru mt-3 text-lg">{draw ? "Ничья! Хорошая партия." : won ? "Поздравляю! Ты выиграл" + (forms === "f" ? "а" : "") + "!" : "Ничего страшного — в следующий раз!"}</div>}
+            {learner && <div className="ru mt-3 text-lg">{draw ? "Нічия! Гарна партія." : won ? "Вітаю! Ти виграв" + (forms === "f" ? "ла" : "") + "!" : "Нічого страшного — наступного разу!"}</div>}
             <div className="mt-5 flex flex-wrap justify-center gap-2">
               <Button onClick={newGame}><RotateCcw className="size-4" /> Play again</Button>
               {learner && story.some((l) => l.who === "me") && <Button variant="secondary" onClick={() => setStoryOpen(true)}><Headphones className="size-4" /> Listen to the conversation</Button>}

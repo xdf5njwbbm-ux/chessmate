@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, Check, Footprints, Layers, ListChecks, MessagesSquare, Mic, Search, Square, Star, Timer, TimerOff, TriangleAlert, X } from "lucide-react";
 import { api } from "../lib/api";
 import { canRecognize, listen, type Listening } from "../lib/speech";
-import { normalizeRu, similarity } from "../lib/russian";
+import { normalizeRu, similarity } from "../lib/ukrainian";
 import { loadSave, writeSave } from "../lib/saved";
 import { ASK_BACK, CATEGORIES, PARTS, PASSERS, PHRASES, SITUATIONS, TONES, asksBack, forSpeaker, partOf, passOptions, reaction, roleOf, sayForm, type KdLevel, type KdPhrase, type PassStep, type Passer, type Situation, type Tone } from "../lib/kakDela";
 import { useSession } from "../state/session";
@@ -55,10 +55,10 @@ type Mode = null | { kind: "listen" | "cards" | "quiz" | "sim" | "walk"; deck: K
 const LEVELS: KdLevel[] = ["A1", "A2", "B1", "B2"];
 
 /**
- * "Как дела?" — 200 phrases in 20 categories: 100 real answers to "How are
+ * "Як справи?" — 200 phrases in 20 categories: 100 real answers to "How are
  * you?" and 100 quick lines for walking past someone (hi, how are you, what's
  * up, I'm great, I'm good, and you?, bye, gotta run). Each has audio (normal
- * and slow), its tone and who it's for, gender and ты/вы forms, favourites and
+ * and slow), its tone and who it's for, gender and ти/ви forms, favourites and
  * speaking practice — plus flashcards, quizzes, a conversation simulator and a
  * timed "walking by" drill.
  */
@@ -112,7 +112,7 @@ export default function KakDela() {
 
   return (
     <div>
-      <PageHeader back="/learn" title="How are you? · Как дела?" subtitle="200 phrases Russians really use: 100 answers to «Как дела?» and 100 quick lines for walking past someone — with audio, speaking practice, flashcards, quizzes and two simulators." />
+      <PageHeader back="/learn" title="How are you? · Як справи?" subtitle="200 phrases Ukrainians really use: 100 answers to «Як справи?» and 100 quick lines for walking past someone — with audio, speaking practice, flashcards, quizzes and two simulators." />
 
       <div className="card p-4">
         <div className="text-[11px] font-semibold uppercase tracking-wider text-mist">Then ask back — every time</div>
@@ -130,15 +130,15 @@ export default function KakDela() {
         <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-accent/15"><Footprints className="size-5 text-accent" /></span>
         <span className="min-w-0 flex-1">
           <span className="flex items-center gap-2 font-semibold">Walking by <span className="rounded-md bg-gold/15 px-1.5 py-0.5 text-[11px] font-bold text-gold">NEW</span></span>
-          <span className="mt-0.5 block text-sm text-mist">Someone passes and says «Привет! Как дела?» — answer, ask back and say bye before they're gone.</span>
+          <span className="mt-0.5 block text-sm text-mist">Someone passes and says «Привіт! Як справи?» — answer, ask back and say bye before they're gone.</span>
         </span>
         <ArrowRight className="size-5 shrink-0 text-mist" />
       </button>
 
       <div className="mt-2 grid grid-cols-2 gap-2 md:grid-cols-4">
-        <ModeTile Icon={MessagesSquare} title="Conversation" body="Someone asks «Как дела?» — you answer" onClick={() => setMode({ kind: "sim", deck: [] })} />
+        <ModeTile Icon={MessagesSquare} title="Conversation" body="Someone asks «Як справи?» — you answer" onClick={() => setMode({ kind: "sim", deck: [] })} />
         <ModeTile Icon={Mic} title="Listen & repeat" body="Hear it, say it, see which words were off" onClick={() => setMode({ kind: "listen", deck: shuffle(mine).slice(0, 15) })} disabled={!mine.length} />
-        <ModeTile Icon={Layers} title="Flashcards" body="See the English, remember the Russian" onClick={() => setMode({ kind: "cards", deck: shuffle(mine).slice(0, 20) })} disabled={!mine.length} />
+        <ModeTile Icon={Layers} title="Flashcards" body="See the English, remember the Ukrainian" onClick={() => setMode({ kind: "cards", deck: shuffle(mine).slice(0, 20) })} disabled={!mine.length} />
         <ModeTile Icon={ListChecks} title="Quiz" body="Multiple choice and fill in the blank" onClick={() => setMode({ kind: "quiz", deck: mine.length >= 4 ? mine : forSpeaker(PHRASES, forms) })} />
       </div>
       <p className="mt-2 text-xs text-mist">{filtered ? `Listen & repeat, flashcards and the quiz use the ${mine.length} phrase${mine.length === 1 ? "" : "s"} you've filtered.` : "Practice uses the phrases you'd say yourself — filter below to focus on some."}</p>
@@ -162,7 +162,7 @@ export default function KakDela() {
         <Segmented value={level} onChange={setLevel} options={[{ v: "all", l: "All" }, ...LEVELS.map((l) => ({ v: l, l }))]} />
         <div className="relative min-w-[180px] flex-1">
           <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-mist" />
-          <input className="field !py-2.5 pl-9" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search — устал, bye, а ты, busy…" />
+          <input className="field !py-2.5 pl-9" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search — втомився, bye, а ти, busy…" />
         </div>
       </div>
       <div className="no-scrollbar mt-3 flex gap-1.5 overflow-x-auto pb-1">
@@ -221,8 +221,8 @@ function WhoTags({ x }: { x: KdPhrase }) {
     <>
       {x.speaker && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog">{x.speaker === "m" ? "♂ said by a man" : "♀ said by a woman"}</span>}
       {x.toMan && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog">to a woman</span>}
-      {x.vy === true && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog" title="For anyone you call вы">вы · polite</span>}
-      {x.vy === false && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog" title="For anyone you call ты">ты · friends</span>}
+      {x.vy === true && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog" title="For anyone you call ви">ви · polite</span>}
+      {x.vy === false && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog" title="For anyone you call ти">ти · friends</span>}
       {x.addressee === "m" && <span className="rounded-md bg-white/[0.06] px-1.5 py-0.5 text-[11px] text-fog">to a man</span>}
     </>
   );
@@ -277,7 +277,7 @@ function Done({ title, body, onExit }: { title: string; body: string; onExit: ()
     <div className="mx-auto max-w-xl pt-6 text-center">
       <div className="font-display text-3xl font-semibold">{title}</div>
       <p className="mt-2 text-mist">{body}</p>
-      <Button className="mt-6" onClick={onExit}>Back to Как дела?</Button>
+      <Button className="mt-6" onClick={onExit}>Back to Як справи?</Button>
     </div>
   );
 }
@@ -294,7 +294,7 @@ function ListenRepeat({ deck, forms, onMark, onExit }: { deck: KdPhrase[]; forms
     const t = setTimeout(() => say(sayForm(x, forms)), 350);
     return () => clearTimeout(t);
   }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (!x) return <Done title={passed >= deck.length * 0.7 ? "Отлично!" : "Хорошая работа!"} body={`The recognizer understood ${passed} of ${deck.length}. Phrases that didn't come through are marked "work on this".`} onExit={onExit} />;
+  if (!x) return <Done title={passed >= deck.length * 0.7 ? "Чудово!" : "Гарна робота!"} body={`The recognizer understood ${passed} of ${deck.length}. Phrases that didn't come through are marked "work on this".`} onExit={onExit} />;
   const ru = sayForm(x, forms);
   return (
     <div className="mx-auto max-w-2xl">
@@ -346,9 +346,9 @@ function Flashcards({ deck, forms, onMark, onExit }: { deck: KdPhrase[]; forms: 
       <div key={`${x.n}:${again[x.n] ?? 0}`} className="card animate-rise p-6 text-center" data-flashcard={x.n}>
         <div className="flex flex-wrap items-center justify-center gap-1.5"><ToneTag tone={x.tone} /><WhoTags x={x} /></div>
         <div className="mt-4 text-2xl font-semibold leading-snug">{x.en}</div>
-        <div className="mt-1 text-sm text-mist">How do you say it in Russian? Say it out loud, then check.</div>
+        <div className="mt-1 text-sm text-mist">How do you say it in Ukrainian? Say it out loud, then check.</div>
         {!flipped ? (
-          <Button className="mt-6" onClick={() => setFlipped(true)}>Show the Russian</Button>
+          <Button className="mt-6" onClick={() => setFlipped(true)}>Show the Ukrainian</Button>
         ) : (
           <div className="mt-6 border-t border-white/[0.06] pt-5">
             <div className="ru text-2xl leading-snug">{ru}</div>
@@ -385,7 +385,7 @@ function buildQuiz(deck: KdPhrase[], forms: "m" | "f"): QuizQ[] {
     const ru = sayForm(x, forms);
     if (kind === "en-ru") {
       const same = all.filter((y) => y.cat === x.cat && y.n !== x.n).map((y) => sayForm(y, forms));
-      out.push({ kind, x, prompt: "Choose the Russian", show: x.en, options: pick([ru, ...distinct(ru, same.length >= 3 ? same : all.map((y) => y.ru))], 4), answer: ru, ruOptions: true });
+      out.push({ kind, x, prompt: "Choose the Ukrainian", show: x.en, options: pick([ru, ...distinct(ru, same.length >= 3 ? same : all.map((y) => y.ru))], 4), answer: ru, ruOptions: true });
     } else if (kind === "ru-en") {
       out.push({ kind, x, prompt: "Listen. What does it mean?", audio: ru, options: pick([x.en, ...distinct(x.en, all.map((y) => y.en))], 4), answer: x.en, ruOptions: false });
     } else if (kind === "blank") {
@@ -414,7 +414,7 @@ function buildQuiz(deck: KdPhrase[], forms: "m" | "f"): QuizQ[] {
       const bad = answers.filter((y) => (boss ? y.tone === "romantic" || y.tone === "funny" || y.tone === "casual" : y.tone === "formal" || y.tone === "funny"));
       const right = good[Math.floor(Math.random() * good.length)];
       const opts = [sayForm(right, forms), ...pick(bad, 3).map((y) => sayForm(y, forms))];
-      out.push({ kind, x: right, prompt: boss ? "Your boss asks «Как ваши дела?» Which answer fits?" : "Your girlfriend asks «Как ты?» Which answer is romantic?", options: pick(opts, 4), answer: sayForm(right, forms), ruOptions: true });
+      out.push({ kind, x: right, prompt: boss ? "Your boss asks «Як ваші справи?» Which answer fits?" : "Your girlfriend asks «Як ти?» Which answer is romantic?", options: pick(opts, 4), answer: sayForm(right, forms), ruOptions: true });
     }
   }
   return out;
@@ -433,7 +433,7 @@ function Quiz({ deck, forms, onMark, onExit }: { deck: KdPhrase[]; forms: "m" | 
       return () => clearTimeout(t);
     }
   }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (!q) return <Done title={`${right}/${qs.length}`} body={right === qs.length ? "Perfect score — отлично!" : "The phrases you missed are marked \"work on this\"."} onExit={onExit} />;
+  if (!q) return <Done title={`${right}/${qs.length}`} body={right === qs.length ? "Perfect score — чудово!" : "The phrases you missed are marked \"work on this\"."} onExit={onExit} />;
   const ok = picked === q.answer;
   const choose = (o: string) => {
     if (picked) return;
@@ -459,7 +459,7 @@ function Quiz({ deck, forms, onMark, onExit }: { deck: KdPhrase[]; forms: "m" | 
         </div>
         {picked && (
           <div className={`mt-4 rounded-xl px-4 py-3 ${ok ? "bg-accent/10" : "bg-danger/10"}`}>
-            <div className={`text-sm font-semibold ${ok ? "text-accent-soft" : "text-[#ffb3b3]"}`}>{ok ? "Верно!" : "Not quite."}</div>
+            <div className={`text-sm font-semibold ${ok ? "text-accent-soft" : "text-[#ffb3b3]"}`}>{ok ? "Правильно!" : "Not quite."}</div>
             <div className="mt-1 flex items-start gap-2">
               <div className="min-w-0 flex-1"><span className="ru text-lg">{full}</span> <span className="text-sm text-mist">— {q.x.en}</span></div>
               <AudioButtons text={full} compact />
@@ -522,7 +522,7 @@ function Simulator({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
     return () => clearTimeout(t);
   }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (!s) return <Done title="Отлично поговорили!" body={`${score} of ${order.length} answers fit the person and the moment.`} onExit={onExit} />;
+  if (!s) return <Done title="Чудово поговорили!" body={`${score} of ${order.length} answers fit the person and the moment.`} onExit={onExit} />;
 
   const choose = (x: KdPhrase) => {
     const fit = s.good.includes(x.tone);
@@ -554,12 +554,12 @@ function Simulator({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
   const fit = mine ? s.good.includes(mine.tone) : false;
   const best = mine && fit && s.best?.includes(mine.cat);
   const r = mine ? reaction(mine.cat, s, forms) : null;
-  const rightBack = s.vy ? "А у вас?" : "А у тебя?";
+  const rightBack = s.vy ? "А у вас?" : "А в тебе?";
 
   return (
     <div className="mx-auto max-w-2xl">
       <Header title="Conversation" i={i} n={order.length} onExit={onExit} />
-      <div className="text-sm text-mist">{s.who}{s.vy ? " — you call them вы" : ""}</div>
+      <div className="text-sm text-mist">{s.who}{s.vy ? " — you call them ви" : ""}</div>
       <div className="mt-2 max-w-[90%] rounded-2xl bg-white/[0.05] px-4 py-3" data-sim={s.id}>
         <div className="text-[11px] text-mist ru">{s.whoRu}</div>
         <div className="flex items-start gap-2"><div className="ru flex-1 text-xl">{s.q}</div><AudioButtons text={s.q} compact /></div>
@@ -607,7 +607,7 @@ function Simulator({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
         <div className="mt-5">
           <div className="text-sm font-semibold">Now ask back:</div>
           <div className="mt-2 grid grid-cols-2 gap-2">
-            {["А у тебя?", "А у вас?"].map((a) => (
+            {["А в тебе?", "А у вас?"].map((a) => (
               <button key={a} onClick={() => { setBack(a); setStage("back"); say(a === rightBack ? s.back.ru : a); }} className="ru rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3 text-lg hover:border-white/20">{a}</button>
             ))}
           </div>
@@ -619,8 +619,8 @@ function Simulator({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
           <div className="ml-auto mt-3 max-w-[85%] rounded-2xl bg-accent/15 px-4 py-3"><div className="ru text-lg">{back}</div></div>
           <div className={`mt-2 rounded-xl px-4 py-3 text-sm ${back === rightBack ? "bg-accent/10 text-accent-soft" : "bg-gold/10 text-gold"}`}>
             {back === rightBack
-              ? <><b>Right.</b> <span className="text-fog">{s.vy ? "You call them вы, so: А у вас?" : "You're on ты terms, so: А у тебя?"}</span></>
-              : <><b>{s.vy ? "Use вы here." : "Use ты here."}</b> <span className="text-fog">{s.vy ? `${s.whoRu} is someone you call вы — say «А у вас?».` : `With ${s.whoRu} you're on ты terms — «А у вас?» sounds oddly formal.`}</span></>}
+              ? <><b>Right.</b> <span className="text-fog">{s.vy ? "You call them ви, so: А у вас?" : "You're on ти terms, so: А в тебе?"}</span></>
+              : <><b>{s.vy ? "Use ви here." : "Use ти here."}</b> <span className="text-fog">{s.vy ? `${s.whoRu} is someone you call ви — say «А у вас?».` : `With ${s.whoRu} you're on ти terms — «А у вас?» sounds oddly formal.`}</span></>}
           </div>
           {back === rightBack && (
             <div className="mt-3 max-w-[90%] rounded-2xl bg-white/[0.05] px-4 py-3">
@@ -718,7 +718,7 @@ function WalkingBy({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
   if (!who) {
     return (
       <Done
-        title={score.right === score.total ? "Как по маслу!" : "Хорошо прошлись!"}
+        title={score.right === score.total ? "Як по маслу!" : "Гарно пройшлися!"}
         body={`${score.right} of ${score.total} replies fit the person and the moment — and you asked back ${score.askedBack} time${score.askedBack === 1 ? "" : "s"}. Lines you missed are marked "work on this".`}
         onExit={onExit}
       />
@@ -730,7 +730,7 @@ function WalkingBy({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
     rec?.stop();
     setPicked(o);
     // when you're late and say so nicely, they let you go
-    const close = step === "late" && !o.why ? (who.vy ? { ru: "Конечно, бегите!", en: "Of course — go!" } : { ru: "Ладно, беги!", en: "OK, go!" }) : null;
+    const close = step === "late" && !o.why ? (who.vy ? { ru: "Звісно, біжіть!", en: "Of course — go!" } : { ru: "Гаразд, біжи!", en: "OK, go!" }) : null;
     setChat((c) => [...c, { me: true, ru: o.x.ru, en: o.x.en }, ...(close ? [{ me: false, ...close }] : [])]);
     if (close) setTimeout(() => say(close.ru), 700);
     onMark(o.x.n, !o.why);
@@ -741,7 +741,7 @@ function WalkingBy({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
   const advance = () => {
     // their next line: their answer if you asked back, a quick reaction if you just answered, then bye — or a chat you've no time for
     const fit = picked && !picked.why;
-    const lead = fit && asksBack(picked.x) ? who.back : fit ? (who.vy ? { ru: "Вот и хорошо!", en: "That's good!" } : { ru: "Ну и хорошо!", en: "Good!" }) : null;
+    const lead = fit && asksBack(picked.x) ? who.back : fit ? (who.vy ? { ru: "От і добре!", en: "That's good!" } : { ru: "Ну й добре!", en: "Good!" }) : null;
     const next = then === "bye" ? who.bye : who.chat;
     startStep(then, who, lead ? { ru: `${lead.ru} ${next.ru}`, en: `${lead.en} ${next.en}` } : next, chat);
   };
@@ -770,7 +770,7 @@ function WalkingBy({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
   };
 
   const fitOpt = opts.find((o) => !o.why);
-  const askBack = who.vy ? "«а у вас?»" : "«а ты?»";
+  const askBack = who.vy ? "«а у вас?»" : "«а ти?»";
   const verdict = picked
     ? !picked.why
       ? step === "reply"
@@ -783,7 +783,7 @@ function WalkingBy({ forms, level, onMark, onExit }: { forms: "m" | "f"; level: 
     <div className="mx-auto max-w-2xl">
       <Header title="Walking by" i={i} n={people.length} onExit={onExit} />
       <div className="flex items-center gap-2">
-        <div className="min-w-0 flex-1 text-sm text-mist">{who.who}{who.vy ? " — you call them вы" : " — you're on ты terms"}</div>
+        <div className="min-w-0 flex-1 text-sm text-mist">{who.who}{who.vy ? " — you call them ви" : " — you're on ти terms"}</div>
         <button className="flex shrink-0 items-center gap-1 rounded-lg px-2 py-1 text-xs text-mist hover:bg-white/5" onClick={() => { setTimerOn(!timerOn); if (!timerOn) setDeadline(Date.now() + secs * 1000); }} aria-pressed={timerOn}>
           {timerOn ? <Timer className="size-4" /> : <TimerOff className="size-4" />} {timerOn ? `${secs}s timer` : "No timer"}
         </button>

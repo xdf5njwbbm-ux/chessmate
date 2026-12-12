@@ -40,7 +40,7 @@ export default function StoryReplay({ lines, onClose }: { lines: StoryLine[]; on
             const c = charOf({ partner: l.partner, scenario: l.scenario } as State);
             return { id: l.id, who: "partner", name: c.name.ru, ru: l.ru, en: l.en, voice: c.g === "f" ? "female" : "male" };
           }
-          // an answer in English is always read in its Russian version
+          // an answer in English is always read in its Ukrainian version
           const ru = l.english ? l.fixed ?? "" : corrected && l.fixed ? l.fixed : l.said;
           return { id: l.id, who: "me", name: me, ru, wrote: ru !== l.said ? l.said : undefined, voice: myVoice };
         })

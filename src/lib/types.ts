@@ -9,7 +9,7 @@ export type Profile = {
   id: string;
   username: string;
   display_name: string;
-  /** false = a chess-only account: no Russian anywhere. Missing (older rows) counts as true. */
+  /** false = a chess-only account: no Ukrainian anywhere. Missing (older rows) counts as true. */
   learn_russian?: boolean;
   ru_level: Level;
   ru_forms: Forms;

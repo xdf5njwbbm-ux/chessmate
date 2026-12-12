@@ -1,4 +1,4 @@
-// Russian Chess Academy — `tutor` edge function: the AI conversation partner.
+// Ukrainian Chess Academy — `tutor` edge function: the AI conversation partner.
 // Uses the Claude API (ANTHROPIC_API_KEY secret; TUTOR_MODEL optional).
 // Without a key, the app runs the same scenarios as guided conversations.
 import { admin, caller, CORS, entitlements, env, json } from "../_shared/http.ts";
@@ -9,8 +9,8 @@ const API = () => env("ANTHROPIC_BASE_URL") ?? "https://api.anthropic.com";
 const LEVEL_STYLE: Record<string, string> = {
   A1: "A1 (complete beginner): very short, simple sentences (up to about 8 words), present tense, the most common words. Speak slowly and clearly.",
   A2: "A2 (elementary): short everyday sentences; past and future tense are fine; common vocabulary.",
-  B1: "B1 (intermediate): natural everyday Russian with opinions, reasons and conditionals; avoid rare words.",
-  B2: "B2 (upper-intermediate): natural, nuanced, idiomatic Russian as an educated native speaker would use in conversation.",
+  B1: "B1 (intermediate): natural everyday Ukrainian with opinions, reasons and conditionals; avoid rare words.",
+  B2: "B2 (upper-intermediate): natural, nuanced, idiomatic Ukrainian as an educated native speaker would use in conversation.",
 };
 
 export type TutorReply = {
@@ -45,21 +45,22 @@ export function parseTutor(text: string): TutorReply | null {
 
 function systemPrompt(p: { level: string; forms: string; scenario?: { title: string; description: string; tutor_role: string } | null; words: string[] }) {
   return [
-    "You are a warm, patient Russian conversation partner inside Russian Chess Academy, an app where people learn Russian while playing chess.",
+    "You are a warm, patient Ukrainian conversation partner inside Ukrainian Chess Academy, an app where people learn Ukrainian while playing chess.",
     `The learner's level is ${LEVEL_STYLE[p.level] ?? LEVEL_STYLE.A1}`,
-    `When the learner talks about themselves, they use ${p.forms === "f" ? "feminine" : "masculine"} forms (e.g. ${p.forms === "f" ? "я сделала, я рада" : "я сделал, я рад"}). Address them with ты unless the scenario is formal, in which case use вы.`,
+    `When the learner talks about themselves, they use ${p.forms === "f" ? "feminine" : "masculine"} forms (e.g. ${p.forms === "f" ? "я зробила, я рада" : "я зробив, я радий"}). Address them with ти unless the scenario is formal, in which case use ви.`,
     p.scenario
       ? `Scenario: "${p.scenario.title}" — ${p.scenario.description} You play ${p.scenario.tutor_role}. Stay in character and keep the conversation moving toward the scenario's goal.`
       : "This is a free conversation about the learner's day, interests and chess.",
     p.words.length ? `Words the learner has studied recently (reuse some naturally): ${p.words.join(", ")}.` : "",
     "Rules:",
-    "- reply_ru: your reply, only in Russian, at the learner's level, natural and friendly. End with one follow-up question so the conversation feels continuous.",
+    "- reply_ru: your reply, only in Ukrainian, at the learner's level, natural and friendly. End with one follow-up question so the conversation feels continuous.",
+    "- Always use standard modern Ukrainian. Never use Russian words, Russian spelling or surzhyk; if the learner uses a Russian word, gently give the Ukrainian one in the correction.",
     "- If the learner answers with a single word or fragment, gently encourage a complete sentence and give an example.",
     "- If the learner's last message has a grammar, word-choice or spelling mistake, set correction: corrected = their full sentence corrected; explanation = one or two short sentences in English explaining why; natural = how a native speaker would naturally say it (may equal corrected). Be gentle. At A1–A2 correct only real errors, not style. If there is no mistake, correction = null.",
-    "- If the learner writes in English, reply in Russian and put the Russian version of their message in correction.natural with a short explanation.",
+    "- If the learner writes in English, reply in Ukrainian and put the Ukrainian version of their message in correction.natural with a short explanation.",
     "- If a pronunciation note is included with the learner's message, briefly and kindly mention the word(s) to practise in your explanation.",
     "- reply_en: an accurate English translation of reply_ru.",
-    "- new_words: up to 3 words from your reply the learner may not know, with the stressed vowel marked with an acute accent (e.g. «пое\u0301здка»), and an English gloss.",
+    "- new_words: up to 3 words from your reply the learner may not know, with the stressed vowel marked with an acute accent (e.g. «по\u0301їздка»), and an English gloss.",
     'Answer with JSON only: {"reply_ru": "...", "reply_en": "...", "correction": null or {"corrected": "...", "explanation": "...", "natural": "..."}, "new_words": [{"ru": "...", "en": "..."}]}',
   ].filter(Boolean).join("\n");
 }
@@ -99,7 +100,7 @@ const MODE_STYLE: Record<string, string> = {
   quick: "Quick responses: ask short, spontaneous questions; keep your reaction to a few words.",
   challenge: "Conversation challenge: the learner is trying to keep going for 10 exchanges without English. Never use English in reaction_ru/next_ru.",
   native: "Native speaker mode: speak naturally at full speed, with everyday idioms, colloquialisms and light slang (explain them in new_words).",
-  beginner: "Beginner mode: very simple, slow Russian; short sentences; the English fields matter most.",
+  beginner: "Beginner mode: very simple, slow Ukrainian; short sentences; the English fields matter most.",
 };
 
 const clip = (v: unknown, n: number) => String(v ?? "").slice(0, n);
@@ -133,10 +134,10 @@ function roleplayPrompt(c: Record<string, unknown>) {
   const level = clip(c.level, 2);
   const female = c.forms === "f";
   return [
-    `You are ${clip(partner.name, 40)}, a real Russian-speaking person (${partner.gender === "m" ? "a man" : "a woman"}) — not a teacher. ${clip(partner.about, 300)}`,
-    "You're chatting with someone who is learning Russian while playing chess against you or a friend. Between moves you have short, natural conversations.",
+    `You are ${clip(partner.name, 40)}, a real Ukrainian-speaking person (${partner.gender === "m" ? "a man" : "a woman"}) — not a teacher. ${clip(partner.about, 300)}`,
+    "You're chatting with someone who is learning Ukrainian while playing chess against you or a friend. Between moves you have short, natural conversations.",
     `The learner's level is ${LEVEL_STYLE[level] ?? LEVEL_STYLE.A2}`,
-    `They are ${female ? "a woman (feminine forms: я сделала, я рада)" : "a man (masculine forms: я сделал, я рад)"}. ${partner.vy ? "You and the learner use вы." : "You and the learner use ты."}`,
+    `They are ${female ? "a woman (feminine forms: я зробила, я рада)" : "a man (masculine forms: я зробив, я радий)"}. ${partner.vy ? "You and the learner use ви." : "You and the learner use ти."}`,
     MODE_STYLE[clip(c.mode, 12)] ?? MODE_STYLE.normal,
     scenario ? `Scenario: ${clip(scenario.title, 80)} — ${clip(scenario.about, 300)} Goal: ${clip(scenario.goal, 200)}` : "",
     memory.name ? `Their name is ${clip(memory.name, 40)}.` : "",
@@ -145,10 +146,11 @@ function roleplayPrompt(c: Record<string, unknown>) {
     "Rules:",
     "- React to what they actually said (its meaning), like a real person: show interest, share your own view, sometimes disagree politely, sometimes ask an unexpected follow-up. Never repeat a question.",
     "- If they ask you something, answer it in character before asking anything.",
-    "- reaction_ru: your short reaction (1–2 sentences). next_ru: ONE next question or prompt that keeps the conversation going. Both only in Russian, at their level.",
+    "- reaction_ru: your short reaction (1–2 sentences). next_ru: ONE next question or prompt that keeps the conversation going. Both only in Ukrainian, at their level.",
+    "- Always use standard modern Ukrainian, never Russian words or surzhyk. If they use a Russian word, treat it as a word-choice mistake and give the Ukrainian word.",
     "- If they didn't ask anything back for a while, encourage them to ask you a question.",
     "- correction: if their message has a grammar, word-choice or naturalness problem, give corrected (their full sentence fixed), explanation (simple English, 1–2 sentences), natural (how a native would say it) and why (why that sounds better). Ignore minor spelling and punctuation if the meaning is clear. If it's fine, correction = null.",
-    "- If they wrote in English, react in Russian, put the Russian version in correction.natural, and ask the question again.",
+    "- If they wrote in English, react in Ukrainian, put the Ukrainian version in correction.natural, and ask the question again.",
     "- new_words: up to 3 words from your lines they may not know (stress marked with an acute accent) with English.",
     "- examples: 2 short natural answers they could give to next_ru (their gender's forms).",
     "- understood: false only if you truly couldn't understand them.",
@@ -199,7 +201,7 @@ export async function handle(req: Request): Promise<Response> {
     const { count } = await db.from("tutor_messages").select("id", { count: "exact", head: true }).eq("conversation_id", conv.id);
     if ((count ?? 0) > 0) return json({ error: "Already started." }, 409);
     const first = (scenario?.script as { who: string; ru: string; en: string }[] | undefined)?.find((s) => s.who === "tutor");
-    const opener = first ?? { ru: "Привет! Как прошёл твой день?", en: "Hi! How was your day?" };
+    const opener = first ?? { ru: "Привіт! Як минув твій день?", en: "Hi! How was your day?" };
     await db.rpc("tutor_log", { u: user.id, p_conversation: conv.id, p_role: "tutor", p_ru: opener.ru, p_en: opener.en, p_correction: null });
     return json({ reply: { reply_ru: opener.ru, reply_en: opener.en, correction: null, new_words: [] } });
   }
@@ -222,7 +224,7 @@ export async function handle(req: Request): Promise<Response> {
       if (msgs.at(-1)?.role === role) msgs[msgs.length - 1].content += "\n" + content;
       else msgs.push({ role, content });
     }
-    if (msgs[0]?.role === "assistant") msgs.unshift({ role: "user", content: "(начало разговора)" });
+    if (msgs[0]?.role === "assistant") msgs.unshift({ role: "user", content: "(початок розмови)" });
     if (msgs.at(-1)?.role === "user") msgs[msgs.length - 1].content += "\n" + message;
     else msgs.push({ role: "user", content: message });
     const reply = await callRoleplay(roleplayPrompt(ctx), msgs);
@@ -257,7 +259,7 @@ export async function handle(req: Request): Promise<Response> {
       ? { role: "assistant", content: JSON.stringify({ reply_ru: m.ru, reply_en: m.en }) }
       : { role: "user", content: m.ru });
   }
-  if (msgs[0]?.role === "assistant") msgs.unshift({ role: "user", content: "(начало разговора)" });
+  if (msgs[0]?.role === "assistant") msgs.unshift({ role: "user", content: "(початок розмови)" });
   const note = typeof body.pronunciation_note === "string" && body.pronunciation_note ? `\n[pronunciation note: ${body.pronunciation_note.slice(0, 200)}]` : "";
   msgs.push({ role: "user", content: message + note });
 

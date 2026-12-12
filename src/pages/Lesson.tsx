@@ -11,14 +11,14 @@ import { clearSave, loadSave } from "../lib/saved";
 import { useSession } from "../state/session";
 import { useLive } from "../state/live";
 import { useToast } from "../state/toast";
-import { RussianLine, WordSheet, stressMapFrom } from "../components/RussianText";
+import { UkrainianLine, WordSheet, stressMapFrom } from "../components/UkrainianText";
 import { AudioButtons } from "../components/Audio";
 import { BackButton, Button, EmptyState, PageLoader, PremiumLock, Progress, Ring } from "../components/ui";
 
 
 function Rich({ text }: { text: string }) {
   const parts = text.split(/(\*\*[^*]+\*\*)/g);
-  return <p>{parts.map((p, i) => (p.startsWith("**") ? <strong key={i} className={/[а-яё]/i.test(p) ? "ru text-[1.05em]" : ""}>{p.slice(2, -2)}</strong> : <span key={i}>{p}</span>))}</p>;
+  return <p>{parts.map((p, i) => (p.startsWith("**") ? <strong key={i} className={/[а-яєіїґ]/i.test(p) ? "ru text-[1.05em]" : ""}>{p.slice(2, -2)}</strong> : <span key={i}>{p}</span>))}</p>;
 }
 
 export default function Lesson() {
@@ -134,7 +134,7 @@ export default function Lesson() {
             <h2 className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-mist">{s.kind === "dialogue" ? "Dialogue" : "Phrases"}{s.title ? ` · ${s.title}` : ""}</h2>
             <div className="card divide-y divide-white/[0.06]">
               {s.lines.map((l, k) => (
-                <div key={k} className="p-5"><RussianLine line={l} stress={stress} saveSource="lesson" practiceRef={`lesson:${lesson.id}`} /></div>
+                <div key={k} className="p-5"><UkrainianLine line={l} stress={stress} saveSource="lesson" practiceRef={`lesson:${lesson.id}`} /></div>
               ))}
             </div>
           </section>
@@ -282,7 +282,7 @@ function Results({ lesson, result, onRetry, onStudy }: { lesson: LessonT; result
           <div className="text-3xl font-semibold tabular-nums">{result.score}%</div>
         </Ring>
       </div>
-      <h1 className="mt-5 font-display text-3xl font-semibold">{passed ? (result.score >= 90 ? "Отлично!" : "Хорошо!") : "Почти!"}</h1>
+      <h1 className="mt-5 font-display text-3xl font-semibold">{passed ? (result.score >= 90 ? "Чудово!" : "Добре!") : "Майже!"}</h1>
       <p className="mt-2 text-mist">
         {passed
           ? result.res?.first_completion

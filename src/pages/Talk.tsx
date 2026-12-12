@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { ArrowRight, BookOpen, Check, CornerDownRight, Eye, EyeOff, Lightbulb, Mic, MessagesSquare, Repeat2, Search, Send, Shuffle, Square, X } from "lucide-react";
 import { api } from "../lib/api";
 import { canRecognize, listen, type Listening } from "../lib/speech";
-import { normalizeRu, similarity } from "../lib/russian";
+import { normalizeRu, similarity } from "../lib/ukrainian";
 import { loadSave, writeSave } from "../lib/saved";
 import { pref, setPref } from "../lib/format";
 import { useSession } from "../state/session";
@@ -22,7 +22,7 @@ type Bank = { connectors: { ru: string; en: string }[]; exchanges: Exchange[] };
 type TalkProgress = { seen: string[]; missed: string[] };
 
 const SLOT = "talk:progress";
-const norm = (t: string) => t.toLowerCase().replace(/́/g, "").replace(/ё/g, "е");
+const norm = (t: string) => t.toLowerCase().replace(/́/g, "").replace(/['’ʼ]/g, "").replace(/ґ/g, "г");
 
 /**
  * Conversations: the question-and-answer bank from the conversation lessons.
@@ -97,7 +97,7 @@ export default function Talk() {
         <Segmented value={level} onChange={(v) => { setLevel(v); setTopic(null); }} options={[{ v: "all", l: "All" }, { v: "A1", l: "A1" }, { v: "A2", l: "A2" }]} />
         <div className="relative min-w-[200px] flex-1">
           <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-mist" />
-          <input className="field !py-2.5 pl-9" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search a topic or word — работа, money…" />
+          <input className="field !py-2.5 pl-9" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search a topic or word — робота, money…" />
         </div>
       </div>
       <div className="no-scrollbar mt-3 flex gap-1.5 overflow-x-auto pb-1">
@@ -185,7 +185,7 @@ function OneByOne({ deck, review, onMark, onExit }: { deck: Exchange[]; review: 
   if (!x) {
     return (
       <div className="mx-auto max-w-xl pt-6 text-center">
-        <div className="font-display text-3xl font-semibold">{score.missed ? "Хорошо!" : "Отлично!"}</div>
+        <div className="font-display text-3xl font-semibold">{score.missed ? "Добре!" : "Чудово!"}</div>
         <p className="mt-2 text-mist">You knew {score.knew} of {score.knew + score.missed}.{score.missed ? " The ones you missed are in Review missed." : ""}</p>
         <Button className="mt-6" onClick={onExit}>Back to Conversations</Button>
       </div>
@@ -368,7 +368,7 @@ function RandomConversation({ pool, byId, onMark, onExit }: { pool: Exchange[]; 
 
       {finished ? (
         <div className="mt-6 text-center">
-          <div className="font-display text-2xl font-semibold">Спасибо за разговор!</div>
+          <div className="font-display text-2xl font-semibold">Дякую за розмову!</div>
           <p className="mt-1 text-sm text-mist">Questions you didn't know are waiting in Review missed.</p>
           <Button className="mt-4" onClick={onExit}>Back to Conversations</Button>
         </div>
@@ -381,7 +381,7 @@ function RandomConversation({ pool, byId, onMark, onExit }: { pool: Exchange[]; 
                 {rec ? <Square className="size-4 fill-white" /> : <Mic className="size-4" />}
               </Button>
             )}
-            <input className="field !py-2.5" value={text} onChange={(e) => setText(e.target.value)} placeholder="Ответь по-русски…" />
+            <input className="field !py-2.5" value={text} onChange={(e) => setText(e.target.value)} placeholder="Відповідай українською…" />
             <Button type="submit" disabled={!text.trim() || !!rec}><Send className="size-4" /></Button>
           </form>
           <button className="mt-2 text-xs font-semibold text-mist hover:text-fog" onClick={() => reply(null)}>I don't know — show me</button>

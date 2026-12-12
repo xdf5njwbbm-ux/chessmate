@@ -1,4 +1,4 @@
-// A different quick Russian question after every move, built from lesson
+// A different quick Ukrainian question after every move, built from lesson
 // material at the learner's level (sentences, fill-in-the-gap drills and
 // vocabulary) — not just chess words. Pure functions, no I/O.
 import type { Forms } from "./types";
@@ -16,15 +16,15 @@ export type MoveQuestion = {
   kind: "word" | "word-ru" | "meaning" | "say" | "gap" | "listen";
   level: string;
   prompt: string;
-  /** Russian shown (and playable) above the options. */
+  /** Ukrainian shown (and playable) above the options. */
   show?: string;
   /** English shown above the options. */
   showEn?: string;
-  /** Russian to play for listening questions (hidden until answered). */
+  /** Ukrainian to play for listening questions (hidden until answered). */
   audio?: string;
   answer: string;
   options: string[];
-  /** Options are Russian (styled and playable). */
+  /** Options are Ukrainian (styled and playable). */
   ruOptions: boolean;
   /** Full sentence / word with its meaning, shown after answering. */
   reveal: { ru: string; en: string };
@@ -97,7 +97,7 @@ export function nextQuestion(pool: QuestionPool, used: Set<string>, n: number, f
         const w = pool.vocab.find((x) => x.stressed === o);
         return w && `«${o}» means “${w.en}”. “${v.en}” is «${v.stressed}».`;
       });
-      return { key: "v:" + v.id, kind, level: v.level, prompt: "How do you say this in Russian?", showEn: v.en, answer: v.stressed, options: opts, ruOptions: true, reveal: { ru: v.stressed, en: v.en }, why };
+      return { key: "v:" + v.id, kind, level: v.level, prompt: "How do you say this in Ukrainian?", showEn: v.en, answer: v.stressed, options: opts, ruOptions: true, reveal: { ru: v.stressed, en: v.en }, why };
     }
     if (kind === "gap") {
       const d = shuffle(pool.drills).find((x) => !used.has("d:" + x.q));
@@ -120,7 +120,7 @@ export function nextQuestion(pool: QuestionPool, used: Set<string>, n: number, f
     const opts = options(ru, rus);
     if (kind === "say") {
       const why = explain(ru, opts, (o) => meaningOf(o) && `That one means “${meaningOf(o)}”.`);
-      return { key: "l:" + l.ru, kind, level: l.level, prompt: "How do you say this in Russian?", showEn: l.en, answer: ru, options: opts, ruOptions: true, reveal: { ru, en: l.en }, why };
+      return { key: "l:" + l.ru, kind, level: l.level, prompt: "How do you say this in Ukrainian?", showEn: l.en, answer: ru, options: opts, ruOptions: true, reveal: { ru, en: l.en }, why };
     }
     const why = explain(ru, opts, (o) => meaningOf(o) && `That one means “${meaningOf(o)}”. Tap Play again and listen for the difference.`);
     return { key: "l:" + l.ru, kind: "listen", level: l.level, prompt: "Listen. What did you hear?", audio: ru, answer: ru, options: opts, ruOptions: true, reveal: { ru, en: l.en }, why };

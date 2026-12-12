@@ -1,4 +1,4 @@
-// Russian Chess Academy — authoritative game logic (pure, no I/O).
+// Ukrainian Chess Academy — authoritative game logic (pure, no I/O).
 // Used by the `game` edge function; also runs under Node for tests.
 // Elo is applied in the database (apply_game_ratings) once a rated game ends.
 import { Chess } from "chess.js";

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Check, Sparkles, Volume2, X } from "lucide-react";
 import { api } from "../lib/api";
-import { plain } from "../lib/russian";
+import { plain } from "../lib/ukrainian";
 import { nextQuestion, type MoveQuestion, type QuestionPool } from "../lib/moveQuestions";
 import { useSession } from "../state/session";
 import { useLive } from "../state/live";
@@ -126,7 +126,7 @@ export function MoveQuestionCard({ q }: { q: MoveQuestion }) {
       )}
       {picked != null && !right && <WhyWrong picked={picked} note={q.why?.[picked]} ru={q.ruOptions} />}
       {done && practiseBelow && (
-        // Every other question type: once answered, listen to the Russian and say it yourself.
+        // Every other question type: once answered, listen to the Ukrainian and say it yourself.
         <div ref={practiceRow} className="mt-2.5">
           <SpeakPractice
             key={q.key}

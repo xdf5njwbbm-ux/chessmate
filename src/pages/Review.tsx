@@ -88,14 +88,14 @@ export default function Review() {
         <div className="text-xs font-semibold uppercase tracking-wider text-mist">{item.kind === "phrase" ? "Saved phrase" : item.pos || "Word"}</div>
         {item.kind === "phrase" ? (
           <>
-            <div className="mt-5 text-xl">{item.en || "Say this phrase in Russian"}</div>
+            <div className="mt-5 text-xl">{item.en || "Say this phrase in Ukrainian"}</div>
             {revealed ? (
               <div className="mt-5 animate-fade-in">
                 <div className="ru text-2xl">{item.ru}</div>
                 <div className="mt-3 flex justify-center"><AudioButtons text={item.ru} /></div>
               </div>
             ) : (
-              <p className="mt-4 text-sm text-mist">Say it in Russian, then check.</p>
+              <p className="mt-4 text-sm text-mist">Say it in Ukrainian, then check.</p>
             )}
           </>
         ) : (
@@ -123,7 +123,7 @@ export default function Review() {
           picked != null && (
             <div className="flex items-center justify-between gap-3">
               <span className={`flex items-center gap-2 text-sm font-semibold ${picked === item.en ? "text-accent-soft" : "text-[#ffb3b3]"}`}>
-                {picked === item.en ? <><Check className="size-4" /> Верно!</> : <><X className="size-4" /> It means “{item.en}”.</>}
+                {picked === item.en ? <><Check className="size-4" /> Правильно!</> : <><X className="size-4" /> It means “{item.en}”.</>}
               </span>
               <Button loading={busy} onClick={() => grade(picked === item.en ? 2 : 0)}>Next</Button>
             </div>

@@ -1,1436 +1,1420 @@
-# lesson a2-01 | routines | My day | Мой день
+# lesson a2-01 | routines | My day | Мій день
 summary: Describe your daily routine, what you did yesterday and what you'll do after work.
-intro: Now your sentences get longer. You'll connect them with time words: обычно, потом, после работы, вчера.
+intro: Now your sentences get longer. You'll connect them with time words: зазвичай, потім, після роботи, учора.
 
 ## phrases: A normal day
-Обычно|usually я|I встаю|get_up в|at семь|seven часов.|o'clock = I usually get up at seven.
-Утром|in_the_morning я|I завтракаю|have_breakfast дома.|at_home = I have breakfast at home in the morning.
-Потом|then я|I еду|go на|to работу.|work = Then I go to work.
-Сегодня|today я|I работаю|work до|until вечера.|evening = Today I'm working until the evening.
-После|after работы|work я|I пойду|will_go домой.|home = After work, I'll go home.
-Вечером|in_the_evening я|I смотрю|watch сериалы.|series = In the evening I watch TV series.
-Я|I ложусь|go_to_bed спать|sleep в|at одиннадцать.|eleven = I go to bed at eleven.
-Что|what ты|you обычно|usually делаешь|do по|on выходным?|weekends = What do you usually do on weekends?
-Вчера|yesterday я|I ходил{ходила}|went в|to магазин.|store = Yesterday I went to the store.
-  > Past tense agrees with the speaker: a man says ходил, a woman says ходила.
+Зазвичай|usually я|I встаю|get_up о|at сьомій.|seven = I usually get up at seven.
+Уранці|in_the_morning я|I снідаю|have_breakfast вдома.|at_home = I have breakfast at home in the morning.
+Потім|then я|I їду|go на|to роботу.|work = Then I go to work.
+Сьогодні|today я|I працюю|work до|until вечора.|evening = Today I'm working until the evening.
+Після|after роботи|work я|I піду|will_go додому.|home = After work, I'll go home.
+Увечері|in_the_evening я|I дивлюся|watch серіали.|series = In the evening I watch TV series.
+Я|I лягаю|go_to_bed спати|sleep об|at одинадцятій.|eleven = I go to bed at eleven.
+Що|what ти|you зазвичай|usually робиш|do на|on вихідних?|weekend = What do you usually do on weekends?
+Учора|yesterday я|I ходив{ходила}|went у|to магазин.|store = Yesterday I went to the store.
+  > Past tense agrees with the speaker: a man says ходив, a woman says ходила.
 
 ## grammar: Time expressions
-**В** + time: в семь часов, в одиннадцать. **До** + genitive ("until"): до вечера, до обеда. **После** + genitive ("after"): после работы, после обеда.
-**По** + dative plural means "on (every)…": по выходным, по утрам, по вечерам.
-ex: По утрам я бегаю. = I run in the mornings.
-ex: После обеда я работаю до шести. = After lunch I work until six.
+**О** + an ordinal gives clock times: о сьомій, об одинадцятій. **До** + genitive ("until"): до вечора, до обіду. **Після** + genitive ("after"): після роботи, після обіду.
+For "every…", use **по** + locative plural or one word with **що-**: по суботах, щоранку, щовечора.
+ex: Щоранку я бігаю. = I run every morning.
+ex: Після обіду я працюю до шостої. = After lunch I work until six.
 
 ## drills
-? После ___ я пойду домой. | работы | работа, работу, работой | After work I'll go home.
-  > работа: После takes the genitive: после работы.
-  > работу: Работу is the accusative (иду на работу). После needs работы.
-  > работой: Работой is the instrumental (с работой). После needs работы.
-? Что ты обычно делаешь по ___? | выходным | выходные, выходных, выходными | What do you usually do on weekends?
-  > выходные: По meaning "on (regularly)" takes the dative: по выходным.
-  > выходных: Выходных is the genitive (после выходных). По needs выходным.
-  > выходными: Выходными is the instrumental (перед выходными). По needs выходным.
-? Вчера я ___ в магазин. (I went — a man) | ходил | хожу, пойду, ходила | Yesterday I went to the store.
-  > хожу: Хожу is present ("I go"). Вчера needs the past: ходил.
-  > пойду: Пойду is future ("I'll go"). Вчера needs the past: ходил.
-  > ходила: Ходила is the past for a woman. A man says ходил.
-? Я встаю ___ семь часов. | в | на, до, по | I get up at seven.
-  > на: Clock times take в: в семь часов.
-  > до: До means "until, before". "At seven" is в семь.
-  > по: По isn't used for clock times. "At seven" is в семь.
+? Після ___ я піду додому. | роботи | робота, роботу, роботою | After work I'll go home.
+  > робота: Після takes the genitive: після роботи.
+  > роботу: Роботу is the accusative (іду на роботу). Після needs роботи.
+  > роботою: Роботою is the instrumental (з роботою). Після needs роботи.
+? Що ти зазвичай робиш на ___? | вихідних | вихідні, вихідним, вихідними | What do you usually do on weekends?
+  > вихідні: "On the weekend" is на + locative: на вихідних.
+  > вихідним: Вихідним is the dative. На needs вихідних.
+  > вихідними: Вихідними is the instrumental (перед вихідними). На needs вихідних.
+? Учора я ___ у магазин. (I went — a man) | ходив | ходжу, піду, ходила | Yesterday I went to the store.
+  > ходжу: Ходжу is present ("I go"). Учора needs the past: ходив.
+  > піду: Піду is future ("I'll go"). Учора needs the past: ходив.
+  > ходила: Ходила is the past for a woman. A man says ходив.
+? Я встаю ___ сьомій. | о | на, до, по | I get up at seven.
+  > на: Clock times take о + an ordinal: о сьомій.
+  > до: До means "until". "At seven" is о сьомій.
+  > по: По isn't used for clock times. "At seven" is о сьомій.
 
 ## vocab
-обЫчно | usually | adverb
-вставАть | to get up | verb | я встаю, ты встаёшь
-зАвтракать | to have breakfast | verb
-дОма | at home | adverb
-домОй | (to) home | adverb | Direction: идти домой.
-рабОта | work, job | noun, f.
-пОсле | after | preposition | Takes the genitive.
-смотрЕть | to watch, to look | verb
-сериАл | TV series | noun, m.
-ложИться спать | to go to bed | phrase
-вчерА | yesterday | adverb
-Ужинать | to have dinner | verb
+снІдати | to have breakfast | verb
+вдОма | at home | adverb
+додОму | (to) home | adverb | Direction: іти додому.
+робОта | work, job | noun, f.
+пІсля | after | preposition | Takes the genitive.
+серіАл | TV series | noun, m.
+лягАти | to lie down | verb | лягати спати = to go to bed
+учОра | yesterday | adverb
+вечЕряти | to have dinner | verb
+щорАнку | every morning | adverb
 
-# lesson a2-02 | restaurants | At a restaurant | В ресторане
+# lesson a2-02 | restaurants | At a restaurant | У ресторані
 summary: Order a full meal, ask for recommendations, and say you like the food.
-intro: «Я бы хотел» is the polite way to say "I would like". It uses the past tense, so a woman says «я бы хотела».
+intro: «Я б хотів» is the polite way to say "I would like". It uses the past tense, so a woman says «я б хотіла».
 
 ## dialogue: Dinner out
-Официантка: Добрый|good вечер!|evening Вы|you готовы|ready заказать?|to_order = Good evening! Are you ready to order?
-Максим: Что|what ты|you хочешь|want заказать?|to_order = What do you want to order?
-Анна: Я|I бы|would хотела|like борщ|borscht и|and салат.|salad = I'd like borscht and a salad.
-Максим: А|and я|I буду|will_have рыбу.|fish Что|what вы|you посоветуете?|recommend = And I'll have the fish. What do you recommend?
-Официантка: Попробуйте|try пельмени.|pelmeni Они|they очень|very вкусные.|tasty = Try the pelmeni. They're very good.
+Офіціантка: Добрий|good вечір!|evening Ви|you готові|ready замовити?|to_order = Good evening! Are you ready to order?
+Максим: Що|what ти|you хочеш|want замовити?|to_order = What do you want to order?
+Анна: Я|I б|would хотіла|like борщ|borscht і|and салат.|salad = I'd like borscht and a salad.
+Максим: А|and я|I буду|will_have рибу.|fish Що|what ви|you порадите?|recommend = And I'll have the fish. What do you recommend?
+Офіціантка: Спробуйте|try вареники.|varenyky Вони|they дуже|very смачні.|tasty = Try the varenyky. They're very good.
 
 ## phrases: Useful at the table
-Я|I бы|would хотел{хотела}|like кофе|coffee без|without сахара.|sugar = I'd like coffee without sugar.
-Можно|may_I меню?|menu = May I see the menu?
-Сколько|how_much это|this стоит?|costs = How much does this cost?
-Мне|to_me очень|really нравится|is_pleasing эта|this еда.|food = I really like this food.
-Это|this было|was очень|very вкусно!|tasty = That was delicious!
-Счёт,|the_bill пожалуйста.|please = The bill, please.
+Я|I б|would хотів{хотіла}|like каву|coffee без|without цукру.|sugar = I'd like coffee without sugar.
+Можна|may_I меню?|menu = May I see the menu?
+Скільки|how_much це|this коштує?|costs = How much does this cost?
+Мені|to_me дуже|really подобається|is_pleasing ця|this їжа.|food = I really like this food.
+Це|this було|was дуже|very смачно!|tasty = That was delicious!
+Рахунок,|the_bill будь|be ласка.|kind = The bill, please.
 
 ## grammar: Polite ordering
-**Я бы хотел / хотела** + noun or verb = "I would like". **Бы** makes the sentence conditional and polite.
-**Я буду** + noun (accusative) = "I'll have…": я буду суп, я буду рыбу.
-ex: Я бы хотел заказать. = I'd like to order.
-ex: Я буду чай с лимоном. = I'll have tea with lemon.
+**Я б хотів / хотіла** + noun or verb = "I would like". **Б** (or **би** after a consonant) makes the sentence conditional and polite.
+**Я буду** + noun (accusative) = "I'll have…": я буду суп, я буду рибу.
+ex: Я б хотів замовити. = I'd like to order.
+ex: Я буду чай з лимоном. = I'll have tea with lemon.
 
 ## drills
-? Я ___ хотела салат. | бы | буду, был, быть | I'd like a salad.
-  > буду: Буду makes the future. A polite "I'd like" is я бы хотела.
-  > был: Был is the past "was". The polite "would" is бы.
-  > быть: Быть is the infinitive "to be". The polite "would" is бы.
-? Я буду ___. (рыба) | рыбу | рыба, рыбы, рыбой | I'll have the fish.
-  > рыба: When ordering, the dish is the object (accusative): Я буду рыбу.
-  > рыбы: Рыбы is the genitive (нет рыбы). Ordering it: рыбу.
-  > рыбой: Рыбой is the instrumental (с рыбой, "with fish"). Ordering it: рыбу.
-? Мне очень ___ эта еда. | нравится | нравятся, люблю, нравлюсь | I really like this food.
-  > нравятся: Нравятся is plural. Еда is one thing: нравится.
-  > люблю: Люблю needs я as the subject (я люблю эту еду). With мне use нравится.
-  > нравлюсь: Нравлюсь means "I am liked". The food is what's liked: нравится.
-? ___, пожалуйста. (the bill) | Счёт | Счёта, Счета, Счётом | The bill, please.
-  > Счёта: Счёта is the genitive. Asking for something like this uses the plain form: Счёт, пожалуйста.
-  > Счета: Счета is plural ("bills, accounts"). One bill: Счёт.
-  > Счётом: Счётом is the instrumental. Use the plain form: Счёт.
+? Я ___ хотіла салат. | б | буду, була, бути | I'd like a salad.
+  > буду: Буду makes the future. A polite "I'd like" is я б хотіла.
+  > була: Була is the past "was". The polite "would" is б.
+  > бути: Бути is the infinitive "to be". The polite "would" is б.
+? Я буду ___. (риба) | рибу | риба, риби, рибою | I'll have the fish.
+  > риба: When ordering, the dish is the object (accusative): Я буду рибу.
+  > риби: Риби is the genitive (немає риби). Ordering it: рибу.
+  > рибою: Рибою is the instrumental (з рибою, "with fish"). Ordering it: рибу.
+? Мені дуже ___ ця їжа. | подобається | подобаються, люблю, подобаюся | I really like this food.
+  > подобаються: Подобаються is plural. Їжа is one thing: подобається.
+  > люблю: Люблю needs я as the subject (я люблю цю їжу). With мені use подобається.
+  > подобаюся: Подобаюся means "I am liked". The food is what's liked: подобається.
+? ___, будь ласка. (the bill) | Рахунок | Рахунку, Рахунки, Рахунком | The bill, please.
+  > Рахунку: Рахунку is the genitive. Asking for something like this uses the plain form: Рахунок, будь ласка.
+  > Рахунки: Рахунки is plural ("bills, accounts"). One bill: Рахунок.
+  > Рахунком: Рахунком is the instrumental. Use the plain form: Рахунок.
 
 ## vocab
-заказАть | to order | verb | Perfective of заказывать.
+замОвити | to order | verb | Perfective of замовляти.
 менЮ | menu | noun, n. | Never changes form.
 суп | soup | noun, m.
-рЫба | fish | noun, f.
-мЯсо | meat | noun, n.
+рИба | fish | noun, f.
 салАт | salad | noun, m.
-счёт | bill, check; score | noun, m.
-вкУсно | tasty, delicious | adverb
-едА | food | noun, f.
-посовЕтовать | to recommend, to advise | verb
-бы | would | particle
-попрОбовать | to try, to taste | verb
+рахУнок | bill, check | noun, m.
+Їжа | food | noun, f.
+порАдити | to recommend, to advise | verb
+б | would | particle | би after a consonant
+спрОбувати | to try, to taste | verb
 
-# lesson a2-03 | cooking | Groceries and cooking | Продукты и готовка
+# lesson a2-03 | cooking | Groceries and cooking | Продукти й готування
 summary: Write a shopping list, ask about prices by the kilo, and cook together.
 intro: Quantities use the genitive: a kilo *of* apples, a bottle *of* milk, a little *(of)* salt.
 
 ## phrases: In the kitchen
-Нам|to_us нужно|need купить|to_buy молоко|milk и|and яйца.|eggs = We need to buy milk and eggs.
-Что|what у|by нас|us есть|there_is в|in холодильнике?|fridge = What do we have in the fridge?
-У|by нас|us нет|no хлеба.|bread = We're out of bread.
-Сколько|how_much стоит|costs килограмм|kilo яблок?|of_apples = How much is a kilo of apples?
-Я|I готовлю|am_making ужин.|dinner = I'm making dinner.
-Порежь,|chop пожалуйста,|please лук.|onion = Chop the onion, please.
-Добавь|add немного|a_little соли.|salt = Add a little salt.
-Суп|soup готов!|ready = The soup is ready!
-Ты|you умеешь|know_how готовить|to_make пельмени?|pelmeni = Do you know how to make pelmeni?
-Меня|me научила|taught бабушка.|grandma = My grandma taught me.
+Нам|to_us треба|need купити|to_buy молоко|milk і|and яйця.|eggs = We need to buy milk and eggs.
+Що|what у|by нас|us є|there_is у|in холодильнику?|fridge = What do we have in the fridge?
+У|by нас|us немає|no хліба.|bread = We're out of bread.
+Скільки|how_much коштує|costs кілограм|kilo яблук?|of_apples = How much is a kilo of apples?
+Я|I готую|am_making вечерю.|dinner = I'm making dinner.
+Поріж,|chop будь|be ласка,|kind цибулю.|onion = Chop the onion, please.
+Додай|add трохи|a_little солі.|salt = Add a little salt.
+Суп|soup готовий!|ready = The soup is ready!
+Ти|you вмієш|know_how ліпити|to_make вареники?|varenyky = Do you know how to make varenyky?
+  > Ліпити = to shape by hand — that's how varenyky are made.
+Мене|me навчила|taught бабуся.|grandma = My grandma taught me.
 
 ## grammar: Genitive of quantity
-Words of amount take the genitive: килограмм **яблок**, бутылка **молока**, немного **соли**, много **воды**.
-**Нет** + genitive = "there isn't any": нет хлеба, нет сахара.
-**Уметь** = "to know how to": я умею готовить.
-ex: Купи, пожалуйста, литр молока. = Please buy a liter of milk.
-ex: У нас нет сахара. = We're out of sugar.
+Words of amount take the genitive: кілограм **яблук**, пляшка **молока**, трохи **солі**, багато **води**.
+**Немає** + genitive = "there isn't any": немає хліба, немає цукру.
+**Вміти** = "to know how to": я вмію готувати.
+ex: Купи, будь ласка, літр молока. = Please buy a liter of milk.
+ex: У нас немає цукру. = We're out of sugar.
 
 ## drills
-? Килограмм ___, пожалуйста. (яблоки) | яблок | яблоки, яблоко, яблоками | A kilo of apples, please.
-  > яблоки: Amounts take the genitive: килограмм яблок (genitive plural).
-  > яблоко: Яблоко is one apple. "A kilo of apples" is килограмм яблок.
-  > яблоками: Яблоками is the instrumental. After килограмм use яблок.
-? У нас нет ___. (хлеб) | хлеба | хлеб, хлебу, хлебом | We're out of bread.
-  > хлеб: Нет ("there's no") takes the genitive: нет хлеба.
-  > хлебу: Хлебу is the dative. Нет needs хлеба.
-  > хлебом: Хлебом is the instrumental. Нет needs хлеба.
-? Добавь немного ___. (соль) | соли | соль, солью, соле | Add a little salt.
-  > соль: Немного ("a little") takes the genitive: немного соли.
-  > солью: Солью is the instrumental (с солью). Немного needs соли.
-  > соле: Соле isn't a real form. Соль is feminine, so its genitive is соли.
-? Ты ___ готовить? | умеешь | умею, умеет, уметь | Do you know how to cook?
-  > умею: Умею is the я form. With ты use умеешь.
-  > умеет: Умеет is the он/она form. With ты use умеешь.
-  > уметь: Уметь is the infinitive. With ты use умеешь.
+? Кілограм ___, будь ласка. (яблука) | яблук | яблука, яблуко, яблуками | A kilo of apples, please.
+  > яблука: Amounts take the genitive: кілограм яблук (genitive plural).
+  > яблуко: Яблуко is one apple. "A kilo of apples" is кілограм яблук.
+  > яблуками: Яблуками is the instrumental. After кілограм use яблук.
+? У нас немає ___. (хліб) | хліба | хліб, хлібу, хлібом | We're out of bread.
+  > хліб: Немає ("there's no") takes the genitive: немає хліба.
+  > хлібу: Хлібу is the dative. Немає needs хліба.
+  > хлібом: Хлібом is the instrumental. Немає needs хліба.
+? Додай трохи ___. (сіль) | солі | сіль, сіллю, солю | Add a little salt.
+  > сіль: Трохи ("a little") takes the genitive: трохи солі.
+  > сіллю: Сіллю is the instrumental (із сіллю). Трохи needs солі.
+  > солю: Солю is a verb form ("I salt")! The genitive of сіль is солі.
+? Ти ___ готувати? | вмієш | вмію, вміє, вміти | Do you know how to cook?
+  > вмію: Вмію is the я form. With ти use вмієш.
+  > вміє: Вміє is the він/вона form. With ти use вмієш.
+  > вміти: Вміти is the infinitive. With ти use вмієш.
 
 ## vocab
-продУкты | groceries | noun, plural
-купИть | to buy | verb
-яйцО | egg | noun, n. | Plural: яйца.
+купИти | to buy | verb
 холодИльник | fridge | noun, m.
-Яблоко | apple | noun, n.
-килогрАмм | kilogram | noun, m.
-лук | onion | noun, m.
-соль | salt | noun, f.
-гОтов | ready | short adjective | готова, готово
-умЕть | to know how to | verb
-пельмЕни | pelmeni (dumplings) | noun, plural
-бАбушка | grandmother | noun, f.
+Яблуко | apple | noun, n. | Plural: яблука.
+кілогрАм | kilogram | noun, m.
+цибУля | onion | noun, f.
+сіль | salt | noun, f. | Genitive: солі.
+готОвий | ready | adjective
+вмІти | to know how to | verb
+бабУся | grandmother | noun, f.
+ліпИти | to shape by hand | verb | ліпити вареники = to make varenyky
 
-# lesson a2-04 | plans | Making plans | Планы на выходные
+# lesson a2-04 | plans | Making plans | Плани на вихідні
 summary: Suggest a meeting, agree on a time and place, or politely say no.
-intro: Days of the week take в + accusative: в субботу, в воскресенье. «Тебе подходит?» — "Does that suit you?" — is the key planning question.
+intro: Days of the week take у/в + accusative: у суботу, в неділю. «Тобі підходить?» — "Does that suit you?" — is the key planning question.
 
 ## dialogue: Weekend plans
-Максим: Что|what ты|you делаешь|are_doing в|on субботу?|Saturday = What are you doing on Saturday?
-Анна: Пока|yet не|not знаю.|know А|and что?|what = I don't know yet. Why?
-Максим: Давай|let's встретимся|meet и|and сходим|go в|to кино.|the_movies = Let's meet up and go to the movies.
-Анна: С|with удовольствием!|pleasure Во|at сколько?|what_time = I'd love to! What time?
-Максим: В|at семь|seven вечера.|in_the_evening Тебе|to_you подходит?|suits = At seven in the evening. Does that work for you?
-Анна: Да,|yes подходит.|suits Где|where встретимся?|(shall_we)_meet = Yes, that works. Where shall we meet?
-Максим: У|at входа|the_entrance в|to кинотеатр.|cinema = At the cinema entrance.
+Максим: Що|what ти|you робиш|are_doing у|on суботу?|Saturday = What are you doing on Saturday?
+Анна: Поки|yet не|not знаю.|know А|and що?|what = I don't know yet. Why?
+Максим: Давай|let's зустрінемося|meet і|and сходимо|go в|to кіно.|the_movies = Let's meet up and go to the movies.
+Анна: Із|with задоволенням!|pleasure О|at котрій?|what_time = I'd love to! What time?
+Максим: О|at сьомій|seven вечора.|in_the_evening Тобі|to_you підходить?|suits = At seven in the evening. Does that work for you?
+Анна: Так,|yes підходить.|suits Де|where зустрінемося?|(shall_we)_meet = Yes, that works. Where shall we meet?
+Максим: Біля|at входу|the_entrance в|to кінотеатр.|cinema = At the cinema entrance.
 
 ## phrases: Saying yes or no
-Извини,|sorry я|I не|not могу,|can у|by меня|me дела.|things_to_do = Sorry, I can't, I have things to do.
-Может|maybe быть,|be в|on воскресенье?|Sunday = Maybe on Sunday?
-Договорились!|agreed = It's a deal!
-До|until встречи!|meeting = See you then!
+Вибач,|sorry я|I не|not можу,|can у|by мене|me справи.|things_to_do = Sorry, I can't, I have things to do.
+Може,|maybe в|on неділю?|Sunday = Maybe on Sunday?
+Домовилися!|agreed = It's a deal!
+До|until зустрічі!|meeting = See you then!
 
 ## grammar: Days and times
-Days: в понедельник, во вторник, в среду, в четверг, в пятницу, в субботу, в воскресенье.
-Times: в семь утра, в три часа дня, в восемь вечера. **Во сколько?** = "At what time?"
-ex: Давай встретимся в пятницу. = Let's meet on Friday.
-ex: Фильм начинается в восемь вечера. = The film starts at 8 p.m.
+Days: у понеділок, у вівторок, у середу, у четвер, у п'ятницю, у суботу, у неділю.
+Times use о + an ordinal: о сьомій ранку, о третій дня, о восьмій вечора. **О котрій?** = "At what time?"
+ex: Давай зустрінемося в п'ятницю. = Let's meet on Friday.
+ex: Фільм починається о восьмій вечора. = The film starts at 8 p.m.
 
 ## drills
-? Что ты делаешь в ___? (Saturday) | субботу | суббота, субботы, субботе | What are you doing on Saturday?
-  > суббота: "On (a day)" is в + accusative: в субботу.
-  > субботы: Субботы is the genitive (до субботы). "On Saturday" is в субботу.
-  > субботе: Субботе is the prepositional (о субботе). "On Saturday" is в субботу.
-? ___ сколько? | Во | В, На, До | At what time?
-  > В: Before сколько, в becomes во to be easier to say: Во сколько?
-  > На: На isn't used for times. "At what time?" is Во сколько?
-  > До: До means "until" (до скольки — until what time). "At what time?" is Во сколько?
-? Тебе ___? — Да, отлично. | подходит | подходишь, подходят, подойти | Does that work for you? — Yes, great.
-  > подходишь: Подходишь is "you suit". It's the plan or time that suits you: подходит.
-  > подходят: Подходят is plural. One plan or time: подходит.
-  > подойти: Подойти is the infinitive. The sentence needs the он/оно form: подходит.
-? Извини, я не ___. | могу | может, можешь, мочь | Sorry, I can't.
-  > может: Может is the он/она form. With я use могу.
-  > можешь: Можешь is the ты form. With я use могу.
-  > мочь: Мочь is the infinitive. With я use могу.
+? Що ти робиш у ___? (Saturday) | суботу | субота, суботи, суботі | What are you doing on Saturday?
+  > субота: "On (a day)" is у + accusative: у суботу.
+  > суботи: Суботи is the genitive (до суботи). "On Saturday" is у суботу.
+  > суботі: Суботі is the locative or dative. "On Saturday" is у суботу.
+? О ___? (at what time) | котрій | котра, скільки, котру | At what time?
+  > котра: Котра година? asks what time it is now. "At what time" needs о котрій.
+  > скільки: Скільки is "how much". "At what time?" is О котрій?
+  > котру: Котру is the accusative. After о (at) use котрій.
+? Тобі ___? — Так, чудово. | підходить | підходиш, підходять, підійти | Does that work for you? — Yes, great.
+  > підходиш: Підходиш is "you suit". It's the plan or time that suits you: підходить.
+  > підходять: Підходять is plural. One plan or time: підходить.
+  > підійти: Підійти is the infinitive. The sentence needs the він/воно form: підходить.
+? Вибач, я не ___. | можу | може, можеш, могти | Sorry, I can't.
+  > може: Може is the він/вона form. With я use можу.
+  > можеш: Можеш is the ти form. With я use можу.
+  > могти: Могти is the infinitive. With я use можу.
 
 ## vocab
-суббОта | Saturday | noun, f.
-воскресЕнье | Sunday | noun, n.
-встрЕтиться | to meet (up) | verb | давай встретимся = let's meet
-кинО | cinema, movies | noun, n.
-удовОльствие | pleasure | noun, n. | с удовольствием = gladly
-подходИть | to suit, to work for | verb
-мочь | to be able to | verb | я могу, ты можешь
-договорИлись | agreed, deal | phrase
-вход | entrance | noun, m.
-мОжет быть | maybe | phrase
-встрЕча | meeting | noun, f.
+субОта | Saturday | noun, f.
+недІля | Sunday | noun, f.
+зустрІтися | to meet (up) | verb | давай зустрінемося = let's meet
+кінО | cinema, movies | noun, n.
+задовОлення | pleasure | noun, n. | із задоволенням = gladly
+могтИ | to be able to | verb | я можу, ти можеш
+домовИлися | agreed, deal | phrase
+вхід | entrance | noun, m.
+мОже | maybe | adverb
+зУстріч | meeting | noun, f.
 
-# lesson a2-05 | friends | Making friends | Новые друзья
+# lesson a2-05 | friends | Making friends | Нові друзі
 summary: Get to know someone new, find common interests and swap contacts.
-intro: «Чем ты увлекаешься?» — "What are you into?" — opens up any friendly conversation. The answer takes the instrumental: увлекаюсь фотографией.
+intro: «Чим ти захоплюєшся?» — "What are you into?" — opens up any friendly conversation. The answer takes the instrumental: захоплююся фотографією.
 
 ## phrases: New friends
-Ты|you давно|long живёшь|live здесь?|here = Have you lived here long?
-Нет,|no я|I переехал{переехала}|moved недавно.|recently = No, I moved recently.
-  > Russian uses the present tense for "have been doing": давно живёшь = "have lived for a long time".
-Хочешь|want пойти|to_go с|with нами|us в|to бар?|bar = Want to come to a bar with us?
-Конечно,|of_course с|with радостью!|joy = Sure, gladly!
-Чем|with_what ты|you увлекаешься?|are_into = What are you into?
-Я|I увлекаюсь|am_into фотографией.|photography = I'm into photography.
-У|by нас|us много|much общего!|in_common = We have a lot in common!
-Давай|let's обменяемся|exchange номерами.|numbers = Let's swap numbers.
-Напиши|write мне|to_me в|in Телеграм.|Telegram = Message me on Telegram.
-Было|it_was приятно|nice познакомиться!|to_meet = It was nice to meet you!
+Ти|you давно|long тут|here живеш?|live = Have you lived here long?
+Ні,|no я|I переїхав{переїхала}|moved нещодавно.|recently = No, I moved recently.
+  > Ukrainian uses the present tense for "have been doing": давно живеш = "have lived for a long time".
+Хочеш|want піти|to_go з|with нами|us у|to бар?|bar = Want to come to a bar with us?
+Звичайно,|of_course із|with радістю!|joy = Sure, gladly!
+Чим|with_what ти|you захоплюєшся?|are_into = What are you into?
+Я|I захоплююся|am_into фотографією.|photography = I'm into photography.
+У|by нас|us багато|much спільного!|in_common = We have a lot in common!
+Давай|let's обміняємося|exchange номерами.|numbers = Let's swap numbers.
+Напиши|write мені|to_me в|in Телеграм.|Telegram = Message me on Telegram.
+Було|it_was приємно|nice познайомитися!|to_meet = It was nice to meet you!
 
-## grammar: Увлекаться + instrumental
-Verbs ending in **-ся** often mean "to be into / to be busy with". **Увлекаться** and **заниматься** both take the instrumental:
-увлекаюсь музык**ой**, фотографи**ей**, шахмат**ами** · занимаюсь спорт**ом**.
-ex: Он увлекается историей. = He's into history.
-ex: Я увлекаюсь шахматами с детства. = I've loved chess since childhood.
+## grammar: Захоплюватися + instrumental
+Verbs ending in **-ся** often mean "to be into / to be busy with". **Захоплюватися** and **займатися** both take the instrumental:
+захоплююся музик**ою**, фотографі**єю**, шах**ами** · займаюся спорт**ом**.
+ex: Він захоплюється історією. = He's into history.
+ex: Я захоплююся шахами з дитинства. = I've loved chess since childhood.
 
 ## drills
-? Чем ты ___? | увлекаешься | увлекаюсь, увлекается, увлекаться | What are you into?
-  > увлекаюсь: Увлекаюсь is the я form. With ты use увлекаешься.
-  > увлекается: Увлекается is the он/она form. With ты use увлекаешься.
-  > увлекаться: Увлекаться is the infinitive. With ты use увлекаешься.
-? Я увлекаюсь ___. (фотография) | фотографией | фотография, фотографию, фотографии | I'm into photography.
-  > фотография: Увлекаться takes the instrumental: увлекаюсь фотографией.
-  > фотографию: Фотографию is the accusative. Увлекаться needs фотографией.
-  > фотографии: Фотографии is the genitive or prepositional. Увлекаться needs фотографией.
-? Нет, я переехала ___. | недавно | давно, долго, скоро | No, I moved recently.
-  > давно: Давно means "long ago". "Recently" is недавно.
-  > долго: Долго means "for a long time". "Recently" is недавно.
-  > скоро: Скоро means "soon" (future). With a past verb, "recently" is недавно.
-? Было приятно ___! | познакомиться | знакомый, знакомство, знаю | Nice to meet you!
-  > знакомый: Знакомый means "an acquaintance". After приятно use a verb: познакомиться.
-  > знакомство: Знакомство is a noun ("getting to know"). After приятно use the verb: познакомиться.
-  > знаю: Знаю is "I know". "Nice to meet you" is Приятно познакомиться.
+? Чим ти ___? | захоплюєшся | захоплююся, захоплюється, захоплюватися | What are you into?
+  > захоплююся: Захоплююся is the я form. With ти use захоплюєшся.
+  > захоплюється: Захоплюється is the він/вона form. With ти use захоплюєшся.
+  > захоплюватися: Захоплюватися is the infinitive. With ти use захоплюєшся.
+? Я захоплююся ___. (фотографія) | фотографією | фотографія, фотографію, фотографії | I'm into photography.
+  > фотографія: Захоплюватися takes the instrumental: захоплююся фотографією.
+  > фотографію: Фотографію is the accusative. Захоплюватися needs фотографією.
+  > фотографії: Фотографії is the genitive or locative. Захоплюватися needs фотографією.
+? Ні, я переїхала ___. | нещодавно | давно, довго, скоро | No, I moved recently.
+  > давно: Давно means "long ago". "Recently" is нещодавно.
+  > довго: Довго means "for a long time". "Recently" is нещодавно.
+  > скоро: Скоро means "soon" (future). With a past verb, "recently" is нещодавно.
+? Було приємно ___! | познайомитися | знайомий, знайомство, знаю | Nice to meet you!
+  > знайомий: Знайомий means "an acquaintance". After приємно use a verb: познайомитися.
+  > знайомство: Знайомство is a noun ("getting to know"). After приємно use the verb: познайомитися.
+  > знаю: Знаю is "I know". "Nice to meet you" is Приємно познайомитися.
 
 ## vocab
-давнО | for a long time; long ago | adverb
-переЕхать | to move (house) | verb
-недАвно | recently | adverb
-увлекАться | to be into, to be keen on | verb
-фотогрАфия | photography; photo | noun, f.
-Общий | common, shared | adjective | много общего = a lot in common
+захОплюватися | to be into, to be keen on | verb
+фотогрАфія | photography; photo | noun, f.
+спІльний | common, shared | adjective | багато спільного = a lot in common
 нОмер | number; hotel room | noun, m.
-познакОмиться | to get acquainted | verb
-с рАдостью | gladly | phrase
-написАть | to write | verb
+познайОмитися | to get acquainted | verb
+із рАдістю | gladly | phrase
+написАти | to write | verb
 
 # lesson a2-06 | travel | Getting around | Транспорт
 summary: Buy tickets, find the right bus or train, and understand announcements.
-intro: Russian separates going on foot (идти) from going by vehicle (ехать). You'll hear «Следующая станция…» on every metro ride.
+intro: Ukrainian separates going on foot (іти) from going by vehicle (їхати). You'll hear «Наступна станція…» on every metro ride.
 
 ## phrases: On the move
-Как|how доехать|to_get до|to вокзала?|the_station = How do I get to the train station?
-@formal Садитесь|get на|on автобус|bus номер|number пять.|five = Take bus number five.
-Где|where можно|can_one купить|buy билет?|ticket = Where can I buy a ticket?
-Сколько|how_much стоит|costs билет|ticket до|to Петербурга?|Petersburg = How much is a ticket to St Petersburg?
-Поезд|train отправляется|departs в|at девять|nine утра.|in_the_morning = The train leaves at 9 a.m.
-Нужно|(you)_need сделать|to_make пересадку.|transfer = You need to change.
-На|at какой|which станции|station выходить?|to_get_off = Which station do I get off at?
-Я|I еду|am_going на|by такси.|taxi = I'm going by taxi.
-Я|I опоздал{опоздала}|was_late на|for поезд.|train = I missed my train.
-Следующая|next станция|station —|(is) «Театральная».|Teatralnaya = Next station: Teatralnaya.
-  > You'll hear this announcement in the Moscow metro.
+Як|how доїхати|to_get до|to вокзалу?|the_station = How do I get to the train station?
+@formal Сідайте|get на|on автобус|bus номер|number п'ять.|five = Take bus number five.
+Де|where можна|can_one купити|buy квиток?|ticket = Where can I buy a ticket?
+Скільки|how_much коштує|costs квиток|ticket до|to Львова?|Lviv = How much is a ticket to Lviv?
+Потяг|train відправляється|departs о|at дев'ятій|nine ранку.|in_the_morning = The train leaves at 9 a.m.
+Треба|(you)_need зробити|to_make пересадку.|transfer = You need to change.
+На|at якій|which станції|station виходити?|to_get_off = Which station do I get off at?
+Я|I їду|am_going на|by таксі.|taxi = I'm going by taxi.
+Я|I запізнився{запізнилася}|was_late на|for потяг.|train = I missed my train.
+Наступна|next станція|station —|(is) «Театральна».|Teatralna = Next station: Teatralna.
+  > You'll hear this announcement in the Kyiv metro.
 
-## grammar: Идти or ехать?
-**Идти** = to go on foot; **ехать** = to go by vehicle. Transport takes **на** + prepositional: на автобусе, на поезде, на метро, на такси.
-**До** + genitive = "as far as / to": до вокзала, до центра.
-ex: Я иду на работу пешком. = I walk to work.
-ex: Я еду на работу на метро. = I take the metro to work.
+## grammar: Іти or їхати?
+**Іти** = to go on foot; **їхати** = to go by vehicle. Transport takes **на** + locative (на автобусі, на потязі, на метро, на таксі) — or just the instrumental: автобусом, потягом.
+**До** + genitive = "as far as / to": до вокзалу, до центру.
+ex: Я йду на роботу пішки. = I walk to work.
+ex: Я їду на роботу на метро. = I take the metro to work.
 
 ## drills
-? Как доехать до ___? (вокзал) | вокзала | вокзал, вокзалу, вокзале | How do I get to the station?
-  > вокзал: До takes the genitive: до вокзала.
-  > вокзалу: Вокзалу is the dative (к вокзалу). До needs вокзала.
-  > вокзале: Вокзале is the prepositional (на вокзале). До needs вокзала.
-? Я ___ на такси. | еду | иду, хожу, ходил | I'm going by taxi.
-  > иду: Иду is going on foot. By vehicle (на такси) use ехать: еду.
-  > хожу: Хожу is walking, regularly. In a taxi, right now: еду.
-  > ходил: Ходил is past and on foot. Now, by taxi: еду.
-? Нужно сделать ___. | пересадку | пересадка, пересадки, пересадкой | You need to change.
-  > пересадка: Сделать takes a direct object in the accusative: пересадку.
-  > пересадки: Пересадки is the genitive or plural. The object of сделать is пересадку.
-  > пересадкой: Пересадкой is the instrumental. The object of сделать is пересадку.
-? ___ станция — «Арбатская». | Следующая | Следующий, Следующее, Следующие | Next station: Arbatskaya.
-  > Следующий: Следующий is masculine. Станция is feminine: Следующая.
-  > Следующее: Следующее is neuter. Станция is feminine: Следующая.
-  > Следующие: Следующие is plural. One станция: Следующая.
+? Як доїхати до ___? (вокзал) | вокзалу | вокзал, вокзалові, вокзалі | How do I get to the station?
+  > вокзал: До takes the genitive: до вокзалу.
+  > вокзалові: Вокзалові is the dative. До needs вокзалу.
+  > вокзалі: Вокзалі is the locative (на вокзалі). До needs вокзалу.
+? Я ___ на таксі. | їду | іду, ходжу, ходив | I'm going by taxi.
+  > іду: Іду is going on foot. By vehicle (на таксі) use їхати: їду.
+  > ходжу: Ходжу is walking, regularly. In a taxi, right now: їду.
+  > ходив: Ходив is past and on foot. Now, by taxi: їду.
+? Треба зробити ___. | пересадку | пересадка, пересадки, пересадкою | You need to change.
+  > пересадка: Зробити takes a direct object in the accusative: пересадку.
+  > пересадки: Пересадки is the genitive or plural. The object of зробити is пересадку.
+  > пересадкою: Пересадкою is the instrumental. The object of зробити is пересадку.
+? ___ станція — «Арсенальна». | Наступна | Наступний, Наступне, Наступні | Next station: Arsenalna.
+  > Наступний: Наступний is masculine. Станція is feminine: Наступна.
+  > Наступне: Наступне is neuter. Станція is feminine: Наступна.
+  > Наступні: Наступні is plural. One станція: Наступна.
 
 ## vocab
-доЕхать | to get to (by vehicle) | verb
+доЇхати | to get to (by vehicle) | verb
 вокзАл | train station | noun, m.
 автОбус | bus | noun, m.
-билЕт | ticket | noun, m.
-пОезд | train | noun, m.
-отправлЯться | to depart | verb
+квитОк | ticket | noun, m.
+пОтяг | train | noun, m.
+відправлЯтися | to depart | verb
 пересАдка | transfer, change | noun, f.
-стАнция | station | noun, f.
-выходИть | to get off, to go out | verb
-таксИ | taxi | noun, n.
-опоздАть | to be late, to miss | verb
-слЕдующий | next | adjective
-Ехать | to go (by vehicle) | verb | я еду, ты едешь
-идтИ | to go (on foot) | verb | я иду, ты идёшь
+стАнція | station | noun, f.
+вихОдити | to get off, to go out | verb
+таксІ | taxi | noun, n.
+запізнИтися | to be late, to miss | verb
+настУпний | next | adjective
+Їхати | to go (by vehicle) | verb | я їду, ти їдеш
+ітИ | to go (on foot) | verb | я іду, ти ідеш
 
-# lesson a2-07 | hotels | At the hotel | В гостинице
+# lesson a2-07 | hotels | At the hotel | У готелі
 summary: Check in, ask about breakfast and report a problem with your room.
-intro: Hotel Russian is formal — you'll use вы throughout. «Номер» means both "room" and "number".
+intro: Hotel Ukrainian is formal — you'll use ви throughout. «Номер» means both "room" and "number".
 
 ## phrases: Check-in and stay
-@formal Здравствуйте,|hello у|by меня|me забронирован|booked номер.|room = Hello, I have a room booked.
-@formal Ваша|your фамилия?|surname = Your last name?
-На|for сколько|how_many ночей?|nights = For how many nights?
-На|for три|three ночи.|nights = For three nights.
-Завтрак|breakfast включён?|included = Is breakfast included?
-Да,|yes завтрак|breakfast с|from семи|seven до|until десяти.|ten = Yes, breakfast is from seven to ten.
-@formal Вот|here_is ваш|your ключ.|key = Here's your key.
-Номер|room на|on третьем|third этаже.|floor = The room is on the third floor.
-В|in номере|the_room не|not работает|works кондиционер.|air_conditioner = The air conditioning in my room isn't working.
-Во|at сколько|what_time нужно|(one)_must освободить|vacate номер?|the_room = What time is check-out?
-Можно|may_I оставить|leave вещи?|things = Can I leave my bags?
+@formal Добрий|good день,|day у|by мене|me заброньований|booked номер.|room = Hello, I have a room booked.
+@formal Ваше|your прізвище?|surname = Your last name?
+На|for скільки|how_many ночей?|nights = For how many nights?
+На|for три|three ночі.|nights = For three nights.
+Сніданок|breakfast включений?|included = Is breakfast included?
+Так,|yes сніданок|breakfast із|from сьомої|seven до|until десятої.|ten = Yes, breakfast is from seven to ten.
+@formal Ось|here_is ваш|your ключ.|key = Here's your key.
+Номер|room на|on третьому|third поверсі.|floor = The room is on the third floor.
+У|in номері|the_room не|not працює|works кондиціонер.|air_conditioner = The air conditioning in my room isn't working.
+О|at котрій|what_time треба|(one)_must звільнити|vacate номер?|the_room = What time is check-out?
+Можна|may_I залишити|leave речі?|things = Can I leave my bags?
 
 ## grammar: On the third floor
-"On the … floor" uses **на** + prepositional of the ordinal number: на перв**ом**, втор**ом**, трет**ьем**, пят**ом** этаже.
-**С … до …** + genitive gives a time range: с семи до десяти, с девяти до шести.
-ex: Ресторан работает с восьми до одиннадцати. = The restaurant is open from eight to eleven.
-ex: Мой номер на пятом этаже. = My room is on the fifth floor.
+"On the … floor" uses **на** + the locative of the ordinal: на перш**ому**, друг**ому**, трет**ьому**, п'ят**ому** поверсі.
+**З … до …** + genitive gives a time range, with ordinals: з сьомої до десятої, з дев'ятої до шостої.
+ex: Ресторан працює з восьмої до одинадцятої. = The restaurant is open from eight to eleven.
+ex: Мій номер на п'ятому поверсі. = My room is on the fifth floor.
 
 ## drills
-? Номер на третьем ___. | этаже | этаж, этажа, этажом | The room is on the third floor.
-  > этаж: На for location ("on") takes the prepositional: на этаже.
-  > этажа: Этажа is the genitive. Location with на needs этаже.
-  > этажом: Этажом is the instrumental (под этажом). "On the floor" is на этаже.
-? Завтрак с семи до ___. | десяти | десять, десятью, десятый | Breakfast is from seven to ten.
-  > десять: До takes the genitive: до десяти.
-  > десятью: Десятью is the instrumental. До needs десяти.
-  > десятый: Десятый is "tenth". "Until ten" is до десяти.
-? На сколько ___? | ночей | ночь, ночи, ночью | For how many nights?
-  > ночь: After сколько use the genitive plural: сколько ночей.
-  > ночи: Ночи follows 2–4 (две ночи). After сколько: ночей.
-  > ночью: Ночью means "at night". After сколько: ночей.
-? У меня ___ номер. | забронирован | забронировать, бронь, забронирую | I have a room booked.
-  > забронировать: Забронировать is the infinitive "to book". "Is booked" is the short form: забронирован.
-  > бронь: Бронь is the noun "a booking". "A room is booked" is номер забронирован.
-  > забронирую: Забронирую is "I will book". Already booked: забронирован.
+? Номер на третьому ___. | поверсі | поверх, поверху, поверхом | The room is on the third floor.
+  > поверх: На for location ("on") takes the locative: на поверсі. Notice х changes to с.
+  > поверху: Поверху is the genitive. Location with на needs поверсі.
+  > поверхом: Поверхом is the instrumental. "On the floor" is на поверсі.
+? Сніданок із сьомої до ___. | десятої | десята, десятою, десять | Breakfast is from seven to ten.
+  > десята: До takes the genitive: до десятої.
+  > десятою: Десятою is the instrumental. До needs десятої.
+  > десять: Десять is the plain number. Clock times use ordinals: до десятої.
+? На скільки ___? | ночей | ніч, ночі, ніччю | For how many nights?
+  > ніч: After скільки use the genitive plural: скільки ночей.
+  > ночі: Ночі follows 2–4 (дві ночі). After скільки: ночей.
+  > ніччю: Ніччю is the instrumental. After скільки: ночей.
+? У мене ___ номер. | заброньований | забронювати, бронь, забронюю | I have a room booked.
+  > забронювати: Забронювати is the infinitive "to book". "Booked" is the adjective: заброньований.
+  > бронь: Бронь is the noun "a booking". "A booked room" is заброньований номер.
+  > забронюю: Забронюю is "I will book". Already booked: заброньований.
 
 ## vocab
-гостИница | hotel | noun, f.
-забронИровать | to book, to reserve | verb
-фамИлия | surname | noun, f.
-ночь | night | noun, f.
-зАвтрак | breakfast | noun, m.
-включЁн | included; switched on | short adjective
+готЕль | hotel | noun, m.
+забронювАти | to book, to reserve | verb
+прІзвище | surname | noun, n.
+ніч | night | noun, f.
+вклЮчений | included; switched on | adjective
 ключ | key | noun, m.
-этАж | floor, storey | noun, m.
-кондиционЕр | air conditioner | noun, m.
-освободИть | to free, to vacate | verb
-остАвить | to leave | verb
-вЕщи | things, belongings | noun, plural
+пОверх | floor, storey | noun, m.
+кондиціонЕр | air conditioner | noun, m.
+звільнИти | to free, to vacate | verb
+залИшити | to leave | verb
+рЕчі | things, belongings | noun, plural
 
-# lesson a2-08 | fitness | At the gym | В спортзале
+# lesson a2-08 | fitness | At the gym | У спортзалі
 summary: Talk about exercise, your workout and how you feel afterwards.
-intro: «Заниматься» + instrumental means "to do (a sport)". And Russians say «я устал» — "I got tired" — to mean "I'm tired".
+intro: «Займатися» + instrumental means "to do (a sport)". And Ukrainians say «я втомився» — "I got tired" — to mean "I'm tired".
 
 ## phrases: Working out
-Я|I хожу|go в|to спортзал|the_gym три|three раза|times в|a неделю.|week = I go to the gym three times a week.
-Я|I бегаю|run по|in утрам.|the_mornings = I run in the mornings.
-Сколько|how_many подходов?|sets = How many sets?
+Я|I ходжу|go в|to спортзал|the_gym тричі|three_times на|a тиждень.|week = I go to the gym three times a week.
+Я|I бігаю|run щоранку.|every_morning = I run every morning.
+Скільки|how_many підходів?|sets = How many sets?
 Три|three по|of десять.|ten = Three sets of ten.
-Мне|to_me нужно|need размяться.|to_warm_up = I need to warm up.
-У|by меня|me болят|ache ноги|legs после|after тренировки.|the_workout = My legs hurt after the workout.
-Ты|you занимаешься|do спортом?|sport = Do you do any sports?
-Я|I занимаюсь|do йогой.|yoga = I do yoga.
-Давай|let's тренироваться|train вместе!|together = Let's train together!
-Я|I устал{устала}.|got_tired = I'm tired.
+Мені|to_me треба|need розім'ятися.|to_warm_up = I need to warm up.
+У|by мене|me болять|ache ноги|legs після|after тренування.|the_workout = My legs hurt after the workout.
+Ти|you займаєшся|do спортом?|sport = Do you do any sports?
+Я|I займаюся|do йогою.|yoga = I do yoga.
+Давай|let's тренуватися|train разом!|together = Let's train together!
+Я|I втомився{втомилася}.|got_tired = I'm tired.
   > The past tense here describes your state now.
-Ещё|another один|one раз!|time = One more time!
+Ще|another один|one раз!|time = One more time!
 
 ## grammar: How often?
-**Раз в неделю / в месяц** = "once a week / a month"; два, три, четыре **раза**; пять **раз**.
-**По утрам / по вечерам** = "in the mornings / evenings" (habitually).
-**Заниматься** + instrumental: спорт**ом**, йог**ой**, плавани**ем**.
-ex: Я плаваю два раза в неделю. = I swim twice a week.
-ex: Она занимается бегом. = She runs (does running).
+**Раз на тиждень / на місяць** = "once a week / a month"; два, три, чотири **рази**; п'ять **разів**. Ukrainians also say **двічі** (twice) and **тричі** (three times).
+**Щоранку / щовечора** = "every morning / evening".
+**Займатися** + instrumental: спорт**ом**, йог**ою**, плаванн**ям**.
+ex: Я плаваю двічі на тиждень. = I swim twice a week.
+ex: Вона займається бігом. = She runs (does running).
 
 ## drills
-? Я хожу в спортзал три ___ в неделю. | раза | раз, разу, разом | I go to the gym three times a week.
-  > раз: Раз follows 1 and 5 and up (пять раз). After три: раза.
-  > разу: Разу is the dative (ни разу — not once). After три: раза.
-  > разом: Разом means "all at once". After три: раза.
-? Ты занимаешься ___? | спортом | спорт, спорта, спорте | Do you do any sports?
-  > спорт: Заниматься takes the instrumental: заниматься спортом.
-  > спорта: Спорта is the genitive. Заниматься needs спортом.
-  > спорте: Спорте is the prepositional (о спорте). Заниматься needs спортом.
-? У меня ___ ноги. | болят | болит, болеть, болела | My legs hurt.
-  > болит: Болит is for one thing (болит голова). Ноги is plural: болят.
-  > болеть: Болеть is the infinitive. A plural subject needs болят.
-  > болела: Болела is past and feminine singular. Present, plural: болят.
-? Я ___. (I'm tired — a woman) | устала | устал, устаю, устать | I'm tired.
-  > устал: Устал is what a man says. A woman says устала.
-  > устаю: Устаю is "I get tired" (usually). "I'm tired" right now is устала.
-  > устать: Устать is the infinitive. A woman says устала.
+? Я ходжу в спортзал три ___ на тиждень. | рази | раз, разу, разів | I go to the gym three times a week.
+  > раз: Раз follows 1 (один раз). After три: рази.
+  > разу: Разу is the genitive (жодного разу — not once). After три: рази.
+  > разів: Разів follows 5 and up (п'ять разів). After три: рази.
+? Ти займаєшся ___? | спортом | спорт, спорту, спорті | Do you do any sports?
+  > спорт: Займатися takes the instrumental: займатися спортом.
+  > спорту: Спорту is the genitive. Займатися needs спортом.
+  > спорті: Спорті is the locative (у спорті). Займатися needs спортом.
+? У мене ___ ноги. | болять | болить, боліти, боліла | My legs hurt.
+  > болить: Болить is for one thing (болить голова). Ноги is plural: болять.
+  > боліти: Боліти is the infinitive. A plural subject needs болять.
+  > боліла: Боліла is past and feminine singular. Present, plural: болять.
+? Я ___. (I'm tired — a woman) | втомилася | втомився, втомлююся, втомитися | I'm tired.
+  > втомився: Втомився is what a man says. A woman says втомилася.
+  > втомлююся: Втомлююся is "I get tired" (usually). "I'm tired" right now is втомилася.
+  > втомитися: Втомитися is the infinitive. A woman says втомилася.
 
 ## vocab
 спортзАл | gym | noun, m.
-бЕгать | to run | verb
-раз | time, occasion | noun, m. | раз в неделю = once a week
-недЕля | week | noun, f.
-подхОд | set (exercise); approach | noun, m.
-размЯться | to warm up | verb
-болЕть | to hurt, to ache | verb | болит / болят
+бІгати | to run | verb
+раз | time, occasion | noun, m. | раз на тиждень = once a week
+підхІд | set (exercise); approach | noun, m.
+розім'Ятися | to warm up | verb
+болІти | to hurt, to ache | verb | болить / болять
 ногА | leg, foot | noun, f.
-тренирОвка | workout, training | noun, f.
-занимАться | to do, to practice | verb | Takes the instrumental.
-вмЕсте | together | adverb
-устАть | to get tired | verb
+тренувАння | workout, training | noun, n.
+тренувАтися | to train | verb
+двІчі | twice | adverb
+трИчі | three times | adverb
 
-# lesson a2-09 | health | At the doctor's | У врача
+# lesson a2-09 | health | At the doctor's | У лікаря
 summary: Make an appointment, describe symptoms and understand the doctor's advice.
-intro: Pain is something that "hurts at you": «у меня болит голова». The verb agrees with what hurts.
+intro: Pain is something that "hurts at you": «у мене болить голова». The verb agrees with what hurts.
 
 ## dialogue: An appointment
-Анна: Мне|to_me нужно|need записаться|to_book к|to врачу.|the_doctor = I need to make a doctor's appointment.
-Врач: Что|what вас|you беспокоит?|is_bothering = What seems to be the problem?
-Анна: У|by меня|me болит|aches голова.|head = I have a headache.
-Анна: И|and ещё|also температура|temperature и|and кашель.|cough = And I have a fever and a cough.
-Врач: Как|how давно?|long = For how long?
-Анна: Со|since вчерашнего|yesterday's дня.|day = Since yesterday.
-Врач: Принимайте|take это|this лекарство|medicine три|three раза|times в|a день.|day = Take this medicine three times a day.
+Анна: Мені|to_me треба|need записатися|to_book до|to лікаря.|the_doctor = I need to make a doctor's appointment.
+Лікар: Що|what вас|you турбує?|is_bothering = What seems to be the problem?
+Анна: У|by мене|me болить|aches голова.|head = I have a headache.
+Анна: І|and ще|also температура|temperature і|and кашель.|cough = And I have a fever and a cough.
+Лікар: Як|how давно?|long = For how long?
+Анна: Із|since учорашнього|yesterday's дня.|day = Since yesterday.
+Лікар: Приймайте|take ці|these ліки|medicine тричі|three_times на|a день.|day = Take this medicine three times a day.
 
 ## phrases: Afterwards
-Где|where ближайшая|nearest аптека?|pharmacy = Where's the nearest pharmacy?
-Мне|to_me уже|already лучше.|better = I feel better already.
-У|by меня|me болит|aches горло.|throat = I have a sore throat.
-Выздоравливай!|get_well = Get well soon!
+Де|where найближча|nearest аптека?|pharmacy = Where's the nearest pharmacy?
+Мені|to_me вже|already краще.|better = I feel better already.
+У|by мене|me болить|aches горло.|throat = I have a sore throat.
+Одужуй!|get_well = Get well soon!
 
 ## grammar: What hurts?
-**У меня болит** + one thing: голова, горло, живот. **У меня болят** + several: ноги, глаза, зубы.
-**Записаться к** + dative = "to make an appointment with": к врачу, к стоматологу.
-ex: У него болит спина. = His back hurts.
-ex: Я записалась к врачу на завтра. = I've booked a doctor's appointment for tomorrow.
+**У мене болить** + one thing: голова, горло, живіт. **У мене болять** + several: ноги, очі, зуби.
+**Записатися до** + genitive = "to make an appointment with": до лікаря, до стоматолога.
+ex: У нього болить спина. = His back hurts.
+ex: Я записалася до лікаря на завтра. = I've booked a doctor's appointment for tomorrow.
 
 ## drills
-? У меня ___ голова. | болит | болят, болею, больно | I have a headache.
-  > болят: Болят is plural. Голова is one thing: болит.
-  > болею: Болею is "I'm ill". With голова as the subject: болит.
-  > больно: Больно is "it hurts" (мне больно). With голова as the subject: болит.
-? У меня ___ глаза. | болят | болит, болеет, болел | My eyes hurt.
-  > болит: Болит is singular. Глаза is plural: болят.
-  > болеет: Болеет is "is ill" (about a person). Body parts hurt: болят.
-  > болел: Болел is past and masculine singular. Present, plural: болят.
-? Мне нужно записаться к ___. | врачу | врач, врача, врачом | I need to see a doctor.
-  > врач: К ("to someone") takes the dative: к врачу.
-  > врача: Врача is the genitive or accusative. К needs врачу.
-  > врачом: Врачом is the instrumental (с врачом). К needs врачу.
-? Мне уже ___. | лучше | хорошо, лучший, хороший | I feel better already.
-  > хорошо: Хорошо is "good, fine". Уже ("already") points to a change: лучше, "better".
-  > лучший: Лучший is the adjective "the best". With мне use the adverb: лучше.
-  > хороший: Хороший is an adjective. With мне use лучше.
+? У мене ___ голова. | болить | болять, хворію, боляче | I have a headache.
+  > болять: Болять is plural. Голова is one thing: болить.
+  > хворію: Хворію is "I'm ill". With голова as the subject: болить.
+  > боляче: Боляче is "it hurts" (мені боляче). With голова as the subject: болить.
+? У мене ___ очі. | болять | болить, хворіє, болів | My eyes hurt.
+  > болить: Болить is singular. Очі is plural: болять.
+  > хворіє: Хворіє is "is ill" (about a person). Body parts hurt: болять.
+  > болів: Болів is past and masculine singular. Present, plural: болять.
+? Мені треба записатися до ___. | лікаря | лікар, лікарю, лікарем | I need to see a doctor.
+  > лікар: До takes the genitive: до лікаря.
+  > лікарю: Лікарю is the dative — or what you say when you speak to the doctor. До needs лікаря.
+  > лікарем: Лікарем is the instrumental (з лікарем). До needs лікаря.
+? Мені вже ___. | краще | добре, кращий, хороший | I feel better already.
+  > добре: Добре is "good, fine". Вже ("already") points to a change: краще, "better".
+  > кращий: Кращий is the adjective "better". With мені use the adverb: краще.
+  > хороший: Хороший is an adjective. With мені use краще.
 
 ## vocab
-записАться | to sign up, to book | verb
-беспокОить | to bother, to worry | verb
+записАтися | to sign up, to book | verb
+турбувАти | to bother, to worry | verb
 головА | head | noun, f.
 гОрло | throat | noun, n.
 температУра | temperature, fever | noun, f.
 кАшель | cough | noun, m.
-лекАрство | medicine | noun, n.
-аптЕка | pharmacy | noun, f.
-лУчше | better | adverb
-выздорАвливать | to get well | verb
-принимАть | to take (medicine) | verb
+лІки | medicine | noun, plural
+одУжувати | to get well | verb
+приймАти | to take (medicine) | verb
+хворІти | to be ill | verb
 
-# lesson a2-10 | phone | On the phone | По телефону
+# lesson a2-10 | phone | On the phone | Телефоном
 summary: Answer the phone, ask for someone, leave a message and handle a bad line.
-intro: Russians answer with «Алло!». Calling someone takes the dative: звонить кому? — мне, тебе, Анне.
+intro: Ukrainians answer with «Алло!» or «Слухаю!». Calling someone takes the dative: дзвонити кому? — мені, тобі, Анні.
 
 ## phrases: Phone calls
 Алло!|hello = Hello? (answering the phone)
-@formal Здравствуйте,|hello можно|may_I Анну?|Anna = Hello, may I speak to Anna?
-Её|her сейчас|now нет.|isn't_here = She's not in right now.
-Что-нибудь|anything передать?|to_pass_on = Can I take a message?
-@formal Перезвоните,|call_back пожалуйста,|please позже.|later = Please call back later.
-Вас|you плохо|badly слышно.|audible = I can't hear you well.
-Я|I тебе|to_you перезвоню.|will_call_back = I'll call you back.
-Кто|who это?|this = Who's this?
-@formal Вы|you ошиблись|made_a_mistake номером.|number = You've got the wrong number.
-Я|I не|not могу|can сейчас|now говорить.|talk = I can't talk right now.
-Позвони|call мне|me вечером.|in_the_evening = Call me tonight.
+@formal Добрий|good день,|day можна|may_I Анну?|Anna = Hello, may I speak to Anna?
+Її|her зараз|now немає.|isn't_here = She's not in right now.
+Щось|something передати?|to_pass_on = Can I take a message?
+@formal Передзвоніть,|call_back будь|be ласка,|kind пізніше.|later = Please call back later.
+Вас|you погано|badly чути.|heard = I can't hear you well.
+Я|I тобі|to_you передзвоню.|will_call_back = I'll call you back.
+Хто|who це?|this = Who's this?
+@formal Ви|you помилилися|made_a_mistake номером.|number = You've got the wrong number.
+Я|I не|not можу|can зараз|now говорити.|talk = I can't talk right now.
+Подзвони|call мені|me ввечері.|in_the_evening = Call me tonight.
 
 ## grammar: Calling someone
-**Звонить / позвонить** take the dative: позвони **мне**, я позвоню **тебе**, позвоните **Анне**.
-**Её нет / его нет** = "she / he isn't here" (нет + genitive).
-ex: Я позвоню тебе завтра. = I'll call you tomorrow.
-ex: Мамы нет дома. = Mom isn't home.
+**Дзвонити / подзвонити** take the dative: подзвони **мені**, я подзвоню **тобі**, подзвоніть **Анні**.
+**Її немає / його немає** = "she / he isn't here" (немає + genitive).
+ex: Я подзвоню тобі завтра. = I'll call you tomorrow.
+ex: Мами немає вдома. = Mom isn't home.
 
 ## drills
-? Позвони ___ вечером. | мне | меня, я, мной | Call me in the evening.
-  > меня: Звонить takes the dative ("to me"): позвони мне.
-  > я: Я is "I" (the subject). "Call me" is позвони мне.
-  > мной: Мной is the instrumental (со мной). Звонить needs мне.
-? Её сейчас ___. | нет | не, нету, ни | She's not here right now.
-  > не: Не negates a verb or word. "Isn't here" is нет: её нет.
-  > нету: Нету is very colloquial. Standard Russian says её нет.
-  > ни: Ни means "not even, neither". "She isn't here" is её нет.
-? Вас плохо ___. | слышно | слышу, слышать, слышный | I can't hear you well.
-  > слышу: Слышу needs я (я вас плохо слышу). With no subject, use слышно.
-  > слышать: Слышать is the infinitive. The impersonal "can be heard" is слышно.
-  > слышный: Слышный is an adjective. The impersonal form is слышно.
-? Я тебе ___. | перезвоню | перезвонишь, перезвонит, перезвонить | I'll call you back.
-  > перезвонишь: Перезвонишь is the ты form. With я use перезвоню.
-  > перезвонит: Перезвонит is the он/она form. With я use перезвоню.
-  > перезвонить: Перезвонить is the infinitive. With я use перезвоню.
+? Подзвони ___ ввечері. | мені | мене, я, мною | Call me in the evening.
+  > мене: Дзвонити takes the dative ("to me"): подзвони мені.
+  > я: Я is "I" (the subject). "Call me" is подзвони мені.
+  > мною: Мною is the instrumental (зі мною). Дзвонити needs мені.
+? Її зараз ___. | немає | не, ні, нічого | She's not here right now.
+  > не: Не negates a verb or word. "Isn't here" is немає: її немає.
+  > ні: Ні means "no". "She isn't here" is її немає.
+  > нічого: Нічого means "nothing". "She isn't here" is її немає.
+? Вас погано ___. | чути | чую, чує, чуєте | I can't hear you well.
+  > чую: Чую needs я (я вас погано чую). With no subject, use чути.
+  > чує: Чує is the він/вона form. The impersonal "can be heard" is чути.
+  > чуєте: Чуєте is "you hear". "You can be heard" is вас чути.
+? Я тобі ___. | передзвоню | передзвониш, передзвонить, передзвонити | I'll call you back.
+  > передзвониш: Передзвониш is the ти form. With я use передзвоню.
+  > передзвонить: Передзвонить is the він/вона form. With я use передзвоню.
+  > передзвонити: Передзвонити is the infinitive. With я use передзвоню.
 
 ## vocab
 аллО | hello (on the phone) | interjection
-передАть | to pass on | verb
-перезвонИть | to call back | verb
-пОзже | later | adverb
-слЫшно | audible | adverb | Вас плохо слышно = I can't hear you well.
-плОхо | badly | adverb
-ошибИться | to make a mistake | verb
-звонИть | to call, to ring | verb | Takes the dative.
+передАти | to pass on | verb
+передзвонИти | to call back | verb
+пІзніше | later | adverb
+чУти | to hear; (can be) heard | verb | Вас погано чути = I can't hear you well.
+помилИтися | to make a mistake | verb
+дзвонИти | to call, to ring | verb | Takes the dative.
 
-# lesson a2-11 | grammar | The past tense | Прошедшее время
+# lesson a2-11 | grammar | The past tense | Минулий час
 summary: Talk about what happened — and choose the masculine or feminine form.
-intro: The Russian past tense is simple: one form per gender. It agrees with who did the action, so a man and a woman say "I played" differently.
+intro: The Ukrainian past tense is simple: one form per gender. It agrees with who did the action, so a man and a woman say "I played" differently.
 
 ## phrases: What happened
-Вчера|yesterday я|I играл{играла}|played в|(at) шахматы.|chess = Yesterday I played chess.
-Он|he выиграл,|won а|and она|she проиграла.|lost = He won, and she lost.
-Мы|we играли|played весь|the_whole вечер.|evening = We played all evening.
-Где|where ты|you был{была}?|were = Where were you?
-Я|I был{была}|was в|in Москве.|Moscow = I was in Moscow.
-Было|it_was интересно!|interesting = It was interesting!
-Партия|the_game была|was длинной.|long = The game was long.
-Кто|who выиграл?|won = Who won?
-Я|I не|not видел{видела}|saw этот|this фильм.|film = I haven't seen this film.
+Учора|yesterday я|I грав{грала}|played в|(at) шахи.|chess = Yesterday I played chess.
+Він|he виграв,|won а|and вона|she програла.|lost = He won, and she lost.
+Ми|we грали|played весь|the_whole вечір.|evening = We played all evening.
+Де|where ти|you був{була}?|were = Where were you?
+Я|I був{була}|was у|in Києві.|Kyiv = I was in Kyiv.
+Було|it_was цікаво!|interesting = It was interesting!
+Партія|the_game була|was довгою.|long = The game was long.
+Хто|who виграв?|won = Who won?
+Я|I не|not бачив{бачила}|saw цей|this фільм.|film = I haven't seen this film.
 
-## grammar: -л, -ла, -ло, -ли
-Remove **-ть** and add **-л** (masculine), **-ла** (feminine), **-ло** (neuter) or **-ли** (plural). The ending shows the gender of the subject, not the person: я играл (a man), я играла (a woman), ты играла (to a woman).
-"To be" in the past: был, была, было, были. Note the stress: была́, but бы́ло, бы́ли.
-ex: Он читал. Она читала. Они читали. = He read. She read. They read.
-ex: Ты была дома? = Were you at home? (to a woman)
+## grammar: -в, -ла, -ло, -ли
+Remove **-ти** and add **-в** (masculine), **-ла** (feminine), **-ло** (neuter) or **-ли** (plural). The ending shows the gender of the subject, not the person: я грав (a man), я грала (a woman), ти грала (to a woman).
+"To be" in the past: був, була, було, були. Note the stress on the ending: була́, було́, були́.
+ex: Він читав. Вона читала. Вони читали. = He read. She read. They read.
+ex: Ти була вдома? = Were you at home? (to a woman)
 
 ## drills
-? Вчера она ___ в шахматы. | играла | играл, играли, играло | Yesterday she played chess.
-  > играл: Играл is the past for он. With она use играла.
-  > играли: Играли is the plural past (мы, они). With она use играла.
-  > играло: Играло is the neuter past (оно). With она use играла.
-? Мы ___ весь вечер. | играли | играл, играла, играем | We played all evening.
-  > играл: Играл is the past for он. Мы takes the plural: играли.
-  > играла: Играла is the past for она. Мы takes the plural: играли.
-  > играем: Играем is present ("we play"). This sentence is about the past: играли.
-? Где ты ___? (to a man) | был | была, было, были | Where were you?
-  > была: Была is the past for a woman. To a man: был.
-  > было: Было is the neuter past (оно). To a man: был.
-  > были: Были is plural (or polite вы). To a man, with ты: был.
-? Это ___ интересно! | было | был, была, были | That was interesting!
-  > был: Был is masculine. Это … интересно is impersonal, so use the neuter: было.
-  > была: Была is feminine. The impersonal form is было.
-  > были: Были is plural. The impersonal form is было.
+? Учора вона ___ в шахи. | грала | грав, грали, грало | Yesterday she played chess.
+  > грав: Грав is the past for він. With вона use грала.
+  > грали: Грали is the plural past (ми, вони). With вона use грала.
+  > грало: Грало is the neuter past (воно). With вона use грала.
+? Ми ___ весь вечір. | грали | грав, грала, граємо | We played all evening.
+  > грав: Грав is the past for він. Ми takes the plural: грали.
+  > грала: Грала is the past for вона. Ми takes the plural: грали.
+  > граємо: Граємо is present ("we play"). This sentence is about the past: грали.
+? Де ти ___? (to a man) | був | була, було, були | Where were you?
+  > була: Була is the past for a woman. To a man: був.
+  > було: Було is the neuter past (воно). To a man: був.
+  > були: Були is plural (or polite ви). To a man, with ти: був.
+? Це ___ цікаво! | було | був, була, були | That was interesting!
+  > був: Був is masculine. Це … цікаво is impersonal, so use the neuter: було.
+  > була: Була is feminine. The impersonal form is було.
+  > були: Були is plural. The impersonal form is було.
 
 ## vocab
-вЫиграть | to win | verb
-проигрАть | to lose (a game) | verb
-весь | all, the whole | pronoun | вся, всё, все
-был | was | verb | была, было, были
-интерЕсно | interesting | adverb
-длИнный | long | adjective
-вИдеть | to see | verb
-позавчерА | the day before yesterday | adverb
+вИграти | to win | verb
+програтИ | to lose (a game) | verb
+весь | all, the whole | pronoun | вся, все, всі
+був | was | verb | була, було, були
+цікАво | interesting | adverb
+дОвгий | long | adjective
+бАчити | to see | verb
+позавчОра | the day before yesterday | adverb
 
-# lesson a2-12 | grammar | The future | Будущее время
-summary: Say what you will do — and meet verb aspect, the heart of Russian grammar.
-intro: Russian has two futures. «Я буду играть» describes the activity; «я сыграю» promises a single completed game.
+# lesson a2-12 | grammar | The future | Майбутній час
+summary: Say what you will do — and meet verb aspect, the heart of Ukrainian grammar.
+intro: Ukrainian has two futures. «Я буду грати» describes the activity; «я зіграю» promises a single completed game.
 
 ## phrases: Plans and promises
-Завтра|tomorrow я|I буду|will работать.|work = Tomorrow I'll be working.
-Что|what ты|you будешь|will делать|do вечером?|tonight = What will you do tonight?
-Я|I буду|will смотреть|watch фильм.|a_film = I'll watch a movie.
-Я|I обязательно|definitely выиграю!|will_win = I'll definitely win!
-Мы|we сыграем|will_play завтра.|tomorrow = We'll play tomorrow.
-После|after работы|work я|I пойду|will_go домой.|home = After work I'll go home.
-Летом|in_summer мы|we поедем|will_go на|to_the море.|sea = In summer we'll go to the seaside.
-Я|I позвоню|will_call тебе|you завтра.|tomorrow = I'll call you tomorrow.
-Скоро|soon будет|will_be дождь.|rain = It's going to rain soon.
+Завтра|tomorrow я|I буду|will працювати.|work = Tomorrow I'll be working.
+Що|what ти|you будеш|will робити|do ввечері?|tonight = What will you do tonight?
+Я|I буду|will дивитися|watch фільм.|a_film = I'll watch a movie.
+Я|I обов'язково|definitely виграю!|will_win = I'll definitely win!
+Ми|we зіграємо|will_play завтра.|tomorrow = We'll play tomorrow.
+Після|after роботи|work я|I піду|will_go додому.|home = After work I'll go home.
+Улітку|in_summer ми|we поїдемо|will_go на|to_the море.|sea = In summer we'll go to the seaside.
+Я|I подзвоню|will_call тобі|you завтра.|tomorrow = I'll call you tomorrow.
+Скоро|soon буде|will_be дощ.|rain = It's going to rain soon.
 
 ## grammar: Two futures
-**Imperfective** verbs (process, repetition) form the future with **буду** + infinitive: я буду играть, ты будешь читать.
-**Perfective** verbs (one complete result) simply conjugate: я сыграю, я выиграю, я позвоню, я сделаю.
-Most verbs come in pairs: играть / сыграть, делать / сделать, звонить / позвонить, писать / написать.
-ex: Я буду писать письмо весь вечер. = I'll be writing the letter all evening.
-ex: Я напишу письмо и пойду спать. = I'll write the letter and go to bed.
+**Imperfective** verbs (process, repetition) form the future with **буду** + infinitive: я буду грати, ти будеш читати. Ukrainian also has a one-word form: гратиму, читатимеш.
+**Perfective** verbs (one complete result) simply conjugate: я зіграю, я виграю, я подзвоню, я зроблю.
+Most verbs come in pairs: грати / зіграти, робити / зробити, дзвонити / подзвонити, писати / написати.
+ex: Я буду писати листа весь вечір. = I'll be writing the letter all evening.
+ex: Я напишу листа і піду спати. = I'll write the letter and go to bed.
 
 ## drills
-? Завтра я ___ работать. | буду | будешь, будет, был | Tomorrow I'll be working.
-  > будешь: Будешь is the ты form. With я use буду.
-  > будет: Будет is the он/она form. With я use буду.
-  > был: Был is past. Завтра (tomorrow) needs the future: буду.
-? Я обязательно ___! (win) | выиграю | выигрываю, выиграл, выиграть | I'll definitely win!
-  > выигрываю: Выигрываю is present ("I'm winning, I usually win"). One future win is выиграю.
-  > выиграл: Выиграл is past ("I won"). "I'll win" is выиграю.
-  > выиграть: Выиграть is the infinitive. With я use выиграю.
-? Летом мы ___ на море. | поедем | едем, ездили, поехали | In summer we'll go to the seaside.
-  > едем: Едем is present ("we're on our way"). "We'll go in summer" is поедем.
-  > ездили: Ездили is past ("we went and came back"). For the future: поедем.
-  > поехали: Поехали is past (or "let's go!"). For the future: поедем.
-? Я ___ тебе завтра. | позвоню | звоню, позвонил, звонил | I'll call you tomorrow.
-  > звоню: Звоню is present ("I'm calling"). Завтра needs the future: позвоню.
-  > позвонил: Позвонил is past ("I called"). For the future: позвоню.
-  > звонил: Звонил is past. For the future: позвоню.
+? Завтра я ___ працювати. | буду | будеш, буде, був | Tomorrow I'll be working.
+  > будеш: Будеш is the ти form. With я use буду.
+  > буде: Буде is the він/вона form. With я use буду.
+  > був: Був is past. Завтра (tomorrow) needs the future: буду.
+? Я обов'язково ___! (win) | виграю | виграв, виграти, виграєш | I'll definitely win!
+  > виграв: Виграв is past ("I won"). "I'll win" is виграю.
+  > виграти: Виграти is the infinitive. With я use виграю.
+  > виграєш: Виграєш is the ти form. With я use виграю.
+? Улітку ми ___ на море. | поїдемо | їдемо, їздили, поїхали | In summer we'll go to the seaside.
+  > їдемо: Їдемо is present ("we're on our way"). "We'll go in summer" is поїдемо.
+  > їздили: Їздили is past ("we went and came back"). For the future: поїдемо.
+  > поїхали: Поїхали is past (or "let's go!"). For the future: поїдемо.
+? Я ___ тобі завтра. | подзвоню | дзвоню, подзвонив, дзвонив | I'll call you tomorrow.
+  > дзвоню: Дзвоню is present ("I'm calling"). Завтра needs the future: подзвоню.
+  > подзвонив: Подзвонив is past ("I called"). For the future: подзвоню.
+  > дзвонив: Дзвонив is past. For the future: подзвоню.
 
 ## vocab
 зАвтра | tomorrow | adverb
-бУду | (I) will | verb | будешь, будет, будем, будете, будут
-обязАтельно | definitely, without fail | adverb
-пойтИ | to go (set off on foot) | verb | я пойду
-поЕхать | to go (set off by vehicle) | verb | я поеду
+бУду | (I) will | verb | будеш, буде, будемо, будете, будуть
+обов'Язково | definitely, without fail | adverb
+пітИ | to go (set off on foot) | verb | я піду
+поЇхати | to go (set off by vehicle) | verb | я поїду
 мОре | sea | noun, n.
 скОро | soon | adverb
-сдЕлать | to do, to make (perfective) | verb
-позвонИть | to call (perfective) | verb
+зробИти | to do, to make (perfective) | verb
+подзвонИти | to call (perfective) | verb
 
-# lesson a2-13 | chess_talk | Why that move? | Почему ты так сыграл?
+# lesson a2-13 | chess_talk | Why that move? | Чому ти так зіграв?
 summary: Ask about a move, explain your plan and react to your opponent's ideas.
-intro: In chess Russian, the pieces are treated as living things: you protect "короля" and attack "ферзя". You'll also meet свой — "one's own".
+intro: In chess Ukrainian, the pieces are treated as living things: you protect "короля" and attack "ферзя". You'll also meet свій — "one's own".
 
 ## dialogue: After the game
-Анна: Почему|why ты|you сделал|made этот|this ход?|move = Why did you make that move?
-Максим: Я|I хочу|want защитить|to_protect своего|my_own короля.|king = I want to protect my king.
-Анна: А|and почему|why не|not конём?|with_the_knight = And why not with the knight?
-Максим: Конь|the_knight нужен|is_needed для|for атаки.|the_attack = I need the knight for the attack.
-Анна: Ты|you хочешь|want напасть|to_attack на|on мою|my ладью?|rook = Do you want to attack my rook?
-Максим: Да,|yes а|and потом|then поставить|to_give мат!|mate = Yes, and then give checkmate!
-Анна: Посмотрим!|we'll_see = We'll see!
+Анна: Чому|why ти|you зробив|made цей|this хід?|move = Why did you make that move?
+Максим: Я|I хочу|want захистити|to_protect свого|my_own короля.|king = I want to protect my king.
+Анна: А|and чому|why не|not конем?|with_the_knight = And why not with the knight?
+Максим: Кінь|the_knight потрібен|is_needed для|for атаки.|the_attack = I need the knight for the attack.
+Анна: Ти|you хочеш|want напасти|to_attack на|on мою|my туру?|rook = Do you want to attack my rook?
+Максим: Так,|yes а|and потім|then поставити|to_give мат!|mate = Yes, and then give checkmate!
+Анна: Побачимо!|we'll_see = We'll see!
 
 ## phrases: Talking strategy
-Мне|to_me кажется,|it_seems это|this ошибка.|mistake = I think that's a mistake.
-Какой|what твой|your план?|plan = What's your plan?
-Я|I не|not видел{видела}|saw этот|this ход.|move = I didn't see that move.
-Хороший|good ход!|move Я|I не|not ожидал{ожидала}.|expected = Good move! I didn't expect that.
+Мені|to_me здається,|it_seems це|this помилка.|mistake = I think that's a mistake.
+Який|what твій|your план?|plan = What's your plan?
+Я|I не|not бачив{бачила}|saw цей|this хід.|move = I didn't see that move.
+Гарний|good хід!|move Я|I цього|this не|not очікував{очікувала}.|expected = Good move! I didn't expect that.
 
-## grammar: Свой and "living" pieces
-**Свой** ("one's own") refers back to the subject: я защищаю **своего** короля, она защищает **свою** ладью.
-Masculine piece names take the animate accusative (like people): король → корол**я**, конь → кон**я**, слон → слон**а**, ферзь → ферз**я**. Feminine pieces change normally: пешк**у**, ладь**ю**.
-ex: Я беру твоего ферзя. = I'm taking your queen.
-ex: Она защищает свою пешку. = She's protecting her pawn.
+## grammar: Свій and "living" pieces
+**Свій** ("one's own") refers back to the subject: я захищаю **свого** короля, вона захищає **свою** туру.
+Masculine piece names take the animate accusative (like people): король → корол**я**, кінь → кон**я**, слон → слон**а**, ферзь → ферз**я**, пішак → пішак**а**. The feminine тура changes normally: тур**у**.
+ex: Я беру твого ферзя. = I'm taking your queen.
+ex: Вона захищає свого пішака. = She's protecting her pawn.
 
 ## drills
-? Я хочу защитить своего ___. | короля | король, королю, королём | I want to protect my king.
-  > король: Защитить takes the accusative. Король is animate, so its accusative is короля (see своего).
-  > королю: Королю is the dative ("to the king"). The object of защитить is короля.
-  > королём: Королём is the instrumental. The object of защитить is короля.
-? Почему ты сделал этот ___? | ход | хода, ходом, ходе | Why did you make that move?
-  > хода: Хода is the genitive. Сделать takes the accusative, which for ход is just ход.
-  > ходом: Ходом is the instrumental. The object of сделать is ход.
-  > ходе: Ходе is the prepositional. The object of сделать is ход.
-? Я беру твоего ___. (ферзь) | ферзя | ферзь, ферзём, ферзю | I'm taking your queen.
-  > ферзь: Брать takes the accusative. Pieces count as animate, so it's ферзя (see твоего).
-  > ферзём: Ферзём is the instrumental (ходить ферзём). Taking it: ферзя.
+? Я хочу захистити свого ___. | короля | король, королю, королем | I want to protect my king.
+  > король: Захистити takes the accusative. Король is animate, so its accusative is короля (see свого).
+  > королю: Королю is the dative ("to the king"). The object of захистити is короля.
+  > королем: Королем is the instrumental. The object of захистити is короля.
+? Чому ти зробив цей ___? | хід | ходу, ходом, ході | Why did you make that move?
+  > ходу: Ходу is the genitive. Зробити takes the accusative, which for хід is just хід.
+  > ходом: Ходом is the instrumental. The object of зробити is хід.
+  > ході: Ході is the locative. The object of зробити is хід.
+? Я беру твого ___. (ферзь) | ферзя | ферзь, ферзем, ферзю | I'm taking your queen.
+  > ферзь: Брати takes the accusative. Pieces count as animate, so it's ферзя (see твого).
+  > ферзем: Ферзем is the instrumental (ходити ферзем). Taking it: ферзя.
   > ферзю: Ферзю is the dative. Taking it: ферзя.
-? Мне ___, это ошибка. | кажется | кажусь, казался, казаться | I think that's a mistake.
-  > кажусь: Кажусь is "I seem". "It seems to me" is мне кажется.
-  > казался: Казался is past and masculine ("seemed"). Present, impersonal: кажется.
-  > казаться: Казаться is the infinitive. The phrase is мне кажется.
+? Мені ___, це помилка. | здається | здаюся, здавався, здаватися | I think that's a mistake.
+  > здаюся: Здаюся is "I seem" — or "I give up"! "It seems to me" is мені здається.
+  > здавався: Здавався is past and masculine ("seemed"). Present, impersonal: здається.
+  > здаватися: Здаватися is the infinitive. The phrase is мені здається.
 
 ## vocab
-почемУ | why | adverb
-защитИть | to protect, to defend | verb
-свой | one's own | pronoun
+чомУ | why | adverb
+захистИти | to protect, to defend | verb
+свій | one's own | pronoun
 атАка | attack | noun, f.
-напАсть | to attack | verb | напасть на + accusative
-постАвить мат | to checkmate | phrase
-посмОтрим | we'll see | phrase
-кАжется | it seems | verb | мне кажется = I think
-ошИбка | mistake | noun, f.
+напАсти | to attack | verb | напасти на + accusative
+постАвити мат | to checkmate | phrase
+побАчимо | we'll see | phrase
+здаЄться | it seems | verb | мені здається = I think
+пОмилка | mistake | noun, f.
 план | plan | noun, m.
-ожидАть | to expect | verb
+очІкувати | to expect | verb
 
-# lesson a2-14 | chess_vocab | Moves and captures | Ходы и взятия
+# lesson a2-14 | chess_vocab | Moves and captures | Ходи та взяття
 summary: Describe how pieces move and capture, including castling and en passant.
-intro: Russian chess vocabulary is precise: брать and бить both mean "to capture", and the knight moves "like the letter Г".
+intro: Ukrainian chess vocabulary is precise: брати and бити both mean "to capture", and the knight moves "like the letter Г".
 
 ## phrases: How pieces move
-Конь|the_knight ходит|moves буквой|(like_the)_letter «Г».|G = The knight moves in an L-shape.
-  > Russians describe the knight's move as the letter Г.
-Слон|the_bishop ходит|moves по|along диагонали.|the_diagonal = The bishop moves diagonally.
-Ладья|the_rook ходит|moves по|along вертикали|files и|and горизонтали.|ranks = The rook moves along files and ranks.
-Пешка|a_pawn бьёт|captures наискосок.|diagonally = A pawn captures diagonally.
-Я|I беру|am_taking твоего|your слона.|bishop = I'm taking your bishop.
-Он|he взял|took мою|my пешку.|pawn = He took my pawn.
-Я|I сделал{сделала}|made рокировку.|castling = I castled.
-Ты|you поставил{поставила}|gave мне|me шах.|check = You put me in check.
-Король|the_king не|not может|can ходить|move под|into шах.|check = The king can't move into check.
-Пешка|the_pawn превратилась|turned в|into ферзя.|a_queen = The pawn became a queen.
-Это|this взятие|capture на|in проходе.|passing = That's en passant.
+Кінь|the_knight ходить|moves буквою|(like_the)_letter «Г».|G = The knight moves in an L-shape.
+  > Ukrainians describe the knight's move as the letter Г.
+Слон|the_bishop ходить|moves по|along діагоналі.|the_diagonal = The bishop moves diagonally.
+Тура|the_rook ходить|moves по|along вертикалі|files й|and горизонталі.|ranks = The rook moves along files and ranks.
+Пішак|a_pawn б'є|captures навскіс.|diagonally = A pawn captures diagonally.
+Я|I беру|am_taking твого|your слона.|bishop = I'm taking your bishop.
+Він|he узяв|took мого|my пішака.|pawn = He took my pawn.
+Я|I зробив{зробила}|made рокіровку.|castling = I castled.
+Ти|you поставив{поставила}|gave мені|me шах.|check = You put me in check.
+Король|the_king не|not може|can ходити|move під|into шах.|check = The king can't move into check.
+Пішак|the_pawn перетворився|turned на|into ферзя.|a_queen = The pawn became a queen.
+Це|this взяття|capture на|in проході.|passing = That's en passant.
 
-## grammar: Брать, взять, бить
-**Брать** (to take, imperfective): я беру, ты берёшь. **Взять** (perfective): я возьму; past взял, взяла.
-**Бить** describes what a piece attacks or captures: пешка бьёт наискосок, слон бьёт по диагонали.
-ex: Я возьму твою ладью. = I'll take your rook.
-ex: Этот слон бьёт всю диагональ. = This bishop controls the whole diagonal.
+## grammar: Брати, взяти, бити
+**Брати** (to take, imperfective): я беру, ти береш. **Взяти** (perfective): я візьму; past взяв (узяв), взяла.
+**Бити** describes what a piece attacks or captures: пішак б'є навскіс, слон б'є по діагоналі.
+ex: Я візьму твою туру. = I'll take your rook.
+ex: Цей слон б'є всю діагональ. = This bishop controls the whole diagonal.
 
 ## drills
-? Я ___ твоего слона. (am taking) | беру | брал, взять, берёшь | I'm taking your bishop.
-  > брал: Брал is past ("I was taking"). Right now: беру.
-  > взять: Взять is an infinitive. "I'm taking" is беру.
-  > берёшь: Берёшь is the ты form. With я use беру.
-? Он ___ мою пешку. (took) | взял | брать, возьму, берёт | He took my pawn.
-  > брать: Брать is the infinitive. "He took" (done) is взял.
-  > возьму: Возьму is "I'll take" (future, я). "He took" is взял.
-  > берёт: Берёт is present ("he takes"). Already done: взял.
-? Слон ходит по ___. | диагонали | диагональ, диагональю, диагоналей | The bishop moves diagonally.
-  > диагональ: По ("along") takes the dative: по диагонали.
-  > диагональю: Диагональю is the instrumental. По needs диагонали.
-  > диагоналей: Диагоналей is the genitive plural. Along one diagonal: по диагонали.
-? Я сделал ___. | рокировку | рокировка, рокировки, рокировкой | I castled.
-  > рокировка: Сделать takes the accusative: сделал рокировку.
-  > рокировки: Рокировки is the genitive or plural. The object is рокировку.
-  > рокировкой: Рокировкой is the instrumental. The object is рокировку.
+? Я ___ твого слона. (am taking) | беру | брав, взяти, береш | I'm taking your bishop.
+  > брав: Брав is past ("I was taking"). Right now: беру.
+  > взяти: Взяти is an infinitive. "I'm taking" is беру.
+  > береш: Береш is the ти form. With я use беру.
+? Він ___ мого пішака. (took) | взяв | брати, візьму, бере | He took my pawn.
+  > брати: Брати is the infinitive. "He took" (done) is взяв.
+  > візьму: Візьму is "I'll take" (future, я). "He took" is взяв.
+  > бере: Бере is present ("he takes"). Already done: взяв.
+? Слон ходить по ___. | діагоналі | діагональ, діагоналлю, діагоналей | The bishop moves diagonally.
+  > діагональ: По ("along") needs the locative: по діагоналі.
+  > діагоналлю: Діагоналлю is the instrumental. По needs діагоналі.
+  > діагоналей: Діагоналей is the genitive plural. Along one diagonal: по діагоналі.
+? Я зробив ___. | рокіровку | рокіровка, рокіровки, рокіровкою | I castled.
+  > рокіровка: Зробити takes the accusative: зробив рокіровку.
+  > рокіровки: Рокіровки is the genitive or plural. The object is рокіровку.
+  > рокіровкою: Рокіровкою is the instrumental. The object is рокіровку.
 
 ## vocab
-брать | to take | verb | я беру, ты берёшь
-взять | to take (perfective) | verb | я возьму; взял, взяла
-бить | to capture, to strike | verb | бьёт
+брАти | to take | verb | я беру, ти береш
+взЯти | to take (perfective) | verb | я візьму; взяв, взяла
+бИти | to capture, to strike | verb | б'є
 вертикАль | file (chess) | noun, f.
 горизонтАль | rank (chess) | noun, f.
-диагонАль | diagonal | noun, f.
-рокирОвка | castling | noun, f.
-взЯтие | capture | noun, n.
-взЯтие на прохОде | en passant | phrase
-превратИться | to turn into | verb
+діагонАль | diagonal | noun, f.
+рокірОвка | castling | noun, f.
+взЯття | capture | noun, n.
+взЯття на прохОді | en passant | phrase
+перетворИтися | to turn into | verb | перетворитися на + accusative
 бУква | letter | noun, f.
-наискосОк | diagonally | adverb
+навскІс | diagonally | adverb
 
-# lesson a2-15 | smalltalk | How was your weekend? | Как прошли выходные?
+# lesson a2-15 | smalltalk | How was your weekend? | Як минули вихідні?
 summary: Tell the story of your weekend in the past tense — what you did, where you went and what you thought of it.
-intro: Monday-morning small talk is the perfect place to practise the past tense. Notice how linking words — сначала, потом, хотя, честно говоря — turn short answers into real stories.
+intro: Monday-morning small talk is the perfect place to practise the past tense. Notice how linking words — спочатку, потім, хоча, чесно кажучи — turn short answers into real stories.
 partner: Ira, a coworker on Monday morning
 
 ## conversation: Monday morning
-Ира: Как|how прошли|went твои|your выходные?|weekend = How was your weekend?
-Алекс: Хорошо,|good но|but слишком|too быстро!|fast Честно|honestly говоря,|speaking я|I бы|would хотел{хотела}|like ещё|one_more один|one выходной.|day_off = Good, but too short! To be honest, I'd like one more day off.
-  > Выходные (the weekend) is plural, so the verb is plural: прошли. Честно говоря = to be honest. Я бы хотел (a woman: хотела) = I'd like — бы makes it "would".
-  + Ты устал{устала}? = Are you tired?
-  + Что ты делал{делала} в пятницу вечером? = What did you do on Friday night?
-Ира: А|and что|what ты|you делал{делала}|did на|at выходных?|weekend = So what did you do at the weekend?
-Алекс: В|on субботу|Saturday я|I ходил{ходила}|went в|to спортзал,|gym а|and вечером|in_the_evening встретился{встретилась}|met с|with друзьями.|friends = On Saturday I went to the gym, and in the evening I met up with friends.
-  > Ходил (a woman: ходила) means "went and came back" — a round trip. Встретиться с + instrumental = to meet up with: с друзьями.
-  + Ты давно знаешь этих друзей? = Have you known these friends long?
-  + Вас было много? = Were there a lot of you?
-Ира: Куда|where_to вы|you ходили|went с|with друзьями?|friends = Where did you go with your friends?
-Алекс: Сначала|first мы|we поужинали|had_dinner в|at ресторане,|restaurant а|and потом|then пошли|went в|to кино.|cinema = First we had dinner at a restaurant, and then we went to the cinema.
-  > Поужинали and пошли are completed, one-time actions in a sequence, so they're perfective. Сначала… а потом… sets the order.
-  + В каком ресторане вы были? = Which restaurant were you at?
-  + Что вы ели? = What did you eat?
-Ира: Какой|which фильм|film вы|you смотрели?|watched = What film did you see?
-Алекс: Новый|new боевик.|action_film На|on самом|very деле,|matter мне|to_me он|it не|not очень|very понравился.|pleased = A new action film. Actually, I didn't really like it.
-  > На самом деле = actually, in fact — it often brings in something unexpected. Понравился agrees with фильм: фильм мне понравился, книга мне понравилась.
-  + Тебе нравятся боевики? = Do you like action films?
-  + А друзьям понравилось? = Did your friends like it?
-Ира: Почему|why он|it тебе|to_you не|not понравился?|pleased = Why didn't you like it?
-Алекс: Потому|because что|(that) сюжет|plot был|was скучный,|boring хотя|although актёры|actors играли|played хорошо.|well = Because the plot was boring, although the actors were good.
-  > Хотя = although: it adds the other side of the story. Актёры играли хорошо — actors "play" roles in Russian.
-  + Какой твой любимый фильм? = What's your favourite film?
-  + Какие фильмы тебе нравятся? = What kind of films do you like?
-Ира: А|and что|what ты|you делал{делала}|did в|on воскресенье?|Sunday = And what did you do on Sunday?
-Алекс: В|on воскресенье|Sunday я|I отдыхал{отдыхала}|rested дома:|at_home убирал{убирала}|cleaned квартиру,|apartment читал{читала}|read и|and рано|early лёг{легла}|lay_down спать.|to_sleep = On Sunday I rested at home: I cleaned the apartment, read, and went to bed early.
-  > The imperfective past (отдыхал, убирал, читал) describes how the time was spent. Лёг (a woman: легла) спать = went to bed.
-  + Ты любишь убирать? = Do you like cleaning?
-  + Что ты сейчас читаешь? = What are you reading at the moment?
-Ира: Ты|you хорошо|well отдохнул{отдохнула}?|rested = Did you get a good rest?
-Алекс: В|in общем,|general да.|yes Я|I готов{готова}|ready к|for новой|new неделе!|week = All in all, yes. I'm ready for a new week!
-  > В общем = all in all, basically — use it to sum up. Готов (a woman: готова) к + dative = ready for: к новой неделе.
-  + Какие у тебя планы на эту неделю? = What are your plans for this week?
-  + Хочешь кофе? = Do you want some coffee?
+Іра: Як|how минули|went твої|your вихідні?|weekend = How was your weekend?
+Алекс: Добре,|good але|but занадто|too швидко!|fast Чесно|honestly кажучи,|speaking я|I б|would хотів{хотіла}|like ще|one_more один|one вихідний.|day_off = Good, but too short! To be honest, I'd like one more day off.
+  > Вихідні (the weekend) is plural, so the verb is plural: минули. Чесно кажучи = to be honest. Я б хотів (a woman: хотіла) = I'd like — б makes it "would".
+  + Ти втомився{втомилася}? = Are you tired?
+  + Що ти робив{робила} у п'ятницю ввечері? = What did you do on Friday night?
+Іра: А|and що|what ти|you робив{робила}|did на|at вихідних?|weekend = So what did you do at the weekend?
+Алекс: У|on суботу|Saturday я|I ходив{ходила}|went у|to спортзал,|gym а|and ввечері|in_the_evening зустрівся{зустрілася}|met з|with друзями.|friends = On Saturday I went to the gym, and in the evening I met up with friends.
+  > Ходив (a woman: ходила) means "went and came back" — a round trip. Зустрітися з + instrumental = to meet up with: з друзями.
+  + Ти давно знаєш цих друзів? = Have you known these friends long?
+  + Вас було багато? = Were there a lot of you?
+Іра: Куди|where_to ви|you ходили|went з|with друзями?|friends = Where did you go with your friends?
+Алекс: Спочатку|first ми|we повечеряли|had_dinner в|at ресторані,|restaurant а|and потім|then пішли|went у|to кіно.|cinema = First we had dinner at a restaurant, and then we went to the cinema.
+  > Повечеряли and пішли are completed, one-time actions in a sequence, so they're perfective. Спочатку… а потім… sets the order.
+  + У якому ресторані ви були? = Which restaurant were you at?
+  + Що ви їли? = What did you eat?
+Іра: Який|which фільм|film ви|you дивилися?|watched = What film did you see?
+Алекс: Новий|new бойовик.|action_film Насправді|actually він|it мені|to_me не|not дуже|very сподобався.|pleased = A new action film. Actually, I didn't really like it.
+  > Насправді = actually, in fact — it often brings in something unexpected. Сподобався agrees with фільм: фільм мені сподобався, книжка мені сподобалася.
+  + Тобі подобаються бойовики? = Do you like action films?
+  + А друзям сподобалося? = Did your friends like it?
+Іра: Чому|why він|it тобі|to_you не|not сподобався?|pleased = Why didn't you like it?
+Алекс: Тому|because що|(that) сюжет|plot був|was нудний,|boring хоча|although актори|actors грали|played добре.|well = Because the plot was boring, although the actors were good.
+  > Хоча = although: it adds the other side of the story. Актори грали добре — actors "play" roles in Ukrainian.
+  + Який твій улюблений фільм? = What's your favourite film?
+  + Які фільми тобі подобаються? = What kind of films do you like?
+Іра: А|and що|what ти|you робив{робила}|did у|on неділю?|Sunday = And what did you do on Sunday?
+Алекс: У|on неділю|Sunday я|I відпочивав{відпочивала}|rested вдома:|at_home прибирав{прибирала}|cleaned квартиру,|apartment читав{читала}|read і|and рано|early ліг{лягла}|lay_down спати.|to_sleep = On Sunday I rested at home: I cleaned the apartment, read, and went to bed early.
+  > The imperfective past (відпочивав, прибирав, читав) describes how the time was spent. Ліг (a woman: лягла) спати = went to bed.
+  + Ти любиш прибирати? = Do you like cleaning?
+  + Що ти зараз читаєш? = What are you reading at the moment?
+Іра: Ти|you добре|well відпочив{відпочила}?|rested = Did you get a good rest?
+Алекс: Загалом|all_in_all так.|yes Я|I готовий{готова}|ready до|for нового|new тижня!|week = All in all, yes. I'm ready for a new week!
+  > Загалом = all in all, basically — use it to sum up. Готовий (a woman: готова) до + genitive = ready for: до нового тижня.
+  + Які в тебе плани на цей тиждень? = What are your plans for this week?
+  + Хочеш кави? = Do you want some coffee?
 
-## grammar: Finished or not? Поужинали or ужинали
-Most Russian verbs come in pairs. The **perfective** (поужинать, посмотреть, пойти) is for one completed action — especially actions in a sequence: Мы поужинали, а потом пошли в кино.
-The **imperfective** (ужинать, смотреть, читать) describes an activity or how time was spent, without focusing on the result: В воскресенье я отдыхал, читал, убирал квартиру.
-ex: Вчера я смотрел телевизор. = Yesterday I watched TV (for a while).
-ex: Вчера я посмотрел новый фильм. = Yesterday I watched a new film (start to finish).
+## grammar: Finished or not? Повечеряли or вечеряли
+Most Ukrainian verbs come in pairs. The **perfective** (повечеряти, подивитися, піти) is for one completed action — especially actions in a sequence: Ми повечеряли, а потім пішли в кіно.
+The **imperfective** (вечеряти, дивитися, читати) describes an activity or how time was spent, without focusing on the result: У неділю я відпочивав, читав, прибирав квартиру.
+ex: Учора я дивився телевізор. = Yesterday I watched TV (for a while).
+ex: Учора я подивився новий фільм. = Yesterday I watched a new film (start to finish).
 
-## grammar: Linking words: на самом деле, хотя, честно говоря, в общем
-**На самом деле** (actually) corrects or surprises. **Хотя** (although) adds the other side. **Честно говоря** (to be honest) softens an opinion. **В общем** (all in all) sums up.
-ex: На самом деле, я не люблю боевики. = Actually, I don't like action films.
-ex: Было скучно, хотя актёры хорошие. = It was boring, although the actors are good.
-ex: В общем, всё было хорошо. = All in all, everything was fine.
+## grammar: Linking words: насправді, хоча, чесно кажучи, загалом
+**Насправді** (actually) corrects or surprises. **Хоча** (although) adds the other side. **Чесно кажучи** (to be honest) softens an opinion. **Загалом** (all in all) sums up.
+ex: Насправді я не люблю бойовики. = Actually, I don't like action films.
+ex: Було нудно, хоча актори хороші. = It was boring, although the actors are good.
+ex: Загалом усе було добре. = All in all, everything was fine.
 
 ## drills
-? Сначала мы ___ в ресторане, а потом пошли в кино. | поужинали | ужинаем, поужинаем, ужинать | First we had dinner at a restaurant, then went to the cinema.
-  > ужинаем: Ужинаем is the present tense. The story is about Saturday: поужинали.
-  > поужинаем: Поужинаем is the future ("we'll have dinner"). This already happened: поужинали.
-  > ужинать: Ужинать is the infinitive. After мы you need the past form: поужинали.
-? Сюжет был скучный, ___ актёры играли хорошо. | хотя | потому что, поэтому, если | The plot was boring, although the actors were good.
-  > потому что: Потому что gives a reason, but good acting isn't why the plot was boring. The two parts contrast: хотя.
-  > поэтому: Поэтому means "so, that's why" — a result. Here the two parts contrast: хотя.
-  > если: Если means "if". The actors really did play well, so use хотя (although).
-? Фильм мне не ___. | понравился | понравилась, понравилось, понравились | I didn't like the film.
-  > понравилась: Понравилась agrees with a feminine noun (книга). Фильм is masculine: понравился.
-  > понравилось: Понравилось is neuter (кино мне понравилось). Фильм is masculine: понравился.
-  > понравились: Понравились is plural. One фильм: понравился.
+? Спочатку ми ___ в ресторані, а потім пішли в кіно. | повечеряли | вечеряємо, повечеряємо, вечеряти | First we had dinner at a restaurant, then went to the cinema.
+  > вечеряємо: Вечеряємо is the present tense. The story is about Saturday: повечеряли.
+  > повечеряємо: Повечеряємо is the future ("we'll have dinner"). This already happened: повечеряли.
+  > вечеряти: Вечеряти is the infinitive. After ми you need the past form: повечеряли.
+? Сюжет був нудний, ___ актори грали добре. | хоча | тому що, тож, якщо | The plot was boring, although the actors were good.
+  > тому що: Тому що gives a reason, but good acting isn't why the plot was boring. The two parts contrast: хоча.
+  > тож: Тож means "so, that's why" — a result. Here the two parts contrast: хоча.
+  > якщо: Якщо means "if". The actors really did play well, so use хоча (although).
+? Фільм мені не ___. | сподобався | сподобалася, сподобалося, сподобалися | I didn't like the film.
+  > сподобалася: Сподобалася agrees with a feminine noun (книжка). Фільм is masculine: сподобався.
+  > сподобалося: Сподобалося is neuter (кіно мені сподобалося). Фільм is masculine: сподобався.
+  > сподобалися: Сподобалися is plural. One фільм: сподобався.
 
 ## vocab
-выходнЫе | weekend | noun, plural
-слИшком | too (much) | adverb
-чЕстно говорЯ | to be honest | phrase
-встрЕтиться | to meet up | verb | + с + instrumental
-поУжинать | to have dinner | verb
-боевИк | action film | noun, m.
-на сАмом дЕле | actually, in fact | phrase
-понрАвиться | to like (a specific thing) | verb | фильм мне понра́вился
+вихіднІ | weekend | noun, plural
+занАдто | too (much) | adverb
+чЕсно кажУчи | to be honest | phrase
+повечЕряти | to have dinner | verb
+бойовИк | action film | noun, m.
+насправдІ | actually, in fact | adverb
+сподОбатися | to like (a specific thing) | verb | фільм мені сподо́бався
 сюжЕт | plot | noun, m.
-скУчный | boring | adjective
-хотЯ | although | conjunction
-актёр | actor | noun, m.
-убирАть | to clean, to tidy | verb
-в Общем | all in all, basically | phrase
-готОв | ready | short adjective | гото́ва (f.)
+нУдний | boring | adjective
+хочА | although | conjunction
+актОр | actor | noun, m.
+прибирАти | to clean, to tidy | verb
+загАлом | all in all, basically | adverb
 
-# lesson a2-16 | travel | Travel stories | Путешествия
+# lesson a2-16 | travel | Travel stories | Подорожі
 summary: Talk about places you've been, your last trip, what you liked and where you dream of going.
-intro: Travel stories are full of past and future: where you've been, and where you'll go next. Notice кроме того, хотя and если — they make your answers longer and more natural.
+intro: Travel stories are full of past and future: where you've been, and where you'll go next. Notice крім того, хоча and якщо — they make your answers longer and more natural.
 partner: Maxim, a friend who loves to travel
 
 ## conversation: Travel talk
-Максим: Ты|you когда-нибудь|ever был{была}|been в|in Европе?|Europe = Have you ever been to Europe?
-Алекс: Да,|yes я|I был{была}|was в|in Германии|Germany и|and хотел{хотела}|wanted бы|would посетить|to_visit ещё|more несколько|several стран.|countries = Yes, I've been to Germany, and I'd like to visit a few more countries.
-  > "Have been to" a place: был в + prepositional (в Германии). Несколько + genitive plural: несколько стран.
-  + Что тебе понравилось в Германии? = What did you like in Germany?
-  + В какие страны ты хочешь поехать? = Which countries do you want to go to?
-Максим: Когда|when ты|you в|(the) последний|last раз|time путешествовал{путешествовала}?|travelled = When did you last travel?
-Алекс: Несколько|several месяцев|months назад,|ago когда|when я|I ездил{ездила}|went в|to другой|another город.|city = A few months ago, when I went to another city.
-  > Назад = ago, after the time: месяц назад, несколько месяцев назад. Ездил (a woman: ездила) = went there and back by transport.
-  + Ты ездил{ездила} один{одна}? = Did you go alone?
-  + Ты летел{летела} или ехал{ехала} на машине? = Did you fly or drive?
-Максим: В|to какой|which город?|city = Which city?
-Алекс: В|to Нью-Йорк.|New_York Я|I был{была}|was там|there в|for первый|first раз.|time = New York. It was my first time there.
-  > В первый раз = for the first time. Нью-Йорк doesn't change after в when you're going somewhere (the accusative looks like the dictionary form).
-  + Сколько дней ты там был{была}? = How many days were you there?
-  + Где ты жил{жила}? = Where did you stay?
-Максим: Что|what тебе|to_you больше|more всего|of_all понравилось?|pleased = What did you like most?
-Алекс: Больше|more всего|of_all мне|to_me понравились|pleased музеи.|museums Кроме|besides того,|that там|there очень|very вкусная|tasty еда.|food = I liked the museums most. Besides that, the food there is really good.
-  > Больше всего = most of all. Кроме того (besides, also) adds one more point to what you've said.
-  + В каком музее ты был{была}? = Which museum did you go to?
-  + Что ты там ел{ела}? = What did you eat there?
-Максим: Ты|you любишь|like путешествовать|to_travel один{одна}?|alone = Do you like travelling alone?
-Алекс: Не|not очень.|very Обычно|usually я|I езжу|go с|with друзьями,|friends потому|because что|(that) так|that_way веселее.|more_fun Хотя|although иногда|sometimes хочется|one_feels_like побыть|to_be одному{одной}.|alone = Not really. I usually go with friends, because it's more fun that way. Although sometimes I feel like being on my own.
-  > Веселее = more fun (comparative of весело). Хочется + infinitive = I feel like… Одному (a woman: одной) is the dative after побыть.
-  + С кем ты обычно путешествуешь? = Who do you usually travel with?
-  + Ты любишь большие компании? = Do you like big groups?
-Максим: Куда|where_to ты|you хочешь|want поехать|to_go в|(the) следующий|next раз?|time = Where do you want to go next time?
-Алекс: Я|I мечтаю|dream поехать|to_go в|to Россию.|Russia Если|if получится,|it_works_out поеду|will_go летом.|in_summer = I dream of going to Russia. If it works out, I'll go in the summer.
-  > Если получится = if it works out — a very common phrase. Поеду (I'll go) is the perfective future. Летом = in summer.
-  + Какой город ты хочешь увидеть? = Which city do you want to see?
-  + Тебе нужна виза? = Do you need a visa?
-Максим: Ты|you уже|already готовишься|prepare к|for поездке?|trip = Are you already getting ready for the trip?
-Алекс: Да,|yes я|I учу|learn русский|Russian каждый|every день.|day Кстати,|by_the_way это|this одна|one из|of причин,|reasons почему|why я|I учу|learn язык!|language = Yes, I study Russian every day. By the way, that's one of the reasons I'm learning the language!
-  > Готовиться к + dative = to prepare for: к поездке, к экзамену. Одна из причин = one of the reasons (из + genitive plural).
-  + Почему ты учишь русский? = Why are you learning Russian?
-  + Что ещё тебе нужно сделать до поездки? = What else do you need to do before the trip?
+Максим: Ти|you колись|ever був{була}|been в|in Європі?|Europe = Have you ever been to Europe?
+Алекс: Так,|yes я|I був{була}|was у|in Німеччині|Germany і|and хотів{хотіла}|wanted би|would відвідати|to_visit ще|more кілька|several країн.|countries = Yes, I've been to Germany, and I'd like to visit a few more countries.
+  > "Have been to" a place: був у + locative (у Німеччині). Кілька + genitive plural: кілька країн.
+  + Що тобі сподобалося в Німеччині? = What did you like in Germany?
+  + У які країни ти хочеш поїхати? = Which countries do you want to go to?
+Максим: Коли|when ти|you востаннє|last_time подорожував{подорожувала}?|travelled = When did you last travel?
+Алекс: Кілька|several місяців|months тому,|ago коли|when я|I їздив{їздила}|went в|to інше|another місто.|city = A few months ago, when I went to another city.
+  > Тому = ago, after the time: місяць тому, кілька місяців тому. Їздив (a woman: їздила) = went there and back by transport.
+  + Ти їздив{їздила} сам{сама}? = Did you go alone?
+  + Ти летів{летіла} чи їхав{їхала} машиною? = Did you fly or drive?
+Максим: У|to яке|which місто?|city = Which city?
+Алекс: У|to Нью-Йорк.|New_York Я|I був{була}|was там|there вперше.|for_the_first_time = New York. It was my first time there.
+  > Вперше = for the first time. Нью-Йорк doesn't change after у when you're going somewhere (the accusative looks like the dictionary form).
+  + Скільки днів ти там був{була}? = How many days were you there?
+  + Де ти жив{жила}? = Where did you stay?
+Максим: Що|what тобі|to_you найбільше|most сподобалося?|pleased = What did you like most?
+Алекс: Найбільше|most мені|to_me сподобалися|pleased музеї.|museums Крім|besides того,|that там|there дуже|very смачна|tasty їжа.|food = I liked the museums most. Besides that, the food there is really good.
+  > Найбільше = most of all. Крім того (besides, also) adds one more point to what you've said.
+  + У якому музеї ти був{була}? = Which museum did you go to?
+  + Що ти там їв{їла}? = What did you eat there?
+Максим: Ти|you любиш|like подорожувати|to_travel сам{сама}?|alone = Do you like travelling alone?
+Алекс: Не|not дуже.|very Зазвичай|usually я|I їжджу|go з|with друзями,|friends тому|because що|(that) так|that_way веселіше.|more_fun Хоча|although іноді|sometimes хочеться|one_feels_like побути|to_be самому{самій}.|alone = Not really. I usually go with friends, because it's more fun that way. Although sometimes I feel like being on my own.
+  > Веселіше = more fun (comparative of весело). Хочеться + infinitive = I feel like… Самому (a woman: самій) is the dative after побути.
+  + З ким ти зазвичай подорожуєш? = Who do you usually travel with?
+  + Ти любиш великі компанії? = Do you like big groups?
+Максим: Куди|where_to ти|you хочеш|want поїхати|to_go наступного|next разу?|time = Where do you want to go next time?
+Алекс: Я|I мрію|dream поїхати|to_go в|to Україну.|Ukraine Якщо|if вийде,|it_works_out поїду|will_go влітку.|in_summer = I dream of going to Ukraine. If it works out, I'll go in the summer.
+  > Якщо вийде = if it works out — a very common phrase. Поїду (I'll go) is the perfective future. Влітку = in summer.
+  + Яке місто ти хочеш побачити? = Which city do you want to see?
+  + Тобі потрібна віза? = Do you need a visa?
+Максим: Ти|you вже|already готуєшся|prepare до|for поїздки?|trip = Are you already getting ready for the trip?
+Алекс: Так,|yes я|I вчу|learn українську|Ukrainian щодня.|every_day До|by речі,|the_way це|this одна|one з|of причин,|reasons чому|why я|I вчу|learn мову!|language = Yes, I study Ukrainian every day. By the way, that's one of the reasons I'm learning the language!
+  > Готуватися до + genitive = to prepare for: до поїздки, до іспиту. Одна з причин = one of the reasons (з + genitive plural).
+  + Чому ти вчиш українську? = Why are you learning Ukrainian?
+  + Що ще тобі треба зробити до поїздки? = What else do you need to do before the trip?
 
-## grammar: Have you ever been…? — был в…, ездил в…
-"Have you ever been to…?" is simply the past of быть + в + prepositional: Ты когда-нибудь был в Европе? — Да, я был в Германии.
-**Ездил / ходил** + в + accusative tells about a round trip: Я ездил в Нью-Йорк (I went to New York and came back).
-ex: Я был в Москве два раза. = I've been to Moscow twice.
-ex: Летом я ездил к родителям. = In the summer I went to see my parents.
+## grammar: Have you ever been…? — був у…, їздив у…
+"Have you ever been to…?" is simply the past of бути + у/в + locative: Ти колись був у Європі? — Так, я був у Німеччині.
+**Їздив / ходив** + у + accusative tells about a round trip: Я їздив у Нью-Йорк (I went to New York and came back).
+ex: Я був у Києві двічі. = I've been to Kyiv twice.
+ex: Улітку я їздив до батьків. = In the summer I went to see my parents.
 
-## grammar: Linking words: кроме того, хотя, если
-**Кроме того** (besides, also) adds another point. **Хотя** (although) adds a contrast, even at the start of a sentence in speech. **Если** (if) + the future describes a possible plan: Если получится, поеду летом.
-ex: Там красиво. Кроме того, недорого. = It's beautiful there. Besides, it's not expensive.
-ex: Если будет время, я тебе позвоню. = If I have time, I'll call you.
+## grammar: Linking words: крім того, хоча, якщо
+**Крім того** (besides, also) adds another point. **Хоча** (although) adds a contrast, even at the start of a sentence in speech. **Якщо** (if) + the future describes a possible plan: Якщо вийде, поїду влітку.
+ex: Там гарно. Крім того, недорого. = It's beautiful there. Besides, it's not expensive.
+ex: Якщо буде час, я тобі подзвоню. = If I have time, I'll call you.
 
 ## drills
-? Я был в ___. | Германии | Германию, Германия, Германией | I've been to Germany.
-  > Германию: Германию is for movement (поехать в Германию). "Been in" takes the prepositional: в Германии.
-  > Германия: After в you need a case ending. With был: в Германии.
-  > Германией: Германией is the instrumental. After был в use the prepositional: в Германии.
-? Я ездил в Нью-Йорк три месяца ___. | назад | после, потом, через | I went to New York three months ago.
-  > после: После needs a noun after it (после работы). "Ago" is назад, after the time.
-  > потом: Потом means "then, afterwards". "Ago" is назад.
-  > через: Через means "in" — from now into the future: через три месяца = in three months. For the past use назад.
-? Если ___, я поеду летом. | получится | получилось, получается, получить | If it works out, I'll go in the summer.
-  > получилось: Получилось is the past. With a future plan (поеду), если takes the future: получится.
-  > получается: Получается is the present. For the summer ahead, use the future: получится.
-  > получить: Получить is the infinitive ("to receive"). "If it works out" is если получится.
+? Я був у ___. | Німеччині | Німеччину, Німеччина, Німеччиною | I've been to Germany.
+  > Німеччину: Німеччину is for movement (поїхати в Німеччину). "Been in" takes the locative: у Німеччині.
+  > Німеччина: After у you need a case ending. With був: у Німеччині.
+  > Німеччиною: Німеччиною is the instrumental. After був у use the locative: у Німеччині.
+? Я їздив у Нью-Йорк три місяці ___. | тому | після, потім, через | I went to New York three months ago.
+  > після: Після needs a noun after it (після роботи). "Ago" is тому, after the time.
+  > потім: Потім means "then, afterwards". "Ago" is тому.
+  > через: Через means "in" — from now into the future: через три місяці = in three months. For the past use тому.
+? Якщо ___, я поїду влітку. | вийде | вийшло, виходить, вийти | If it works out, I'll go in the summer.
+  > вийшло: Вийшло is the past. With a future plan (поїду), якщо takes the future: вийде.
+  > виходить: Виходить is the present. For the summer ahead, use the future: вийде.
+  > вийти: Вийти is the infinitive ("to go out"). "If it works out" is якщо вийде.
 
 ## vocab
-когдА-нибУдь | ever | adverb
-посетИть | to visit (a place) | verb
-нЕсколько | several, a few | number | + genitive plural
-странА | country | noun, f. | plural стра́ны
-в послЕдний рАз | last time | phrase
-назАд | ago | adverb
-в пЕрвый рАз | for the first time | phrase
+колИсь | ever; once | adverb
+відвІдати | to visit (a place) | verb
+кІлька | several, a few | number | + genitive plural
+країнА | country | noun, f.
+востАннє | last time | adverb
+томУ | ago | adverb | рік тому = a year ago
+впЕрше | for the first time | adverb
 музЕй | museum | noun, m.
-крОме тогО | besides, also | phrase
-веселЕе | more fun | adverb | comparative of ве́село
-мечтАть | to dream | verb
-Если получИтся | if it works out | phrase
-лЕтом | in summer | adverb
-готОвиться к | to prepare for | verb | + dative
-поЕздка | trip | noun, f.
+крІм тогО | besides, also | phrase
+веселІше | more fun | adverb | comparative of ве́село
+мрІяти | to dream | verb
+якщО вИйде | if it works out | phrase
+влІтку | in summer | adverb
+готувАтися | to prepare | verb | готуватися до + genitive
+поЇздка | trip | noun, f.
 причИна | reason | noun, f.
-язЫк | language | noun, m.
+мОва | language | noun, f.
 
-# lesson a2-17 | friends | What's new? | Что нового?
+# lesson a2-17 | friends | What's new? | Що нового?
 summary: Catch up with an old friend: a new job, a first day, yesterday evening and when to meet.
-intro: Catching up means telling a lot in a little time. Weigh both sides with с одной стороны… с другой стороны, and order events with сначала and после этого.
+intro: Catching up means telling a lot in a little time. Weigh both sides with з одного боку… з іншого боку, and order events with спочатку and після цього.
 partner: Natasha, an old friend you haven't seen for a while
 
 ## conversation: Catching up
-Наташа: Что|what интересного|interesting произошло|happened на|this этой|this неделе?|week = What interesting things happened this week?
-Алекс: На|this этой|this неделе|week я|I начал{начала}|started новую|new работу|job и|and познакомился{познакомилась}|met с|with интересными|interesting людьми.|people = This week I started a new job and met some interesting people.
-  > Что интересного? — что + an adjective in the genitive: что нового? что интересного? Познакомиться с + instrumental = to meet someone for the first time.
-  + С кем ты познакомился{познакомилась}? = Who did you meet?
-  + Как тебе коллеги? = How do you like your colleagues?
-Наташа: Правда?|really Где|where ты|you теперь|now работаешь?|work = Really? Where are you working now?
-Алекс: В|at автосалоне.|car_dealership Я|I продаю|sell машины.|cars = At a car dealership. I sell cars.
-  > Автосалон = car dealership: в автосалоне. Продавать: я продаю, ты продаёшь.
-  + Ты разбираешься в машинах? = Do you know a lot about cars?
-  + Ты ушёл{ушла} из мебельного магазина? = Did you leave the furniture store?
-Наташа: И|and как|how тебе|to_you там?|there = And how do you like it there?
-Алекс: Пока|so_far нравится.|pleases С|from одной|one стороны,|side много|a_lot нового,|new а|and с|from другой|other стороны,|side коллеги|colleagues очень|a_lot помогают.|help = I like it so far. On the one hand, there's a lot that's new, but on the other hand, my colleagues help a lot.
-  > Как тебе…? is a short, friendly "how do you find…?". С одной стороны… с другой стороны… weighs up two sides.
-  + Тебе нравится твой начальник? = Do you like your boss?
-  + Что самое сложное в твоей работе? = What's the hardest thing about your job?
-Наташа: Тебе|to_you было|was трудно|hard в|on первый|first день?|day = Was it hard on your first day?
-Алекс: Да,|yes немного.|a_little Сначала|at_first я|I ничего|nothing не|not понимал{понимала},|understood но|but после|after этого|that стало|it_became легче.|easier = Yes, a little. At first I didn't understand anything, but after that it got easier.
-  > Мне было трудно = it was hard for me (dative + было). Стало легче = it got easier. Ничего не понимал — a double negative is normal in Russian.
-  + Кто тебе помогал? = Who helped you?
-  + Что было самым трудным? = What was the hardest part?
-Наташа: Что|what ты|you делал{делала}|did вчера|yesterday после|after работы?|work = What did you do yesterday after work?
-Алекс: Сначала|first я|I поужинал{поужинала},|had_dinner потом|then немного|a_little погулял{погуляла}|walked и|and посмотрел{посмотрела}|watched фильм.|film = First I had dinner, then went for a short walk and watched a film.
-  > A chain of completed actions uses the perfective past: поужинал, погулял, посмотрел. Немного погулять = to go for a short walk.
-  + Какой фильм ты посмотрел{посмотрела}? = Which film did you watch?
-  + Где ты гулял{гуляла}? = Where did you walk?
-Наташа: Ты|you устаёшь|get_tired после|after работы?|work = Do you get tired after work?
-Алекс: Иногда,|sometimes но|but я|I стараюсь|try каждый|every день|day гулять,|to_walk потому|because что|(that) это|it помогает|helps отдохнуть.|to_rest = Sometimes, but I try to go for a walk every day, because it helps me unwind.
-  > Стараться + infinitive = to try to. Помогать + infinitive: это помогает отдохнуть.
-  + Как ты отдыхаешь? = How do you relax?
-  + Ты высыпаешься? = Do you get enough sleep?
-Наташа: Когда|when мы|we увидимся?|will_see_each_other = When shall we meet up?
-Алекс: Давай|let's в|on субботу!|Saturday Если|if ты|you свободна,|free можем|we_can вместе|together пообедать.|have_lunch = Let's do Saturday! If you're free, we can have lunch together.
-  > Увидимся (we'll see each other) is the perfective future. Наташа is a woman, so: если ты свободна.
-  + Где встретимся? = Where shall we meet?
-  + Во сколько тебе удобно? = What time suits you?
+Наташа: Що|what цікавого|interesting сталося|happened цього|this тижня?|week = What interesting things happened this week?
+Алекс: Цього|this тижня|week я|I почав{почала}|started нову|new роботу|job і|and познайомився{познайомилася}|met з|with цікавими|interesting людьми.|people = This week I started a new job and met some interesting people.
+  > Що цікавого? — що + an adjective in the genitive: що нового? що цікавого? Цього тижня = this week. Познайомитися з + instrumental = to meet someone for the first time.
+  + З ким ти познайомився{познайомилася}? = Who did you meet?
+  + Як тобі колеги? = How do you like your colleagues?
+Наташа: Справді?|really Де|where ти|you тепер|now працюєш?|work = Really? Where are you working now?
+Алекс: В|at автосалоні.|car_dealership Я|I продаю|sell машини.|cars = At a car dealership. I sell cars.
+  > Автосалон = car dealership: в автосалоні. Продавати: я продаю, ти продаєш.
+  + Ти розбираєшся в машинах? = Do you know a lot about cars?
+  + Ти пішов{пішла} з меблевого магазину? = Did you leave the furniture store?
+Наташа: І|and як|how тобі|to_you там?|there = And how do you like it there?
+Алекс: Поки|so що|far подобається.|pleases З|from одного|one боку,|side багато|a_lot нового,|new а|and з|from іншого|other боку,|side колеги|colleagues дуже|a_lot допомагають.|help = I like it so far. On the one hand, there's a lot that's new, but on the other hand, my colleagues help a lot.
+  > Як тобі…? is a short, friendly "how do you find…?". З одного боку… з іншого боку… weighs up two sides. Поки що = so far.
+  + Тобі подобається твій начальник? = Do you like your boss?
+  + Що найскладніше у твоїй роботі? = What's the hardest thing about your job?
+Наташа: Тобі|to_you було|was важко|hard в|on перший|first день?|day = Was it hard on your first day?
+Алекс: Так,|yes трохи.|a_little Спочатку|at_first я|I нічого|nothing не|not розумів{розуміла},|understood але|but після|after цього|that стало|it_became легше.|easier = Yes, a little. At first I didn't understand anything, but after that it got easier.
+  > Мені було важко = it was hard for me (dative + було). Стало легше = it got easier. Нічого не розумів — a double negative is normal in Ukrainian.
+  + Хто тобі допомагав? = Who helped you?
+  + Що було найважчим? = What was the hardest part?
+Наташа: Що|what ти|you робив{робила}|did учора|yesterday після|after роботи?|work = What did you do yesterday after work?
+Алекс: Спочатку|first я|I повечеряв{повечеряла},|had_dinner потім|then трохи|a_little погуляв{погуляла}|walked і|and подивився{подивилася}|watched фільм.|film = First I had dinner, then went for a short walk and watched a film.
+  > A chain of completed actions uses the perfective past: повечеряв, погуляв, подивився. Трохи погуляти = to go for a short walk.
+  + Який фільм ти подивився{подивилася}? = Which film did you watch?
+  + Де ти гуляв{гуляла}? = Where did you walk?
+Наташа: Ти|you втомлюєшся|get_tired після|after роботи?|work = Do you get tired after work?
+Алекс: Іноді,|sometimes але|but я|I намагаюся|try щодня|every_day гуляти,|to_walk тому|because що|(that) це|it допомагає|helps відпочити.|to_rest = Sometimes, but I try to go for a walk every day, because it helps me unwind.
+  > Намагатися + infinitive = to try to. Допомагати + infinitive: це допомагає відпочити.
+  + Як ти відпочиваєш? = How do you relax?
+  + Ти висипаєшся? = Do you get enough sleep?
+Наташа: Коли|when ми|we побачимося?|will_see_each_other = When shall we meet up?
+Алекс: Давай|let's у|on суботу!|Saturday Якщо|if ти|you вільна,|free можемо|we_can разом|together пообідати.|have_lunch = Let's do Saturday! If you're free, we can have lunch together.
+  > Побачимося (we'll see each other) is the perfective future. Наташа is a woman, so: якщо ти вільна.
+  + Де зустрінемося? = Where shall we meet?
+  + О котрій тобі зручно? = What time suits you?
 
-## grammar: Что нового? Что интересного?
-After **что** in questions like these, the adjective goes into the genitive (-ого): Что нового? (What's new?) Что интересного? Что случилось плохого? The answer often starts with На этой неделе… or Ничего особенного (nothing special).
-ex: Что нового? — Ничего особенного. = What's new? — Nothing special.
-ex: Что интересного было на работе? = Anything interesting at work?
+## grammar: Що нового? Що цікавого?
+After **що** in questions like these, the adjective goes into the genitive (-ого): Що нового? (What's new?) Що цікавого? The answer often starts with Цього тижня… or Нічого особливого (nothing special).
+ex: Що нового? — Нічого особливого. = What's new? — Nothing special.
+ex: Що цікавого було на роботі? = Anything interesting at work?
 
 ## grammar: Weighing two sides
-**С одной стороны… а с другой стороны…** (on the one hand… on the other hand…) shows you've thought about both sides. **После этого** (after that) moves a story forward.
-ex: С одной стороны, работа трудная, а с другой стороны, интересная. = On the one hand the job is hard, but on the other hand it's interesting.
-ex: Сначала было трудно, но после этого стало легче. = At first it was hard, but after that it got easier.
+**З одного боку… а з іншого боку…** (on the one hand… on the other hand…) shows you've thought about both sides. **Після цього** (after that) moves a story forward.
+ex: З одного боку, робота важка, а з іншого боку, цікава. = On the one hand the job is hard, but on the other hand it's interesting.
+ex: Спочатку було важко, але після цього стало легше. = At first it was hard, but after that it got easier.
 
 ## drills
-? Что ___ произошло на этой неделе? | интересного | интересное, интересный, интересно | What interesting things happened this week?
-  > интересное: After что in this kind of question, the adjective goes into the genitive: что интересного.
-  > интересный: Интересный is the masculine dictionary form. "Что интересного?" uses the genitive -ого.
-  > интересно: Интересно is an adverb ("it's interesting"). The question is что интересного?
-? Я познакомился с интересными ___. | людьми | люди, людей, людям | I met some interesting people.
-  > люди: After с (with) use the instrumental: с людьми.
-  > людей: Людей is the genitive or accusative. С (with) takes the instrumental: людьми.
-  > людям: Людям is the dative. С (with) takes the instrumental: людьми.
-? С одной стороны, много нового, а с ___ стороны, коллеги помогают. | другой | другая, другую, другого | On the one hand there's a lot that's new; on the other, my colleagues help.
-  > другая: The phrase is с другой стороны — с + genitive, feminine ending -ой.
-  > другую: Другую is the accusative. The fixed phrase is с другой стороны.
-  > другого: Другого is masculine. Сторона is feminine: с другой стороны.
+? Що ___ сталося цього тижня? | цікавого | цікаве, цікавий, цікаво | What interesting things happened this week?
+  > цікаве: After що in this kind of question, the adjective goes into the genitive: що цікавого.
+  > цікавий: Цікавий is the masculine dictionary form. "Що цікавого?" uses the genitive -ого.
+  > цікаво: Цікаво is an adverb ("it's interesting"). The question is що цікавого?
+? Я познайомився з цікавими ___. | людьми | люди, людей, людям | I met some interesting people.
+  > люди: After з (with) use the instrumental: з людьми.
+  > людей: Людей is the genitive or accusative. З (with) takes the instrumental: людьми.
+  > людям: Людям is the dative. З (with) takes the instrumental: людьми.
+? З одного боку, багато нового, а з ___ боку, колеги допомагають. | іншого | інша, інший, іншому | On the one hand there's a lot that's new; on the other, my colleagues help.
+  > інша: Бік is masculine, and the phrase uses з + genitive: з іншого боку.
+  > інший: Інший is the dictionary form. After з use the genitive: з іншого боку.
+  > іншому: Іншому is the dative or locative. The fixed phrase is з іншого боку.
 
 ## vocab
-произойтИ | to happen | verb | произошло́ = (it) happened
-познакОмиться | to meet, to get to know | verb | + с + instrumental
+стАтися | to happen | verb | сталося = (it) happened
+познайОмитися | to meet, to get to know | verb | + з + instrumental
 автосалОн | car dealership | noun, m.
-продавАть | to sell | verb | я продаю́
-сторонА | side | noun, f. | с одно́й стороны́ … с друго́й стороны́
-коллЕга | colleague | noun, m./f.
-трУдно | hard, difficult | adverb
-стАло лЕгче | it got easier | phrase
-погулЯть | to go for a walk | verb
-старАться | to try | verb
-увИдеться | to see each other | verb | Когда́ уви́димся?
-пообЕдать | to have lunch | verb
+продавАти | to sell | verb | я продаю
+бік | side | noun, m. | з одного боку … з іншого боку
+колЕга | colleague | noun, m./f.
+вАжко | hard, difficult | adverb
+стАло лЕгше | it got easier | phrase
+погулЯти | to go for a walk | verb
+намагАтися | to try | verb
+побАчитися | to see each other | verb | Коли побачимося?
+пообІдати | to have lunch | verb
 
-# lesson a2-18 | opinions | What do you think? | Что ты думаешь?
+# lesson a2-18 | opinions | What do you think? | Що ти думаєш?
 summary: Give your opinion, explain why, compare big cities and small towns, and talk about what matters to you.
-intro: Opinions turn small talk into a real conversation. Мне кажется, потому что and с другой стороны help you say what you think — and why.
+intro: Opinions turn small talk into a real conversation. Мені здається, тому що and з іншого боку help you say what you think — and why.
 partner: Oleg, a friend who loves a good discussion
 
 ## conversation: A good discussion
-Олег: Я|I хочу|want открыть|to_open шахматный|chess клуб.|club Что|what ты|you думаешь|think об|about этом?|this = I want to open a chess club. What do you think about it?
-Алекс: Мне|to_me кажется,|seems это|this хорошая|good идея,|idea но|but я|I хотел{хотела}|wanted бы|would сначала|first всё|everything обдумать.|think_over = I think it's a good idea, but I'd like to think it all over first.
-  > Мне кажется = it seems to me, I think — softer than я думаю. Об этом = about this: о becomes об before a vowel.
-  + Где ты хочешь его открыть? = Where do you want to open it?
-  + Тебе нужна помощь? = Do you need help?
-Олег: Почему|why ты|you сомневаешься?|doubt = Why are you unsure?
-Алекс: Потому|because что|(that) это|it дорого.|expensive Но|but с|from другой|other стороны,|side это|it может|can быть|be полезно|useful в|in будущем.|future = Because it's expensive. But on the other hand, it could be useful in the future.
-  > Сомневаться = to doubt, to be unsure. Может быть полезно = may be useful. В будущем = in the future.
-  + Сколько это может стоить? = How much could it cost?
-  + Ты бы ходил{ходила} в такой клуб? = Would you go to a club like that?
-Олег: А|and ты|you предпочитаешь|prefer жить|to_live в|in большом|big городе|city или|or в|in маленьком?|small = And do you prefer living in a big city or a small one?
-Алекс: Я|I предпочитаю|prefer большой|big город,|city потому|because что|(that) там|there больше|more возможностей.|opportunities = I prefer a big city, because there are more opportunities.
-  > Предпочитать = to prefer: я предпочитаю, ты предпочитаешь. Больше + genitive plural: больше возможностей.
-  + В каком городе ты хотел{хотела} бы жить? = Which city would you like to live in?
-  + Ты вырос{выросла} в большом городе? = Did you grow up in a big city?
-Олег: А|and что|what тебе|to_you не|not нравится|pleases в|in больших|big городах?|cities = And what don't you like about big cities?
-Алекс: Честно|honestly говоря,|speaking там|there слишком|too много|many машин|cars и|and шума.|noise = To be honest, there are too many cars and too much noise.
-  > Слишком много + genitive = too many, too much: много машин (plural), много шума (singular).
-  + Где тебе больше нравится отдыхать? = Where do you prefer to relax?
-  + Ты бы хотел{хотела} жить в деревне? = Would you like to live in the countryside?
-Олег: Слушай,|listen а|and что|what для|for тебя|you важнее|more_important всего|of_all в|in отношениях?|relationships = Listen, what matters most to you in a relationship?
-Алекс: Для|for меня|me важны|important доверие,|trust уважение|respect и|and умение|ability разговаривать|to_talk друг|each с|with другом.|other = For me, trust, respect and being able to talk to each other are important.
-  > Важнее всего = most important of all. Друг с другом = with each other. Умение + infinitive = the ability to…
-  + А что для тебя неприемлемо? = And what's unacceptable to you?
-  + Ты легко знакомишься с новыми людьми? = Do you find it easy to meet new people?
-Олег: А|and в|in дружбе?|friendship = And in friendship?
-Алекс: В|in дружбе|friendship то|the же|same самое.|same_thing Кроме|besides того,|that друг|friend должен|must быть|be рядом,|close_by когда|when трудно.|hard = The same in friendship. Besides that, a friend should be there when things are hard.
-  > То же самое = the same thing. Должен (a woman: должна) + infinitive = must, should. Кроме того adds another point.
-  + У тебя много друзей? = Do you have a lot of friends?
-  + Как вы познакомились с лучшим другом? = How did you meet your best friend?
-Олег: Что|what бы|would ты|you изменил{изменила}|change в|in своей|your жизни?|life = What would you change in your life?
-Алекс: Я|I бы|would хотел{хотела}|like больше|more путешествовать|to_travel и|and постоянно|constantly развиваться.|to_grow = I'd like to travel more and keep growing as a person.
-  > Бы + past tense = would: что бы ты изменил? я бы хотел… Развиваться = to develop, to grow as a person.
-  + Что тебе мешает? = What's stopping you?
-  + Куда ты хочешь поехать в следующий раз? = Where do you want to go next time?
+Олег: Я|I хочу|want відкрити|to_open шаховий|chess клуб.|club Що|what ти|you думаєш|think про|about це?|this = I want to open a chess club. What do you think about it?
+Алекс: Мені|to_me здається,|seems це|this гарна|good ідея,|idea але|but я|I хотів{хотіла}|wanted би|would спочатку|first все|everything обдумати.|think_over = I think it's a good idea, but I'd like to think it all over first.
+  > Мені здається = it seems to me, I think — softer than я думаю. Про це = about this: про takes the accusative.
+  + Де ти хочеш його відкрити? = Where do you want to open it?
+  + Тобі потрібна допомога? = Do you need help?
+Олег: Чому|why ти|you сумніваєшся?|doubt = Why are you unsure?
+Алекс: Тому|because що|(that) це|it дорого.|expensive Але|but з|from іншого|other боку,|side це|it може|can бути|be корисно|useful в|in майбутньому.|future = Because it's expensive. But on the other hand, it could be useful in the future.
+  > Сумніватися = to doubt, to be unsure. Може бути корисно = may be useful. У майбутньому = in the future.
+  + Скільки це може коштувати? = How much could it cost?
+  + Ти б ходив{ходила} у такий клуб? = Would you go to a club like that?
+Олег: А|and тобі|to_you більше|more подобається|pleases жити|to_live у|in великому|big місті|city чи|or в|in маленькому?|small = And do you prefer living in a big city or a small one?
+Алекс: Я|I віддаю|give перевагу|preference великому|big місту,|city тому|because що|(that) там|there більше|more можливостей.|opportunities = I prefer a big city, because there are more opportunities.
+  > Віддавати перевагу + dative = to prefer (literally "to give preference"): я віддаю перевагу великому місту. Більше + genitive plural: більше можливостей.
+  + У якому місті ти хотів{хотіла} би жити? = Which city would you like to live in?
+  + Ти виріс{виросла} у великому місті? = Did you grow up in a big city?
+Олег: А|and що|what тобі|to_you не|not подобається|pleases у|in великих|big містах?|cities = And what don't you like about big cities?
+Алекс: Чесно|honestly кажучи,|speaking там|there занадто|too багато|many машин|cars і|and шуму.|noise = To be honest, there are too many cars and too much noise.
+  > Занадто багато + genitive = too many, too much: багато машин (plural), багато шуму (singular).
+  + Де тобі більше подобається відпочивати? = Where do you prefer to relax?
+  + Ти б хотів{хотіла} жити в селі? = Would you like to live in the countryside?
+Олег: Слухай,|listen а|and що|what для|for тебе|you найважливіше|most_important у|in стосунках?|relationships = Listen, what matters most to you in a relationship?
+Алекс: Для|for мене|me важливі|important довіра,|trust повага|respect і|and вміння|ability розмовляти|to_talk одне|one з|with одним.|another = For me, trust, respect and being able to talk to each other are important.
+  > Найважливіше = the most important thing. Одне з одним = with each other. Вміння + infinitive = the ability to…
+  + А що для тебе неприйнятно? = And what's unacceptable to you?
+  + Ти легко знайомишся з новими людьми? = Do you find it easy to meet new people?
+Олег: А|and в|in дружбі?|friendship = And in friendship?
+Алекс: У|in дружбі|friendship те|the саме.|same Крім|besides того,|that друг|friend має|must бути|be поруч,|close_by коли|when важко.|hard = The same in friendship. Besides that, a friend should be there when things are hard.
+  > Те саме = the same thing. Мати + infinitive = should, to be supposed to: друг має бути поруч. Крім того adds another point.
+  + У тебе багато друзів? = Do you have a lot of friends?
+  + Як ви познайомилися з найкращим другом? = How did you meet your best friend?
+Олег: Що|what б|would ти|you змінив{змінила}|change у|in своєму|your житті?|life = What would you change in your life?
+Алекс: Я|I б|would хотів{хотіла}|like більше|more подорожувати|to_travel і|and постійно|constantly розвиватися.|to_grow = I'd like to travel more and keep growing as a person.
+  > Б + past tense = would: що б ти змінив? я б хотів… Розвиватися = to develop, to grow as a person.
+  + Що тобі заважає? = What's stopping you?
+  + Куди ти хочеш поїхати наступного разу? = Where do you want to go next time?
 
 ## grammar: Giving your opinion
-**Мне кажется** (it seems to me) and **по-моему** (in my opinion) are soft. **Я думаю, что…** and **я считаю, что…** are firmer. Ask for someone's opinion with **Что ты думаешь об этом?** or **Как ты считаешь?**
-ex: По-моему, это хорошая идея. = In my opinion, it's a good idea.
-ex: Я считаю, что это дорого. = I think it's expensive.
+**Мені здається** (it seems to me) and **на мою думку** (in my opinion) are soft. **Я думаю, що…** and **я вважаю, що…** are firmer. Ask for someone's opinion with **Що ти думаєш про це?** or **Як ти вважаєш?**
+ex: На мою думку, це гарна ідея. = In my opinion, it's a good idea.
+ex: Я вважаю, що це дорого. = I think it's expensive.
 
-## grammar: "Would": бы + past tense
-Russian makes "would" with **бы** + the past tense. It works for wishes and imagined situations: **Я бы хотел** путешествовать (I'd like to travel). **Что бы ты изменил?** (What would you change?)
-ex: Я бы хотел жить у моря. = I'd like to live by the sea.
-ex: Я бы купила эту машину. = I'd buy this car. (a woman speaking)
+## grammar: "Would": б + past tense
+Ukrainian makes "would" with **б** (**би** after a consonant) + the past tense. It works for wishes and imagined situations: **Я б хотів** подорожувати (I'd like to travel). **Що б ти змінив?** (What would you change?)
+ex: Я б хотів жити біля моря. = I'd like to live by the sea.
+ex: Я б купила цю машину. = I'd buy this car. (a woman speaking)
 
 ## drills
-? Мне ___, это хорошая идея. | кажется | кажусь, казаться, кажешься | I think it's a good idea.
-  > кажусь: Кажусь means "I seem" (я кажусь уставшим). "It seems to me" is мне кажется.
-  > казаться: Казаться is the infinitive. The fixed phrase is мне кажется.
-  > кажешься: Кажешься is the ты form ("you seem"). Use мне кажется.
-? Что бы ты ___ в своей жизни? | изменил | изменишь, изменять, изменит | What would you change in your life?
-  > изменишь: Изменишь is the future ("you will change"). With бы use the past form: изменил.
-  > изменять: Изменять is an infinitive. Бы needs the past form: изменил.
-  > изменит: Изменит is the future for он/она. With ты and бы: изменил.
-? Для меня важны доверие и ___. | уважение | уважать, уважаю, уважения | For me, trust and respect are important.
-  > уважать: Уважать is the verb "to respect". The list needs a noun like доверие: уважение.
-  > уважаю: Уважаю means "I respect" — a verb. You need the noun: уважение.
-  > уважения: Уважения is the genitive. In this list the noun stays in the dictionary form: уважение.
+? Мені ___, це гарна ідея. | здається | здаюся, здаватися, здаєшся | I think it's a good idea.
+  > здаюся: Здаюся means "I seem" — or "I give up". "It seems to me" is мені здається.
+  > здаватися: Здаватися is the infinitive. The fixed phrase is мені здається.
+  > здаєшся: Здаєшся is the ти form ("you seem"). Use мені здається.
+? Що б ти ___ у своєму житті? | змінив | зміниш, змінювати, змінить | What would you change in your life?
+  > зміниш: Зміниш is the future ("you will change"). With б use the past form: змінив.
+  > змінювати: Змінювати is an infinitive. Б needs the past form: змінив.
+  > змінить: Змінить is the future for він/вона. With ти and б: змінив.
+? Для мене важливі довіра і ___. | повага | поважати, поважаю, поваги | For me, trust and respect are important.
+  > поважати: Поважати is the verb "to respect". The list needs a noun like довіра: повага.
+  > поважаю: Поважаю means "I respect" — a verb. You need the noun: повага.
+  > поваги: Поваги is the genitive. In this list the noun stays in the dictionary form: повага.
 
 ## vocab
-открЫть | to open | verb
-шАхматный | chess (adj.) | adjective
-кАжется | it seems | verb | мне ка́жется = I think
-идЕя | idea | noun, f.
-обдУмать | to think over | verb
-сомневАться | to doubt, to be unsure | verb
-полЕзно | useful | adverb
-бУдущее | the future | noun, n. | в бу́дущем = in the future
-предпочитАть | to prefer | verb
-возмОжность | opportunity | noun, f.
+відкрИти | to open | verb
+шаховИй | chess (adj.) | adjective
+ідЕя | idea | noun, f.
+обдУмати | to think over | verb
+сумнівАтися | to doubt, to be unsure | verb
+кОрисно | useful | adverb
+майбУтнє | the future | noun, n. | у майбутньому = in the future
+віддавАти перЕвагу | to prefer | phrase | + dative
+можлИвість | opportunity | noun, f.
 шум | noise | noun, m.
-вАжный | important | adjective | ва́жен, важна́, важны́
-довЕрие | trust | noun, n.
-уважЕние | respect | noun, n.
-отношЕния | relationship | noun, plural
+важлИвий | important | adjective
+довІра | trust | noun, f.
+повАга | respect | noun, f.
+стосУнки | relationship | noun, plural
 дрУжба | friendship | noun, f.
-дОлжен | must, should | short adjective | должна́ (f.)
-изменИть | to change | verb
-развивАться | to develop, to grow | verb
+мАти | to have; to be supposed to | verb | має бути = should be
+змінИти | to change | verb
+розвивАтися | to develop, to grow | verb
 
-# lesson a2-19 | plans | Plans and dreams | Планы и мечты
+# lesson a2-19 | plans | Plans and dreams | Плани та мрії
 summary: Talk about your plans for the weekend, the year and the next five years — and what you'll do if things change.
-intro: Plans need the future tense, and real plans come with conditions. Notice если (if) — in Russian it takes the future: если пойдёт дождь, я останусь дома.
+intro: Plans need the future tense, and real plans come with conditions. Notice якщо (if) — in Ukrainian it takes the future: якщо піде дощ, я залишуся вдома.
 partner: Vika, a friend over coffee
 
 ## conversation: Over coffee
-Вика: Какие|what у|by тебя|you планы|plans на|for выходные?|weekend = What are your plans for the weekend?
-Алекс: Я|I собираюсь|am_going закончить|to_finish несколько|several дел,|things а|and потом|then хочу|want отдохнуть.|to_rest = I'm going to finish a few things, and then I want to rest.
-  > Собираться + infinitive = to be going to, to plan to. Дело (a task) → несколько дел (genitive plural).
-  + Ты будешь работать в субботу? = Will you be working on Saturday?
-  + Хочешь пойти куда-нибудь вместе? = Do you want to go somewhere together?
-Вика: Какие|what дела?|things = What things?
-Алекс: Например,|for_example мне|to_me нужно|need постирать|to_wash вещи|clothes и|and купить|to_buy продукты.|groceries = For example, I need to do the laundry and buy groceries.
-  > Мне нужно + infinitive = I need to. Постирать вещи = to do the laundry (вещи = things, clothes).
-  + Где ты обычно покупаешь продукты? = Where do you usually buy groceries?
-  + Тебе помочь? = Do you want some help?
-Вика: А|and что|what ты|you будешь|will делать,|do если|if пойдёт|goes дождь?|rain = And what will you do if it rains?
-Алекс: Скорее|most всего,|likely останусь|will_stay дома|at_home и|and посмотрю|will_watch фильм.|film = Most likely I'll stay home and watch a film.
-  > Пойдёт дождь = it will rain (literally "rain will go"). Скорее всего = most likely. Останусь and посмотрю are the perfective future.
-  + Ты любишь дождь? = Do you like rain?
-  + Какие фильмы тебе нравятся? = What kind of films do you like?
-Вика: Ты|you планируешь|plan куда-нибудь|somewhere поехать|to_go в|this этом|this году?|year = Are you planning to go anywhere this year?
-Алекс: Да,|yes я|I хотел{хотела}|wanted бы|would съездить|to_take_a_trip в|to Европу.|Europe Если|if будут|will_be деньги,|money конечно.|of_course = Yes, I'd like to take a trip to Europe. If I have the money, of course.
-  > Съездить = to make a trip there and back. Деньги is plural, so: если будут деньги.
-  + Ты когда-нибудь был{была} в Европе? = Have you ever been to Europe?
-  + Ты копишь на что-нибудь? = Are you saving up for anything?
-Вика: Чем|(with)_what ты|you хочешь|want заниматься|to_do через|in пять|five лет?|years = What do you want to be doing in five years?
-Алекс: Я|I хочу|want иметь|to_have стабильную|stable работу,|job путешествовать|to_travel и|and создать|to_create семью.|family = I want to have a stable job, travel and start a family.
-  > Через + a time = in (from now): через пять лет, через неделю. Создать семью = to start a family.
-  + Ты хотел{хотела} бы открыть собственный бизнес? = Would you like to start your own business?
-  + Где ты хочешь жить? = Where do you want to live?
-Вика: Как|how ты|you думаешь,|think это|this реально?|realistic = Do you think that's realistic?
-Алекс: Думаю,|think да,|yes хотя|although придётся|will_have много|a_lot работать.|to_work = I think so, although I'll have to work a lot.
-  > Придётся + infinitive = will have to: мне придётся много работать. Хотя (although) adds the "but".
-  + Что тебе нужно для этого? = What do you need for that?
-  + Что тебе мешает? = What's stopping you?
-Вика: Ты|you уже|already решил{решила},|decided чем|(with)_what займёшься|will_do завтра?|tomorrow = Have you decided what you'll do tomorrow?
-Алекс: Пока|yet нет,|no я|I ещё|still думаю.|think А|and ты?|you = Not yet, I'm still thinking. And you?
-  > Решить = to decide. Займёшься is the perfective future of заняться: чем займёшься? Пока нет = not yet.
-  + Хочешь сходить в кино? = Do you want to go to the cinema?
-  + Давай что-нибудь придумаем вместе? = Shall we think of something together?
+Віка: Які|what в|by тебе|you плани|plans на|for вихідні?|weekend = What are your plans for the weekend?
+Алекс: Я|I збираюся|am_going закінчити|to_finish кілька|several справ,|things а|and потім|then хочу|want відпочити.|to_rest = I'm going to finish a few things, and then I want to rest.
+  > Збиратися + infinitive = to be going to, to plan to. Справа (a task) → кілька справ (genitive plural).
+  + Ти будеш працювати в суботу? = Will you be working on Saturday?
+  + Хочеш піти кудись разом? = Do you want to go somewhere together?
+Віка: Які|what справи?|things = What things?
+Алекс: Наприклад,|for_example мені|to_me треба|need випрати|to_wash речі|clothes і|and купити|to_buy продукти.|groceries = For example, I need to do the laundry and buy groceries.
+  > Мені треба + infinitive = I need to. Випрати речі = to do the laundry (речі = things, clothes).
+  + Де ти зазвичай купуєш продукти? = Where do you usually buy groceries?
+  + Тобі допомогти? = Do you want some help?
+Віка: А|and що|what ти|you будеш|will робити,|do якщо|if піде|goes дощ?|rain = And what will you do if it rains?
+Алекс: Найімовірніше,|most_likely залишуся|will_stay вдома|at_home і|and подивлюся|will_watch фільм.|film = Most likely I'll stay home and watch a film.
+  > Піде дощ = it will rain (literally "rain will go"). Найімовірніше = most likely. Залишуся and подивлюся are the perfective future.
+  + Ти любиш дощ? = Do you like rain?
+  + Які фільми тобі подобаються? = What kind of films do you like?
+Віка: Ти|you плануєш|plan кудись|somewhere поїхати|to_go цього|this року?|year = Are you planning to go anywhere this year?
+Алекс: Так,|yes я|I хотів{хотіла}|wanted би|would з'їздити|to_take_a_trip до|to Європи.|Europe Якщо|if будуть|will_be гроші,|money звичайно.|of_course = Yes, I'd like to take a trip to Europe. If I have the money, of course.
+  > З'їздити = to make a trip there and back. Гроші is plural, so: якщо будуть гроші.
+  + Ти колись був{була} в Європі? = Have you ever been to Europe?
+  + Ти відкладаєш гроші на щось? = Are you saving up for anything?
+Віка: Чим|(with)_what ти|you хочеш|want займатися|to_do через|in п'ять|five років?|years = What do you want to be doing in five years?
+Алекс: Я|I хочу|want мати|to_have стабільну|stable роботу,|job подорожувати|to_travel і|and створити|to_create сім'ю.|family = I want to have a stable job, travel and start a family.
+  > Через + a time = in (from now): через п'ять років, через тиждень. Створити сім'ю = to start a family.
+  + Ти хотів{хотіла} би відкрити власний бізнес? = Would you like to start your own business?
+  + Де ти хочеш жити? = Where do you want to live?
+Віка: Як|how ти|you думаєш,|think це|this реально?|realistic = Do you think that's realistic?
+Алекс: Думаю,|think так,|yes хоча|although доведеться|will_have_to багато|a_lot працювати.|to_work = I think so, although I'll have to work a lot.
+  > Доведеться + infinitive = will have to: мені доведеться багато працювати. Хоча (although) adds the "but".
+  + Що тобі для цього потрібно? = What do you need for that?
+  + Що тобі заважає? = What's stopping you?
+Віка: Ти|you вже|already вирішив{вирішила},|decided чим|(with)_what займешся|will_do завтра?|tomorrow = Have you decided what you'll do tomorrow?
+Алекс: Поки|yet що|still ні,|no я|I ще|still думаю.|think А|and ти?|you = Not yet, I'm still thinking. And you?
+  > Вирішити = to decide. Займешся is the perfective future of зайнятися: чим займешся? Поки що ні = not yet.
+  + Хочеш сходити в кіно? = Do you want to go to the cinema?
+  + Давай щось придумаємо разом? = Shall we think of something together?
 
 ## grammar: Talking about the future
-**Собираться** + infinitive = to be going to: Я собираюсь отдохнуть. The **imperfective future** is буду + infinitive (Что ты будешь делать?). The **perfective future** looks like the present but means a completed future action: останусь (I'll stay), посмотрю (I'll watch). **Через** + time = in (from now).
-ex: Через неделю я поеду в Москву. = In a week I'll go to Moscow.
-ex: Что ты будешь делать завтра? = What will you be doing tomorrow?
+**Збиратися** + infinitive = to be going to: Я збираюся відпочити. The **imperfective future** is буду + infinitive (Що ти будеш робити?). The **perfective future** looks like the present but means a completed future action: залишуся (I'll stay), подивлюся (I'll watch). **Через** + time = in (from now).
+ex: Через тиждень я поїду до Києва. = In a week I'll go to Kyiv.
+ex: Що ти будеш робити завтра? = What will you be doing tomorrow?
 
-## grammar: If: если + future
-When "if" is about the future, Russian uses the future after **если** — English uses the present: **Если пойдёт** дождь, я **останусь** дома (If it rains, I'll stay home).
-ex: Если будет время, я позвоню. = If I have time, I'll call.
-ex: Если получится, поеду летом. = If it works out, I'll go in the summer.
+## grammar: If: якщо + future
+When "if" is about the future, Ukrainian uses the future after **якщо** — English uses the present: **Якщо піде** дощ, я **залишуся** вдома (If it rains, I'll stay home).
+ex: Якщо буде час, я подзвоню. = If I have time, I'll call.
+ex: Якщо вийде, поїду влітку. = If it works out, I'll go in the summer.
 
 ## drills
-? Если ___ дождь, я останусь дома. | пойдёт | идёт, пошёл, идти | If it rains, I'll stay home.
-  > идёт: Идёт is the present. Russian uses the future after если for future events: пойдёт.
-  > пошёл: Пошёл is the past. For a future "if", use the future: пойдёт.
-  > идти: Идти is the infinitive. After если use a full verb in the future: пойдёт.
-? Я хочу открыть свой бизнес ___ пять лет. | через | назад, после, за | I want to start my own business in five years.
-  > назад: Назад means "ago". For "in five years from now", use через.
-  > после: После needs a noun after it (после работы). "In five years" is через пять лет.
-  > за: За пять лет means "within five years" — how long something takes. "Five years from now" is через.
-? Я ___ закончить несколько дел. | собираюсь | собираю, собираться, собирается | I'm going to finish a few things.
-  > собираю: Собираю (without -сь) means "I collect, I gather". "I'm going to" is собираюсь.
-  > собираться: Собираться is the infinitive. With я use собираюсь.
-  > собирается: Собирается is the он/она form. With я use собираюсь.
+? Якщо ___ дощ, я залишуся вдома. | піде | іде, пішов, іти | If it rains, I'll stay home.
+  > іде: Іде is the present. Ukrainian uses the future after якщо for future events: піде.
+  > пішов: Пішов is the past. For a future "if", use the future: піде.
+  > іти: Іти is the infinitive. After якщо use a full verb in the future: піде.
+? Я хочу відкрити свій бізнес ___ п'ять років. | через | тому, після, за | I want to start my own business in five years.
+  > тому: Тому after a time means "ago". For "in five years from now", use через.
+  > після: Після needs a noun after it (після роботи). "In five years" is через п'ять років.
+  > за: За п'ять років means "within five years" — how long something takes. "Five years from now" is через.
+? Я ___ закінчити кілька справ. | збираюся | збираю, збиратися, збирається | I'm going to finish a few things.
+  > збираю: Збираю (without -ся) means "I collect, I gather". "I'm going to" is збираюся.
+  > збиратися: Збиратися is the infinitive. With я use збираюся.
+  > збирається: Збирається is the він/вона form. With я use збираюся.
 
 ## vocab
-собирАться | to be going to, to plan to | verb | + infinitive
-закОнчить | to finish | verb
-дЕло | a thing to do, task | noun, n. | plural дела́
-постирАть | to wash (clothes) | verb
-вЕщи | things; clothes | noun, plural
-дождь | rain | noun, m. | пойдёт дождь = it will rain
-скорЕе всегО | most likely | phrase
-остАться | to stay | verb | я оста́нусь
-планИровать | to plan | verb
-съЕздить | to make a trip | verb
+збирАтися | to be going to, to plan to | verb | + infinitive
+закінчИти | to finish | verb
+спрАва | a thing to do, task | noun, f. | plural справи
+вИпрати | to wash (clothes) | verb
+дощ | rain | noun, m. | піде дощ = it will rain
+найімовІрніше | most likely | adverb
+залИшитися | to stay | verb | я залишуся
+планувАти | to plan | verb
+з'Їздити | to make a trip | verb
 чЕрез | in (time from now); through | preposition
-стабИльный | stable | adjective
-создАть | to create | verb | созда́ть семью́ = to start a family
+стабІльний | stable | adjective
+створИти | to create | verb | створити сім'ю = to start a family
 реАльно | realistic | adverb
-придётся | will have to | verb | мне придётся + infinitive
-решИть | to decide | verb
-занЯться | to get busy with, to take up | verb | Чем займёшься?
+довЕдеться | will have to | verb | мені доведеться + infinitive
+вИрішити | to decide | verb
+зайнЯтися | to get busy with, to take up | verb | Чим займешся?
 
-# lesson a2-20 | problems | Let's talk it through | Давай поговорим
+# lesson a2-20 | problems | Let's talk it through | Давай поговоримо
 summary: Apologise, explain what you meant, talk about solving problems and feelings — and make up.
-intro: Clearing up a misunderstanding takes calm, clear Russian. This conversation teaches you to explain yourself, talk about feelings and finish on a good note.
+intro: Clearing up a misunderstanding takes calm, clear Ukrainian. This conversation teaches you to explain yourself, talk about feelings and finish on a good note.
 partner: Liza, a close friend
 
 ## conversation: Clearing things up
-Лиза: Почему|why ты|you не|not ответил{ответила}|answered на|to моё|my сообщение?|message = Why didn't you answer my message?
-Алекс: Извини,|sorry я|I был{была}|was занят{занята}|busy на|at работе|work и|and не|not мог{могла}|could ответить.|to_answer = Sorry, I was busy at work and couldn't reply.
-  > Ответить на + accusative = to answer, to reply to: на сообщение, на вопрос. Мог (a woman: могла) is the past of мочь.
-  + Ты всегда так занят{занята}? = Are you always this busy?
-  + Ты его прочитал{прочитала}? = Did you read it?
-Лиза: Ладно.|okay Ты|you можешь|can объяснить,|explain что|what ты|you имеешь|have в|in виду?|view = Okay. Can you explain what you mean?
-Алекс: Конечно.|of_course Я|I просто|just хотел{хотела}|wanted сказать,|to_say что|that нам|to_us нужно|need всё|everything обсудить.|to_discuss = Of course. I just wanted to say that we need to talk everything through.
-  > Иметь в виду = to mean (what you intend to say). Нам нужно = we need (dative + нужно). Обсудить = to discuss.
-  + Что именно ты хочешь обсудить? = What exactly do you want to discuss?
-  + Это серьёзно? = Is it serious?
-Лиза: Как|how ты|you обычно|usually решаешь|solve проблемы?|problems = How do you usually solve problems?
-Алекс: Сначала|first я|I стараюсь|try понять|to_understand ситуацию,|situation а|and потом|then ищу|look_for решение.|solution = First I try to understand the situation, and then I look for a solution.
-  > Решать проблемы = to solve problems; решение = a solution. Стараться + infinitive = to try to.
-  + Ты просишь кого-нибудь о помощи? = Do you ask anyone for help?
-  + Это всегда работает? = Does that always work?
-Лиза: А|and если|if ты|you злишься?|are_angry = And if you're angry?
-Алекс: Если|if я|I злюсь,|am_angry мне|to_me нужно|need немного|a_little времени.|time После|after этого|that я|I спокойно|calmly всё|everything объясняю.|explain = If I'm angry, I need a little time. After that I calmly explain everything.
-  > Злиться = to be angry: я злюсь, ты злишься. Немного + genitive: немного времени.
-  + Что тебя может разозлить? = What can make you angry?
-  + Ты быстро успокаиваешься? = Do you calm down quickly?
-Лиза: Что|what тебя|you больше|more всего|of_all раздражает?|annoys = What annoys you most?
-Алекс: Мне|to_me не|not нравится,|pleases когда|when люди|people не|not говорят|speak прямо|directly о|about своих|their чувствах.|feelings = I don't like it when people don't say directly how they feel.
-  > Раздражать = to annoy: меня раздражает… О + prepositional: о чувствах. Свой = one's own.
-  + А тебе легко говорить о чувствах? = And is it easy for you to talk about feelings?
-  + Ты всегда говоришь прямо? = Do you always say things directly?
-Лиза: Ты|you легко|easily знакомишься|get_to_know с|with новыми|new людьми?|people = Do you find it easy to meet new people?
-Алекс: Иногда|sometimes да,|yes но|but сначала|at_first я|I могу|can немного|a_little стесняться.|to_be_shy = Sometimes, but at first I can be a little shy.
-  > Знакомиться с + instrumental = to get to know, to meet. Стесняться = to be shy, to feel awkward.
-  + Как ты обычно начинаешь разговор? = How do you usually start a conversation?
-  + Где ты обычно знакомишься с людьми? = Where do you usually meet people?
-Лиза: Ну|well что,|so мир?|peace = So, are we okay?
-Алекс: Конечно,|of_course мир!|peace В|in общем,|general я|I рад{рада},|glad что|that мы|we поговорили.|talked = Of course we are! All in all, I'm glad we talked.
-  > Мир means both "peace" and "world". Ну что, мир? is how friends make up. Рад (a woman: рада) = glad.
-  + Пойдём выпьем кофе? = Shall we go and get a coffee?
-  + Увидимся в выходные? = See you at the weekend?
+Ліза: Чому|why ти|you не|not відповів{відповіла}|answered на|to моє|my повідомлення?|message = Why didn't you answer my message?
+Алекс: Вибач,|sorry я|I був{була}|was зайнятий{зайнята}|busy на|at роботі|work і|and не|not міг{могла}|could відповісти.|to_answer = Sorry, I was busy at work and couldn't reply.
+  > Відповісти на + accusative = to answer, to reply to: на повідомлення, на запитання. Міг (a woman: могла) is the past of могти.
+  + Ти завжди такий{така} зайнятий{зайнята}? = Are you always this busy?
+  + Ти його прочитав{прочитала}? = Did you read it?
+Ліза: Гаразд.|okay Ти|you можеш|can пояснити,|explain що|what ти|you маєш|have на|in увазі?|mind = Okay. Can you explain what you mean?
+Алекс: Звичайно.|of_course Я|I просто|just хотів{хотіла}|wanted сказати,|to_say що|that нам|to_us треба|need все|everything обговорити.|to_discuss = Of course. I just wanted to say that we need to talk everything through.
+  > Мати на увазі = to mean (what you intend to say). Нам треба = we need (dative + треба). Обговорити = to discuss.
+  + Що саме ти хочеш обговорити? = What exactly do you want to discuss?
+  + Це серйозно? = Is it serious?
+Ліза: Як|how ти|you зазвичай|usually вирішуєш|solve проблеми?|problems = How do you usually solve problems?
+Алекс: Спочатку|first я|I намагаюся|try зрозуміти|to_understand ситуацію,|situation а|and потім|then шукаю|look_for рішення.|solution = First I try to understand the situation, and then I look for a solution.
+  > Вирішувати проблеми = to solve problems; рішення = a solution. Намагатися + infinitive = to try to.
+  + Ти просиш когось про допомогу? = Do you ask anyone for help?
+  + Це завжди працює? = Does that always work?
+Ліза: А|and якщо|if ти|you злишся?|are_angry = And if you're angry?
+Алекс: Якщо|if я|I злюся,|am_angry мені|to_me треба|need трохи|a_little часу.|time Після|after цього|that я|I спокійно|calmly все|everything пояснюю.|explain = If I'm angry, I need a little time. After that I calmly explain everything.
+  > Злитися = to be angry: я злюся, ти злишся. Трохи + genitive: трохи часу.
+  + Що може тебе розлютити? = What can make you angry?
+  + Ти швидко заспокоюєшся? = Do you calm down quickly?
+Ліза: Що|what тебе|you найбільше|most дратує?|annoys = What annoys you most?
+Алекс: Мені|to_me не|not подобається,|pleases коли|when люди|people не|not говорять|speak прямо|directly про|about свої|their почуття.|feelings = I don't like it when people don't say directly how they feel.
+  > Дратувати = to annoy: мене дратує… Про + accusative: про почуття. Свій = one's own.
+  + А тобі легко говорити про почуття? = And is it easy for you to talk about feelings?
+  + Ти завжди говориш прямо? = Do you always say things directly?
+Ліза: Ти|you легко|easily знайомишся|get_to_know з|with новими|new людьми?|people = Do you find it easy to meet new people?
+Алекс: Іноді|sometimes так,|yes але|but спочатку|at_first я|I можу|can трохи|a_little соромитися.|to_be_shy = Sometimes, but at first I can be a little shy.
+  > Знайомитися з + instrumental = to get to know, to meet. Соромитися = to be shy, to feel awkward.
+  + Як ти зазвичай починаєш розмову? = How do you usually start a conversation?
+  + Де ти зазвичай знайомишся з людьми? = Where do you usually meet people?
+Ліза: Ну|well що,|so мир?|peace = So, are we okay?
+Алекс: Звичайно,|of_course мир!|peace Загалом,|all_in_all я|I радий{рада},|glad що|that ми|we поговорили.|talked = Of course we are! All in all, I'm glad we talked.
+  > Мир means "peace" (the world is світ). Ну що, мир? is how friends make up. Радий (a woman: рада) = glad.
+  + Ходімо вип'ємо кави? = Shall we go and get a coffee?
+  + Побачимося на вихідних? = See you at the weekend?
 
 ## grammar: Feelings: -ся verbs and "it annoys me"
-Many feeling verbs end in **-ся**: злиться (to be angry), стесняться (to be shy), обижаться (to take offence), волноваться (to worry). Others work like нравиться — the person is the object: **меня раздражает** шум (noise annoys me), **меня беспокоит** работа (work worries me).
-ex: Я злюсь, когда опаздывают. = I get angry when people are late.
-ex: Меня раздражает шум. = Noise annoys me.
+Many feeling verbs end in **-ся**: злитися (to be angry), соромитися (to be shy), ображатися (to take offence), хвилюватися (to worry). Others work like подобатися — the person is the object: **мене дратує** шум (noise annoys me), **мене турбує** робота (work worries me).
+ex: Я злюся, коли запізнюються. = I get angry when people are late.
+ex: Мене дратує шум. = Noise annoys me.
 
-## grammar: Linking words: если, после этого, в общем
-**Если** (if) sets a condition. **После этого** (after that) moves to the next step. **В общем** (all in all) sums up at the end.
-ex: Если я злюсь, я молчу. = If I'm angry, I keep quiet.
-ex: В общем, всё хорошо. = All in all, everything's fine.
+## grammar: Linking words: якщо, після цього, загалом
+**Якщо** (if) sets a condition. **Після цього** (after that) moves to the next step. **Загалом** (all in all) sums up at the end.
+ex: Якщо я злюся, я мовчу. = If I'm angry, I keep quiet.
+ex: Загалом усе добре. = All in all, everything's fine.
 
 ## drills
-? Почему ты не ответил ___ моё сообщение? | на | в, о, для | Why didn't you answer my message?
-  > в: Ответить takes на: ответить на сообщение, на вопрос.
-  > о: О means "about". "Answer a message" is ответить на сообщение.
-  > для: Для means "for". Ответить takes на.
-? Когда я ___, мне нужно время. | злюсь | злишься, злится, злиться | When I'm angry, I need time.
-  > злишься: Злишься is the ты form. With я use злюсь.
-  > злится: Злится is the он/она form. With я use злюсь.
-  > злиться: Злиться is the infinitive. With я use злюсь.
-? Я рад, ___ мы поговорили. | что | чтобы, потому, если | I'm glad we talked.
-  > чтобы: Чтобы means "in order to, so that". After рад, use что: рад, что…
-  > потому: Потому on its own isn't a linking word — it's потому что. After рад, simply use что.
-  > если: Если means "if". You're glad about something that happened: рад, что…
+? Чому ти не відповів ___ моє повідомлення? | на | в, про, для | Why didn't you answer my message?
+  > в: Відповісти takes на: відповісти на повідомлення, на запитання.
+  > про: Про means "about". "Answer a message" is відповісти на повідомлення.
+  > для: Для means "for". Відповісти takes на.
+? Коли я ___, мені потрібен час. | злюся | злишся, злиться, злитися | When I'm angry, I need time.
+  > злишся: Злишся is the ти form. With я use злюся.
+  > злиться: Злиться is the він/вона form. With я use злюся.
+  > злитися: Злитися is the infinitive. With я use злюся.
+? Я радий, ___ ми поговорили. | що | щоб, тому, якщо | I'm glad we talked.
+  > щоб: Щоб means "in order to, so that". After радий, use що: радий, що…
+  > тому: Тому on its own means "so" or "ago" — "because" is тому що. After радий, simply use що.
+  > якщо: Якщо means "if". You're glad about something that happened: радий, що…
 
 ## vocab
-отвЕтить | to answer, to reply | verb | + на + accusative
-сообщЕние | message | noun, n.
-извинИ | sorry | interjection | извини́те (formal)
-имЕть в видУ | to mean | phrase | Что ты име́ешь в виду́?
-обсудИть | to discuss | verb
-решАть | to solve; to decide | verb
-ситуАция | situation | noun, f.
-решЕние | solution, decision | noun, n.
-злИться | to be angry | verb | я злю́сь
-спокОйно | calmly | adverb
-раздражАть | to annoy, to irritate | verb
-чУвство | feeling | noun, n. | The first в is silent.
-знакОмиться | to get to know, to meet | verb | + с + instrumental
-стеснЯться | to be shy | verb
-мир | peace; world | noun, m.
-рад | glad | short adjective | ра́да (f.)
+відповІсти | to answer, to reply | verb | + на + accusative
+повідОмлення | message | noun, n.
+вибАч | sorry | interjection | вибачте (formal)
+мАти на увАзі | to mean | phrase | Що ти маєш на увазі?
+обговорИти | to discuss | verb
+вирІшувати | to solve; to decide | verb
+ситуАція | situation | noun, f.
+рІшення | solution, decision | noun, n.
+злИтися | to be angry | verb | я злюся
+спокІйно | calmly | adverb
+дратувАти | to annoy, to irritate | verb
+почуттЯ | feeling | noun, n.
+знайОмитися | to get to know, to meet | verb | + з + instrumental
+сорОмитися | to be shy | verb
+мир | peace | noun, m. | світ = world
+рАдий | glad | adjective | рада (f.)
 
-# lesson a2-21 | work | Talking about work | Разговор о работе
+# lesson a2-21 | work | Talking about work | Розмова про роботу
 summary: Say what you like about your job, what's hard, how many hours you work and whether you'd start your own business.
-intro: Work talk is full of opinions and reasons. Here you'll weigh pros and cons and list your points with во-первых, во-вторых and поэтому.
+intro: Work talk is full of opinions and reasons. Here you'll weigh pros and cons and list your points with по-перше, по-друге and тож.
 partner: Yulia, a friend who's curious about your job
 
 ## conversation: About your job
-Юля: Тебе|to_you нравится|pleases твоя|your работа?|job = Do you like your job?
-Алекс: Да,|yes мне|to_me нравится|pleases общаться|to_talk с|with людьми,|people но|but иногда|sometimes работа|work бывает|can_be сложной.|difficult = Yes, I like talking to people, but sometimes the work can be hard.
-  > Бывать = to be at times: работа бывает сложной (the instrumental after бывать). Общаться с + instrumental = to talk with.
-  + Сколько ты уже там работаешь? = How long have you been working there?
-  + Ты устаёшь после работы? = Do you get tired after work?
-Юля: Что|what самое|the_most сложное|difficult в|in твоей|your работе?|job = What's the hardest thing about your job?
-Алекс: Иногда|sometimes трудно|hard понять,|to_understand что|what именно|exactly нужно|needs клиенту.|the_customer = Sometimes it's hard to understand exactly what the customer needs.
-  > Самое сложное = the hardest thing (самый + adjective = the most…). Нужно клиенту = the customer needs (dative).
-  + Как ты это решаешь? = How do you deal with that?
-  + Клиенты бывают грубыми? = Are customers ever rude?
-Юля: А|and что|what тебе|to_you больше|more всего|of_all нравится?|pleases = And what do you like most?
-Алекс: Мне|to_me нравится|pleases помогать|to_help людям|people выбирать|choose машину.|car = I like helping people choose a car.
-  > Помогать + dative + infinitive: помогать людям выбирать. Машина → машину (accusative).
-  + Ты сам{сама} любишь машины? = Do you love cars yourself?
-  + Какая у тебя машина? = What car do you have?
-Юля: Сколько|how_many часов|hours в|a неделю|week ты|you работаешь?|work = How many hours a week do you work?
-Алекс: Около|about сорока,|forty но|but иногда|sometimes больше,|more если|if много|many клиентов.|customers = About forty, but sometimes more if there are a lot of customers.
-  > Около + genitive = about, approximately: около сорока. В неделю = a week, per week.
-  + Ты работаешь по выходным? = Do you work weekends?
-  + Тебе платят за переработку? = Do you get paid for overtime?
-Юля: Ты|you хотел{хотела}|wanted бы|would открыть|to_open собственный|own бизнес?|business = Would you like to start your own business?
-Алекс: Да,|yes мне|to_me интересно|interesting работать|to_work на|for себя|oneself и|and развивать|to_develop собственный|own проект.|project = Yes, I'm interested in working for myself and building my own project.
-  > Работать на себя = to work for yourself. Собственный = one's own — a little more formal than свой.
-  + У тебя уже есть идея? = Do you already have an idea?
-  + Это не страшно? = Isn't that scary?
-Юля: Какой|what_kind_of бизнес|business ты|you хотел{хотела}|wanted бы|would открыть?|to_open = What kind of business would you like to start?
-Алекс: Может|maybe быть,|be свой|own магазин.|store С|from одной|one стороны,|side это|it риск,|risk а|and с|from другой|other стороны|side — свобода.|freedom = Maybe my own store. On the one hand, it's a risk, but on the other hand — freedom.
-  > Может быть = maybe. Свой = one's own. The dash stands in for "is": с другой стороны — свобода.
-  + Что бы ты продавал{продавала}? = What would you sell?
-  + Ты готов{готова} рискнуть? = Are you ready to take the risk?
-Юля: Что|what тебе|to_you нужно|needed для|for этого?|this = What do you need for that?
-Алекс: Во-первых,|firstly деньги,|money а|and во-вторых,|secondly опыт.|experience Поэтому|so пока|for_now я|I коплю|save и|and учусь.|learn = First, money, and second, experience. So for now I'm saving up and learning.
-  > Во-первых, во-вторых = firstly, secondly. Копить = to save up: я коплю, ты копишь.
-  + Сколько тебе нужно накопить? = How much do you need to save?
-  + Ты копишь на что-нибудь? = Are you saving up for anything?
+Юля: Тобі|to_you подобається|pleases твоя|your робота?|job = Do you like your job?
+Алекс: Так,|yes мені|to_me подобається|pleases спілкуватися|to_talk з|with людьми,|people але|but іноді|sometimes робота|work буває|can_be складною.|difficult = Yes, I like talking to people, but sometimes the work can be hard.
+  > Бувати = to be at times: робота буває складною (the instrumental after бувати). Спілкуватися з + instrumental = to talk with.
+  + Скільки ти вже там працюєш? = How long have you been working there?
+  + Ти втомлюєшся після роботи? = Do you get tired after work?
+Юля: Що|what найскладніше|the_hardest у|in твоїй|your роботі?|job = What's the hardest thing about your job?
+Алекс: Іноді|sometimes важко|hard зрозуміти,|to_understand що|what саме|exactly потрібно|needs клієнтові.|the_customer = Sometimes it's hard to understand exactly what the customer needs.
+  > Найскладніше = the hardest thing (най- + comparative = the most…). Потрібно клієнтові = the customer needs (dative).
+  + Як ти це вирішуєш? = How do you deal with that?
+  + Клієнти бувають грубими? = Are customers ever rude?
+Юля: А|and що|what тобі|to_you найбільше|most подобається?|pleases = And what do you like most?
+Алекс: Мені|to_me подобається|pleases допомагати|to_help людям|people вибирати|choose машину.|car = I like helping people choose a car.
+  > Допомагати + dative + infinitive: допомагати людям вибирати. Машина → машину (accusative).
+  + Ти сам{сама} любиш машини? = Do you love cars yourself?
+  + Яка в тебе машина? = What car do you have?
+Юля: Скільки|how_many годин|hours на|a тиждень|week ти|you працюєш?|work = How many hours a week do you work?
+Алекс: Близько|about сорока,|forty але|but іноді|sometimes більше,|more якщо|if багато|many клієнтів.|customers = About forty, but sometimes more if there are a lot of customers.
+  > Близько + genitive = about, approximately: близько сорока. На тиждень = a week, per week.
+  + Ти працюєш на вихідних? = Do you work weekends?
+  + Тобі платять за понаднормову роботу? = Do you get paid for overtime?
+Юля: Ти|you хотів{хотіла}|wanted би|would відкрити|to_open власний|own бізнес?|business = Would you like to start your own business?
+Алекс: Так,|yes мені|to_me цікаво|interesting працювати|to_work на|for себе|oneself і|and розвивати|to_develop власний|own проєкт.|project = Yes, I'm interested in working for myself and building my own project.
+  > Працювати на себе = to work for yourself. Власний = one's own — a little more formal than свій.
+  + У тебе вже є ідея? = Do you already have an idea?
+  + Це не страшно? = Isn't that scary?
+Юля: Який|what_kind_of бізнес|business ти|you хотів{хотіла}|wanted би|would відкрити?|to_open = What kind of business would you like to start?
+Алекс: Можливо,|maybe свій|own магазин.|store З|from одного|one боку,|side це|it ризик,|risk а|and з|from іншого|other боку|side — свобода.|freedom = Maybe my own store. On the one hand, it's a risk, but on the other hand — freedom.
+  > Можливо = maybe. Свій = one's own. The dash stands in for "is": з іншого боку — свобода.
+  + Що б ти продавав{продавала}? = What would you sell?
+  + Ти готовий{готова} ризикнути? = Are you ready to take the risk?
+Юля: Що|what тобі|to_you для|for цього|this потрібно?|needed = What do you need for that?
+Алекс: По-перше,|firstly гроші,|money а|and по-друге,|secondly досвід.|experience Тож|so поки|for що|now я|I відкладаю|save гроші|money і|and вчуся.|learn = First, money, and second, experience. So for now I'm saving up and learning.
+  > По-перше, по-друге = firstly, secondly. Тож = so. Відкладати гроші = to save up: я відкладаю, ти відкладаєш.
+  + Скільки тобі треба відкласти? = How much do you need to save?
+  + Ти відкладаєш гроші на щось? = Are you saving up for anything?
 
-## grammar: The most…: самый
-**Самый** + adjective makes "the most…" and agrees with the noun: самый интересный день, самая трудная работа, самое важное решение. On its own, the neuter **самое** + adjective means "the … thing": самое сложное (the hardest thing), самое главное (the main thing).
-ex: Это самый лучший день! = This is the best day!
-ex: Самое главное — здоровье. = The main thing is health.
+## grammar: The most…: най-
+Ukrainian makes "the most…" with **най-** + the comparative, and it agrees with the noun: найцікавіший день, найважча робота, найважливіше рішення. On its own, the neuter form means "the … thing": найскладніше (the hardest thing), найголовніше (the main thing).
+ex: Це найкращий день! = This is the best day!
+ex: Найголовніше — здоров'я. = The main thing is health.
 
-## grammar: Linking words: во-первых, во-вторых, поэтому
-List your reasons with **во-первых** (firstly) and **во-вторых** (secondly), then draw the conclusion with **поэтому** (so, that's why).
-ex: Во-первых, это дорого, а во-вторых, далеко. Поэтому я не поеду. = Firstly it's expensive, and secondly it's far. So I won't go.
+## grammar: Linking words: по-перше, по-друге, тож
+List your reasons with **по-перше** (firstly) and **по-друге** (secondly), then draw the conclusion with **тож** (so, that's why).
+ex: По-перше, це дорого, а по-друге, далеко. Тож я не поїду. = Firstly it's expensive, and secondly it's far. So I won't go.
 
 ## drills
-? Что самое ___ в твоей работе? | сложное | сложный, сложная, сложно | What's the hardest thing about your job?
-  > сложный: "The hardest thing" is самое сложное — the neuter form, used as a noun.
-  > сложная: Сложная is feminine. "The hardest thing" is самое сложное (neuter).
-  > сложно: Сложно is an adverb ("it's hard"). After самое you need the neuter adjective: сложное.
-? Мне нравится помогать ___ выбирать машину. | людям | люди, людей, людьми | I like helping people choose a car.
-  > люди: Помогать takes the dative: людям.
-  > людей: Людей is the genitive or accusative. Помогать takes the dative: людям.
-  > людьми: Людьми is the instrumental (с людьми). Помогать takes the dative: людям.
-? Мне нужен опыт, ___ пока я учусь. | поэтому | потому что, хотя, кстати | I need experience, so for now I'm learning.
-  > потому что: Потому что gives a reason. Learning is the result of needing experience: поэтому.
-  > хотя: Хотя means "although" — a contrast. Here it's cause and result: поэтому.
-  > кстати: Кстати (by the way) changes the topic. The result here needs поэтому.
+? Що ___ у твоїй роботі? | найскладніше | найскладніший, найскладніша, складно | What's the hardest thing about your job?
+  > найскладніший: "The hardest thing" is найскладніше — the neuter form, used as a noun.
+  > найскладніша: Найскладніша is feminine. "The hardest thing" is найскладніше (neuter).
+  > складно: Складно is an adverb ("it's hard"). You need the neuter adjective: найскладніше.
+? Мені подобається допомагати ___ вибирати машину. | людям | люди, людей, людьми | I like helping people choose a car.
+  > люди: Допомагати takes the dative: людям.
+  > людей: Людей is the genitive or accusative. Допомагати takes the dative: людям.
+  > людьми: Людьми is the instrumental (з людьми). Допомагати takes the dative: людям.
+? Мені потрібен досвід, ___ поки що я вчуся. | тож | тому що, хоча, до речі | I need experience, so for now I'm learning.
+  > тому що: Тому що gives a reason. Learning is the result of needing experience: тож.
+  > хоча: Хоча means "although" — a contrast. Here it's cause and result: тож.
+  > до речі: До речі (by the way) changes the topic. The result here needs тож.
 
 ## vocab
-общАться | to talk, to socialise | verb | + с + instrumental
-бывАть | to be (at times), to happen | verb
-слОжный | difficult, complicated | adjective
-сАмый | the most | adjective | са́мое сло́жное = the hardest thing
-Именно | exactly | adverb
-Около | about, approximately | preposition | + genitive
-сОбственный | own | adjective
-бИзнес | business | noun, m.
-развивАть | to develop | verb
-проЕкт | project | noun, m.
-риск | risk | noun, m.
+спілкувАтися | to talk, to socialise | verb | + з + instrumental
+бувАти | to be (at times), to happen | verb
+склАдний | difficult, complicated | adjective
+найскладнІше | the hardest thing | noun, n.
+сАме | exactly | adverb
+блИзько | about, approximately | preposition | + genitive
+влАсний | own | adjective
+бІзнес | business | noun, m.
+розвивАти | to develop | verb
+проЄкт | project | noun, m.
+рИзик | risk | noun, m.
 свобОда | freedom | noun, f.
-во-пЕрвых | firstly | adverb
-во-вторЫх | secondly | adverb
-Опыт | experience | noun, m.
-копИть | to save up | verb | я коплю́, ты ко́пишь
+по-пЕрше | firstly | adverb
+по-дрУге | secondly | adverb
+дОсвід | experience | noun, m.
+відкладАти | to save up, to put aside | verb | відкладати на + accusative
+тож | so, that's why | conjunction
 
-# lesson a2-22 | money | Talking about money | Поговорим о деньгах
+# lesson a2-22 | money | Talking about money | Поговорімо про гроші
 summary: Talk about what you spend on, saving, your last purchase, shopping online and lending money.
-intro: Money is a great topic for practising reasons and opinions — and for prepositions: тратить на, копить на, платить за.
+intro: Money is a great topic for practising reasons and opinions — and for prepositions: витрачати на, відкладати на, платити за.
 partner: Pasha, your roommate
 
 ## conversation: Money talk with a roommate
-Паша: На|on что|what ты|you обычно|usually тратишь|spend деньги?|money = What do you usually spend your money on?
-Алекс: В|in основном|main на|on жильё,|housing еду,|food машину|car и|and повседневные|everyday расходы.|expenses = Mostly on housing, food, the car and everyday expenses.
-  > Тратить на + accusative = to spend on: на еду, на машину. В основном = mostly, mainly.
-  + Сколько ты платишь за квартиру? = How much do you pay for the apartment?
-  + Ты ведёшь бюджет? = Do you keep a budget?
-Паша: Ты|you предпочитаешь|prefer экономить|to_save или|or тратить|to_spend деньги?|money = Do you prefer saving money or spending it?
-Алекс: Я|I стараюсь|try разумно|sensibly экономить,|to_save но|but иногда|sometimes позволяю|allow себе|myself что-нибудь|something приятное.|nice = I try to save sensibly, but sometimes I treat myself to something nice.
-  > Позволять себе = to allow yourself, to treat yourself. Что-нибудь приятное = something nice.
-  + На чём ты экономишь? = What do you save on?
-  + Тебе легко экономить? = Is saving easy for you?
-Паша: Что|what ты|you купил{купила}|bought себе|yourself в|(the) последний|last раз?|time = What's the last thing you bought for yourself?
-Алекс: Новые|new наушники.|headphones Честно|honestly говоря,|speaking они|they были|were дороговаты,|a_bit_pricey но|but очень|very хорошие.|good = New headphones. To be honest, they were a bit pricey, but they're really good.
-  > Дороговаты = a bit too expensive: the suffix -оват- softens an adjective. Наушники (headphones) is always plural.
-  + Сколько они стоили? = How much did they cost?
-  + Где ты их купил{купила}? = Where did you buy them?
-Паша: Ты|you копишь|save на|for что-нибудь?|anything = Are you saving up for anything?
-Алекс: Да,|yes я|I коплю|save на|for путешествие.|trip Кроме|besides того,|that я|I хочу|want купить|to_buy новую|new машину.|car = Yes, I'm saving up for a trip. Besides that, I want to buy a new car.
-  > Копить на + accusative = to save up for: на путешествие, на машину. Кроме того adds another point.
-  + Куда ты хочешь поехать в следующий раз? = Where do you want to go next time?
-  + Какую машину ты хочешь? = What car do you want?
-Паша: Ты|you часто|often покупаешь|buy что-то|something онлайн?|online = Do you often buy things online?
-Алекс: Да,|yes довольно|quite часто,|often потому|because что|(that) это|it удобно.|convenient Но|but одежду|clothes я|I покупаю|buy в|in магазине,|store потому|because что|(that) хочу|want её|it примерить.|to_try_on = Yes, quite often, because it's convenient. But I buy clothes in a store, because I want to try them on.
-  > Довольно = quite, fairly. Одежда (clothes) is singular in Russian, so it's её примерить — "try it on".
-  + Что ты покупаешь онлайн чаще всего? = What do you buy online most often?
-  + Ты когда-нибудь возвращал{возвращала} покупки? = Have you ever returned a purchase?
-Паша: Ты|you даёшь|give деньги|money в|into долг|debt друзьям?|friends = Do you lend money to friends?
-Алекс: Иногда|sometimes даю,|give если|if это|this хороший|good друг.|friend Но|but не|not очень|very большие|big суммы.|sums = Sometimes, if it's a good friend. But not very large amounts.
-  > Давать в долг = to lend (literally "give into debt"); брать в долг = to borrow. Давать: я даю, ты даёшь.
-  + Тебе всегда возвращают деньги? = Do people always pay you back?
-  + Ты когда-нибудь брал{брала} в долг? = Have you ever borrowed money?
-Паша: Как|how ты|you думаешь,|think деньги|money приносят|bring счастье?|happiness = Do you think money brings happiness?
-Алекс: На|on самом|very деле,|matter не|not совсем.|quite Деньги|money дают|give свободу,|freedom но|but счастье|happiness — это|that's люди|people рядом.|nearby = Actually, not exactly. Money gives you freedom, but happiness is the people around you.
-  > На самом деле = actually. Деньги is always plural: деньги дают, деньги приносят. Счастье — это… = happiness is…
-  + А что для тебя счастье? = And what is happiness for you?
-  + Что бы ты изменил{изменила} в своей жизни? = What would you change in your life?
+Паша: На|on що|what ти|you зазвичай|usually витрачаєш|spend гроші?|money = What do you usually spend your money on?
+Алекс: Здебільшого|mostly на|on житло,|housing їжу,|food машину|car і|and щоденні|everyday витрати.|expenses = Mostly on housing, food, the car and everyday expenses.
+  > Витрачати на + accusative = to spend on: на їжу, на машину. Здебільшого = mostly, mainly.
+  + Скільки ти платиш за квартиру? = How much do you pay for the apartment?
+  + Ти ведеш бюджет? = Do you keep a budget?
+Паша: Ти|you більше|more любиш|like заощаджувати|to_save чи|or витрачати|to_spend гроші?|money = Do you prefer saving money or spending it?
+Алекс: Я|I намагаюся|try розумно|sensibly заощаджувати,|to_save але|but іноді|sometimes дозволяю|allow собі|myself щось|something приємне.|nice = I try to save sensibly, but sometimes I treat myself to something nice.
+  > Дозволяти собі = to allow yourself, to treat yourself. Щось приємне = something nice.
+  + На чому ти заощаджуєш? = What do you save on?
+  + Тобі легко заощаджувати? = Is saving easy for you?
+Паша: Що|what ти|you купив{купила}|bought собі|yourself востаннє?|last_time = What's the last thing you bought for yourself?
+Алекс: Нові|new навушники.|headphones Чесно|honestly кажучи,|speaking вони|they були|were дорогуваті,|a_bit_pricey але|but дуже|very хороші.|good = New headphones. To be honest, they were a bit pricey, but they're really good.
+  > Дорогуваті = a bit too expensive: the suffix -уват- softens an adjective. Навушники (headphones) is always plural.
+  + Скільки вони коштували? = How much did they cost?
+  + Де ти їх купив{купила}? = Where did you buy them?
+Паша: Ти|you відкладаєш|save гроші|money на|for щось?|anything = Are you saving up for anything?
+Алекс: Так,|yes я|I відкладаю|save на|for подорож.|trip Крім|besides того,|that я|I хочу|want купити|to_buy нову|new машину.|car = Yes, I'm saving up for a trip. Besides that, I want to buy a new car.
+  > Відкладати на + accusative = to save up for: на подорож, на машину. Крім того adds another point.
+  + Куди ти хочеш поїхати наступного разу? = Where do you want to go next time?
+  + Яку машину ти хочеш? = What car do you want?
+Паша: Ти|you часто|often купуєш|buy щось|something онлайн?|online = Do you often buy things online?
+Алекс: Так,|yes досить|quite часто,|often тому|because що|(that) це|it зручно.|convenient Але|but одяг|clothes я|I купую|buy в|in магазині,|store тому|because що|(that) хочу|want його|it приміряти.|to_try_on = Yes, quite often, because it's convenient. But I buy clothes in a store, because I want to try them on.
+  > Досить = quite, fairly. Одяг (clothes) is singular in Ukrainian, so it's його приміряти — "try it on".
+  + Що ти купуєш онлайн найчастіше? = What do you buy online most often?
+  + Ти колись повертав{повертала} покупки? = Have you ever returned a purchase?
+Паша: Ти|you позичаєш|lend гроші|money друзям?|friends = Do you lend money to friends?
+Алекс: Іноді|sometimes позичаю,|lend якщо|if це|this хороший|good друг.|friend Але|but не|not дуже|very великі|big суми.|sums = Sometimes, if it's a good friend. But not very large amounts.
+  > Позичати комусь = to lend (to someone); позичати в когось = to borrow (from someone). Позичати: я позичаю, ти позичаєш.
+  + Тобі завжди повертають гроші? = Do people always pay you back?
+  + Ти колись брав{брала} у борг? = Have you ever borrowed money?
+Паша: Як|how ти|you думаєш,|think гроші|money приносять|bring щастя?|happiness = Do you think money brings happiness?
+Алекс: Насправді|actually не|not зовсім.|quite Гроші|money дають|give свободу,|freedom але|but щастя|happiness — це|that's люди|people поруч.|nearby = Actually, not exactly. Money gives you freedom, but happiness is the people around you.
+  > Насправді = actually. Гроші is always plural: гроші дають, гроші приносять. Щастя — це… = happiness is…
+  + А що для тебе щастя? = And what is happiness for you?
+  + Що б ти змінив{змінила} у своєму житті? = What would you change in your life?
 
 ## grammar: Spending, saving, lending
-Each money verb has its own preposition: **тратить на** + accusative (spend on), **копить на** + accusative (save up for), **платить за** + accusative (pay for). **Давать в долг** = to lend, **брать в долг** = to borrow.
-ex: Я плачу за квартиру тысячу долларов. = I pay a thousand dollars for the apartment.
-ex: Можно взять у тебя в долг? = Can I borrow from you?
+Each money verb has its own preposition: **витрачати на** + accusative (spend on), **відкладати на** + accusative (save up for), **платити за** + accusative (pay for). **Позичати комусь** = to lend, **позичати в когось** = to borrow.
+ex: Я плачу за квартиру тисячу доларів. = I pay a thousand dollars for the apartment.
+ex: Можна позичити в тебе гроші? = Can I borrow some money from you?
 
-## grammar: Softening: довольно, -оват-, не совсем
-Russians often soften what they say. **Довольно** = quite, fairly. The suffix **-оват-** means "a bit too": дороговато (a bit pricey), великовата (a bit big). **Не совсем** = not exactly.
-ex: Куртка мне великовата. = The jacket is a bit big for me.
-ex: Это довольно дорого. = That's fairly expensive.
+## grammar: Softening: досить, -уват-, не зовсім
+Ukrainians often soften what they say. **Досить** = quite, fairly. The suffix **-уват-** means "a bit too": дорогуватий (a bit pricey), великуватий (a bit big). **Не зовсім** = not exactly.
+ex: Куртка мені великувата. = The jacket is a bit big for me.
+ex: Це досить дорого. = That's fairly expensive.
 
 ## drills
-? Я трачу деньги ___ еду и жильё. | на | в, за, для | I spend money on food and housing.
-  > в: Тратить takes на: тратить на еду.
-  > за: За goes with платить (платить за квартиру). Тратить takes на.
-  > для: Для means "for (the benefit of)". "Spend on" is тратить на.
-? Я коплю на ___. | путешествие | путешествия, путешествием, путешествии | I'm saving up for a trip.
-  > путешествия: Копить на takes the accusative: на путешествие (for this neuter noun it looks like the dictionary form).
-  > путешествием: Путешествием is the instrumental. Копить на takes the accusative: путешествие.
-  > путешествии: Путешествии is the prepositional (о путешествии). Копить на takes the accusative: путешествие.
-? Деньги ___ свободу. | дают | даёт, даю, даёшь | Money gives you freedom.
-  > даёт: Даёт is singular. Деньги is always plural in Russian: дают.
-  > даю: Даю is the я form. Plural деньги needs дают.
-  > даёшь: Даёшь is the ты form. Plural деньги needs дают.
+? Я витрачаю гроші ___ їжу і житло. | на | в, за, для | I spend money on food and housing.
+  > в: Витрачати takes на: витрачати на їжу.
+  > за: За goes with платити (платити за квартиру). Витрачати takes на.
+  > для: Для means "for (the benefit of)". "Spend on" is витрачати на.
+? Я відкладаю на ___. | подорож | подорожі, подорожжю, подорожей | I'm saving up for a trip.
+  > подорожі: Відкладати на takes the accusative: на подорож (for this feminine noun it looks like the dictionary form).
+  > подорожжю: Подорожжю is the instrumental. Відкладати на takes the accusative: подорож.
+  > подорожей: Подорожей is the genitive plural. Відкладати на takes the accusative: подорож.
+? Гроші ___ свободу. | дають | дає, даю, даєш | Money gives you freedom.
+  > дає: Дає is singular. Гроші is always plural in Ukrainian: дають.
+  > даю: Даю is the я form. Plural гроші needs дають.
+  > даєш: Даєш is the ти form. Plural гроші needs дають.
 
 ## vocab
-трАтить | to spend | verb | тра́тить на + accusative
-дЕньги | money | noun, plural
-в основнОм | mostly, mainly | phrase
-жильё | housing | noun, n.
-повседнЕвный | everyday | adjective
-расхОды | expenses | noun, plural
-эконОмить | to save (money) | verb
-рАзумно | sensibly | adverb
-позволЯть себЕ | to treat yourself, to afford | phrase
-наУшники | headphones | noun, plural
-дороговАт | a bit pricey | short adjective | дорогова́ты (pl.)
-путешЕствие | trip, journey | noun, n.
-довОльно | quite, fairly | adverb
-в долг | on loan (lend, borrow) | phrase | дава́ть в долг = to lend
-сУмма | sum, amount | noun, f.
-счАстье | happiness | noun, n.
+витрачАти | to spend | verb | витрачати на + accusative
+грОші | money | noun, plural
+здебІльшого | mostly, mainly | adverb
+житлО | housing | noun, n.
+щодЕнний | everyday, daily | adjective
+витрАти | expenses | noun, plural
+заощАджувати | to save (money) | verb
+розУмно | sensibly | adverb
+дозволЯти собІ | to treat yourself, to afford | phrase
+навУшники | headphones | noun, plural
+дорогувАтий | a bit pricey | adjective
+пОдорож | trip, journey | noun, f.
+дОсить | quite, fairly | adverb
+позичАти | to lend; to borrow | verb | позичати комусь = to lend
+сУма | sum, amount | noun, f.
+щАстя | happiness | noun, n.

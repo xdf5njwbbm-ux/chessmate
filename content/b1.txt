@@ -1,770 +1,742 @@
-# lesson b1-01 | smalltalk | How was your day? | Как прошёл день?
+# lesson b1-01 | smalltalk | How was your day? | Як минув день?
 summary: Keep a casual conversation flowing with natural fillers and follow-up questions.
-intro: Real conversations are full of little words — слушай, кстати, ну, ладно — that give you time to think. Use them and you'll sound much more natural.
+intro: Real conversations are full of little words — слухай, до речі, ну, гаразд — that give you time to think. Use them and you'll sound much more natural.
 
 ## dialogue: Catching up
-Анна: Привет!|hi Как|how прошёл|went твой|your день?|day = Hi! How was your day?
-Максим: Неплохо,|not_bad но|but я|I очень|very устал.|got_tired = Not bad, but I'm really tired.
-Анна: Что|what нового?|new = What's new?
-Максим: Да|well ничего|nothing особенного.|special = Nothing special.
-Максим: Слушай,|listen я|I давно|for_a_long_time хотел|wanted с|with тобой|you поговорить.|to_talk = Listen, I've been wanting to talk to you for a while.
-Анна: О|about чём?|what = About what?
+Анна: Привіт!|hi Як|how минув|went твій|your день?|day = Hi! How was your day?
+Максим: Непогано,|not_bad але|but я|I дуже|very втомився.|got_tired = Not bad, but I'm really tired.
+Анна: Що|what нового?|new = What's new?
+Максим: Та|well нічого|nothing особливого.|special = Nothing special.
+Максим: Слухай,|listen я|I давно|for_a_long_time хотів|wanted з|with тобою|you поговорити.|to_talk = Listen, I've been wanting to talk to you for a while.
+Анна: Про|about що?|what = About what?
 
 ## phrases: Small talk
-Как|how тебе|to_you новая|new работа?|job = How's the new job?
-Ты|you слышал{слышала}|heard новость?|the_news = Have you heard the news?
-Кстати,|by_the_way ты|you не|not знаешь,|know где|where Максим?|Maksim = By the way, do you know where Maksim is?
-Ну,|well ладно,|all_right мне|to_me пора.|it's_time = Well, okay, I'd better go.
-  > Мне пора — "it's time for me" — is the polite way to wrap up a chat.
-Рад{рада}|glad был{была}|was тебя|you видеть!|to_see = It was great to see you!
+Як|how тобі|to_you нова|new робота?|job = How's the new job?
+Ти|you чув{чула}|heard новину?|the_news = Have you heard the news?
+До|by речі,|the_way ти|you не|not знаєш,|know де|where Максим?|Maksym = By the way, do you know where Maksym is?
+Ну,|well гаразд,|all_right мені|to_me пора.|it's_time = Well, okay, I'd better go.
+  > Мені пора — "it's time for me" — is the polite way to wrap up a chat.
+Радий{рада}|glad був{була}|was тебе|you бачити!|to_see = It was great to see you!
 
 ## grammar: Fillers and "How do you like…?"
-**Слушай / слушайте** ("listen") introduces a new topic. **Кстати** = "by the way". **Ну** buys time. **Ладно** = "okay, fine".
-**Как тебе** + noun? = "How do you like…?": Как тебе фильм? Как тебе Москва?
-**Рад / рада / рады** agrees with the speaker: a man says рад, a woman says рада.
-ex: Как тебе новый город? = How do you like the new city?
-ex: Мы рады вас видеть! = We're happy to see you!
+**Слухай / слухайте** ("listen") introduces a new topic. **До речі** = "by the way". **Ну** buys time. **Гаразд** = "okay, fine".
+**Як тобі** + noun? = "How do you like…?": Як тобі фільм? Як тобі Київ?
+**Радий / рада / раді** agrees with the speaker: a man says радий, a woman says рада.
+ex: Як тобі нове місто? = How do you like the new city?
+ex: Ми раді вас бачити! = We're happy to see you!
 
 ## drills
-? Как ___ твой день? | прошёл | прошла, прошло, пройти | How was your day?
-  > прошла: Прошла is feminine. День is masculine: прошёл.
-  > прошло: Прошло is neuter. День is masculine: прошёл.
-  > пройти: Пройти is the infinitive. День needs the masculine past: прошёл.
-? Что ___? | нового | новое, новый, новости | What's new?
-  > новое: The set phrase uses the genitive: Что нового?
-  > новый: Новый is the masculine adjective. The phrase is Что нового?
-  > новости: Новости means "the news". "What's new?" is Что нового?
-? Ну, ладно, мне ___. | пора | надо, нужно, время | Well, okay, I'd better go.
-  > надо: Надо ("need to") needs a verb after it (мне надо идти). On its own, "I'd better go" is мне пора.
-  > нужно: Like надо, нужно needs a verb after it. On its own: мне пора.
-  > время: Время is the noun "time" — мне время isn't idiomatic. Say мне пора.
-? Я так ___ тебя видеть! (a woman) | рада | рад, рады, радость | I'm so glad to see you!
-  > рад: Рад is what a man says. A woman says рада.
-  > рады: Рады is plural (мы рады). One woman: рада.
-  > радость: Радость is the noun "joy". "I'm glad" is рада.
+? Як ___ твій день? | минув | минула, минуло, минути | How was your day?
+  > минула: Минула is feminine. День is masculine: минув.
+  > минуло: Минуло is neuter. День is masculine: минув.
+  > минути: Минути is the infinitive. День needs the masculine past: минув.
+? Що ___? | нового | нове, новий, новини | What's new?
+  > нове: The set phrase uses the genitive: Що нового?
+  > новий: Новий is the masculine adjective. The phrase is Що нового?
+  > новини: Новини means "the news". "What's new?" is Що нового?
+? Ну, гаразд, мені ___. | пора | треба, потрібно, час | Well, okay, I'd better go.
+  > треба: Треба ("need to") needs a verb after it (мені треба йти). On its own, "I'd better go" is мені пора.
+  > потрібно: Like треба, потрібно needs a verb after it. On its own: мені пора.
+  > час: Час is the noun "time" — мені час works only with a verb (мені час іти). On its own: мені пора.
+? Я так ___ тебе бачити! (a woman) | рада | радий, раді, радість | I'm so glad to see you!
+  > радий: Радий is what a man says. A woman says рада.
+  > раді: Раді is plural (ми раді). One woman: рада.
+  > радість: Радість is the noun "joy". "I'm glad" is рада.
 
 ## vocab
-пройтИ | to go by, to pass | verb | Как прошёл день? = How was the day?
-нЕплохо | not bad | adverb
-осОбенный | special | adjective | ничего особенного = nothing special
-поговорИть | to have a talk | verb
-нОвость | news | noun, f.
-кстАти | by the way | adverb
-лАдно | okay, all right | particle
-порА | it's time | adverb | мне пора = I have to go
-рад | glad | short adjective | рада, рады
-слЫшать | to hear | verb
+минУти | to go by, to pass | verb | Як минув день? = How was the day?
+непОгано | not bad | adverb
+особлИвий | special | adjective | нічого особливого = nothing special
+поговорИти | to have a talk | verb
+новинА | news | noun, f.
+до рЕчі | by the way | phrase
+гарАзд | okay, all right | particle
+порА | it's time | adverb | мені пора = I have to go
+рАдий | glad | adjective | рада, раді
+чУти | to hear | verb
 
-# lesson b1-02 | opinions | In my opinion | По-моему
+# lesson b1-02 | opinions | In my opinion | На мою думку
 summary: Give your opinion, agree or disagree politely, and weigh both sides.
-intro: You'll learn to say "I think…" in several ways, and to disagree without sounding rude: «Я не совсем согласен с тобой, но…».
+intro: You'll learn to say "I think…" in several ways, and to disagree without sounding rude: «Я не зовсім згоден з тобою, але…».
 
 ## phrases: Saying what you think
-Я|I думаю,|think что|that нам|for_us стоит|it's_worth попробовать|trying что-нибудь|something новое.|new = I think we should try something new.
-По-моему,|in_my_view это|this отличная|excellent идея.|idea = In my opinion, it's a great idea.
-Я|I не|not совсем|entirely согласен{согласна}|agree с|with тобой,|you но|but понимаю|understand твою|your точку|point зрения.|of_view = I don't completely agree with you, but I understand your point of view.
-С|from одной|one стороны,|side это|it's дорого,|expensive с|from другой|the_other —|— удобно.|convenient = On the one hand it's expensive; on the other, it's convenient.
-А|and как|how ты|you считаешь?|think = And what do you think?
-Я|I уверен{уверена},|sure что|that всё|everything получится.|will_work_out = I'm sure everything will work out.
-Честно|honestly говоря,|speaking я|I сомневаюсь.|doubt = To be honest, I have my doubts.
-Ты|you прав{права}.|right = You're right.
-Это|it зависит|depends от|on ситуации.|the_situation = It depends on the situation.
+Я|I думаю,|think що|that нам|for_us варто|it's_worth спробувати|trying щось|something нове.|new = I think we should try something new.
+На|in мою|my думку,|opinion це|this чудова|excellent ідея.|idea = In my opinion, it's a great idea.
+Я|I не|not зовсім|entirely згоден{згодна}|agree з|with тобою,|you але|but розумію|understand твою|your точку|point зору.|of_view = I don't completely agree with you, but I understand your point of view.
+З|from одного|one боку,|side це|it's дорого,|expensive з|from іншого|the_other —|— зручно.|convenient = On the one hand it's expensive; on the other, it's convenient.
+А|and як|how ти|you вважаєш?|think = And what do you think?
+Я|I впевнений{впевнена},|sure що|that все|everything вийде.|will_work_out = I'm sure everything will work out.
+Чесно|honestly кажучи,|speaking я|I сумніваюся.|doubt = To be honest, I have my doubts.
+Ти|you маєш|have рацію.|right = You're right.
+Це|it залежить|depends від|on ситуації.|the_situation = It depends on the situation.
 
 ## grammar: Opinion frames
-**Я думаю / считаю, что…** · **По-моему,…** · **Мне кажется, что…** all introduce an opinion. Note the comma before **что**.
-**Стоит** + infinitive = "it's worth / we should": стоит попробовать.
-**Согласен / согласна с** + instrumental = "agree with": я согласна с тобой.
-ex: Мне кажется, что он прав. = I think he's right.
-ex: Тебе стоит отдохнуть. = You should get some rest.
+**Я думаю / вважаю, що…** · **На мою думку,…** · **Мені здається, що…** all introduce an opinion. Note the comma before **що**.
+**Варто** + infinitive = "it's worth / we should": варто спробувати.
+**Згоден / згодна з** + instrumental = "agree with": я згодна з тобою.
+ex: Мені здається, що він має рацію. = I think he's right.
+ex: Тобі варто відпочити. = You should get some rest.
 
 ## drills
-? Я не совсем ___ с тобой. (a man) | согласен | согласна, согласие, согласиться | I don't completely agree with you.
-  > согласна: Согласна is what a woman says. A man says согласен.
-  > согласие: Согласие is the noun "agreement". "I agree" is я согласен.
-  > согласиться: Согласиться is the infinitive "to agree". "I agree" is я согласен.
-? Нам ___ попробовать что-нибудь новое. | стоит | стоить, стоят, стоял | We should try something new.
-  > стоить: Стоить is the infinitive. "We should" is нам стоит.
-  > стоят: Стоят is plural ("they cost"). The impersonal "it's worth" is стоит.
-  > стоял: Стоял is past ("stood"). The phrase is нам стоит.
-? Я понимаю твою точку ___. | зрения | зрение, зрением, зрению | I understand your point of view.
-  > зрение: The phrase is точка зрения ("point of view"), with зрения in the genitive.
-  > зрением: Зрением is the instrumental. The fixed phrase is точка зрения.
-  > зрению: Зрению is the dative. The fixed phrase is точка зрения.
-? Это зависит от ___. | ситуации | ситуация, ситуацию, ситуацией | It depends on the situation.
-  > ситуация: От takes the genitive: от ситуации.
-  > ситуацию: Ситуацию is the accusative. От needs ситуации.
-  > ситуацией: Ситуацией is the instrumental. От needs ситуации.
+? Я не зовсім ___ з тобою. (a man) | згоден | згодна, згода, погодитися | I don't completely agree with you.
+  > згодна: Згодна is what a woman says. A man says згоден.
+  > згода: Згода is the noun "agreement". "I agree" is я згоден.
+  > погодитися: Погодитися is the infinitive "to agree". "I agree" is я згоден.
+? Нам ___ спробувати щось нове. | варто | вартий, коштує, варта | We should try something new.
+  > вартий: Вартий is an adjective (вартий уваги — worth attention). The impersonal "it's worth" is варто.
+  > коштує: Коштує means "costs" — worth money. "We should" is нам варто.
+  > варта: Варта is a noun — "the guard"! "We should" is нам варто.
+? Я розумію твою точку ___. | зору | зір, зором, зорові | I understand your point of view.
+  > зір: The phrase is точка зору ("point of view"), with зору in the genitive.
+  > зором: Зором is the instrumental. The fixed phrase is точка зору.
+  > зорові: Зорові is the dative. The fixed phrase is точка зору.
+? Це залежить від ___. | ситуації | ситуація, ситуацію, ситуацією | It depends on the situation.
+  > ситуація: Від takes the genitive: від ситуації.
+  > ситуацію: Ситуацію is the accusative. Від needs ситуації.
+  > ситуацією: Ситуацією is the instrumental. Від needs ситуації.
 
 ## vocab
-дУмать | to think | verb
-считАть | to consider, to think; to count | verb
-стОит | it's worth, one should | verb | стоит + infinitive
-по-мОему | in my opinion | adverb
-идЕя | idea | noun, f.
-совсЕм | completely, quite | adverb
-соглАсен | agree(d) | short adjective | согласна, согласны
-тОчка зрЕния | point of view | phrase
-сторонА | side | noun, f. | с одной стороны = on the one hand
-удОбно | convenient | adverb
-увЕрен | sure, confident | short adjective | уверена
-получИться | to work out, to turn out | verb
-сомневАться | to doubt | verb
-прав | right | short adjective | права, правы
-завИсеть | to depend | verb | зависеть от + genitive
+дУмати | to think | verb
+вважАти | to consider, to think | verb
+вАрто | it's worth, one should | adverb | варто + infinitive
+на мОю дУмку | in my opinion | phrase
+зОвсім | completely, quite | adverb
+згОден | agree(d) | adjective | згодна, згодні
+тОчка зОру | point of view | phrase
+зрУчно | convenient | adverb
+впЕвнений | sure, confident | adjective | впевнена
+вИйти | to work out, to turn out; to go out | verb
+мАти рАцію | to be right | phrase
+залЕжати | to depend | verb | залежати від + genitive
 
-# lesson b1-03 | hobbies | Honestly, I've never… | Честно говоря…
+# lesson b1-03 | hobbies | Honestly, I've never… | Чесно кажучи…
 summary: Talk about experiences — what you've done, never done and dream of doing.
-intro: Russian piles negatives together: «Я никогда ничего не делал» — literally "I never nothing didn't do". It's correct, and it's the only way to say it.
+intro: Ukrainian piles negatives together: «Я ніколи нічого не робив» — literally "I never nothing didn't do". It's correct, and it's the only way to say it.
 
 ## phrases: Experiences
-Ты|you когда-нибудь|ever был{была}|been в|in России?|Russia = Have you ever been to Russia?
-Нет,|no ни|not разу.|once = No, never.
-Честно|honestly говоря,|speaking я|I никогда|never раньше|before этого|this не|not делал{делала}.|did = Honestly, I've never done this before.
-  > Russian requires the double negative: никогда … не.
-Я|I ещё|yet ни|not разу|once не|not прыгал{прыгала}|jumped с|with парашютом.|a_parachute = I've never skydived yet.
-Это|it был|was мой|my первый|first раз.|time = It was my first time.
-Мне|to_me было|was немного|a_little страшно.|scary = I was a little scared.
-Ничего|nothing страшного!|terrible = It's no big deal!
-Я|I давно|for_a_long_time мечтаю|dream об|about этом.|this = I've dreamed of this for a long time.
-Никто|nobody не|not знал.|knew = Nobody knew.
-Я|I ничего|nothing не|not понял{поняла}.|understood = I didn't understand a thing.
+Ти|you колись|ever був{була}|been в|in Україні?|Ukraine = Have you ever been to Ukraine?
+Ні,|no жодного|not_a_single разу.|time = No, never.
+Чесно|honestly кажучи,|speaking я|I ніколи|never раніше|before цього|this не|not робив{робила}.|did = Honestly, I've never done this before.
+  > Ukrainian requires the double negative: ніколи … не.
+Я|I ще|yet жодного|not_a_single разу|time не|not стрибав{стрибала}|jumped з|with парашутом.|a_parachute = I've never skydived yet.
+Це|it був|was мій|my перший|first раз.|time = It was my first time.
+Мені|to_me було|was трохи|a_little страшно.|scary = I was a little scared.
+Нічого|nothing страшного!|terrible = It's no big deal!
+Я|I давно|for_a_long_time мрію|dream про|about це.|this = I've dreamed of this for a long time.
+Ніхто|nobody не|not знав.|knew = Nobody knew.
+Я|I нічого|nothing не|not зрозумів{зрозуміла}.|understood = I didn't understand a thing.
 
 ## grammar: Double negatives
-Negative words — **никогда** (never), **ничего** (nothing), **никто** (nobody), **нигде** (nowhere) — always come with **не** before the verb.
-**Ни разу** = "not once". **Когда-нибудь** = "ever" in questions.
-ex: Я нигде не был. = I haven't been anywhere.
-ex: Никто ничего не сказал. = Nobody said anything.
+Negative words — **ніколи** (never), **нічого** (nothing), **ніхто** (nobody), **ніде** (nowhere) — always come with **не** before the verb.
+**Жодного разу** = "not once". **Колись** = "ever" in questions (and "once, some day" elsewhere).
+ex: Я ніде не був. = I haven't been anywhere.
+ex: Ніхто нічого не сказав. = Nobody said anything.
 
 ## drills
-? Я никогда ___ был в России. | не | ни, нет, нету | I've never been to Russia.
-  > ни: Ни is for "neither…nor" or "not even". To negate the verb, use не: никогда не был.
-  > нет: Нет stands alone ("no", "there isn't"). Before a verb, use не.
-  > нету: Нету is colloquial for "there isn't". Before a verb, use не.
-? Ты когда-___ был в Москве? | нибудь | то, либо, ни | Have you ever been to Moscow?
-  > то: Когда-то means "once, at some point". In a question, "ever" is когда-нибудь.
-  > либо: Когда-либо is formal and bookish. In conversation, "ever" is когда-нибудь.
-  > ни: Ни doesn't attach with a hyphen. "Ever" is когда-нибудь.
-? ___ не знал. (Nobody) | Никто | Ничего, Никогда, Нигде | Nobody knew.
-  > Ничего: Ничего is "nothing". "Nobody" is никто.
-  > Никогда: Никогда is "never". "Nobody" is никто.
-  > Нигде: Нигде is "nowhere". "Nobody" is никто.
-? Я ___ не понял. (anything) | ничего | никто, никогда, нигде | I didn't understand anything.
-  > никто: Никто is "nobody". "Anything" in a negative sentence is ничего.
-  > никогда: Никогда is "never". "Anything" here is ничего.
-  > нигде: Нигде is "nowhere". "Anything" here is ничего.
+? Я ніколи ___ був в Україні. | не | ні, немає, нема | I've never been to Ukraine.
+  > ні: Ні means "no" or "not even". To negate the verb, use не: ніколи не був.
+  > немає: Немає means "there isn't". Before a verb, use не.
+  > нема: Нема is colloquial for "there isn't". Before a verb, use не.
+? Ти ___ був у Києві? (ever) | колись | ніколи, завжди, ще | Have you ever been to Kyiv?
+  > ніколи: Ніколи is "never" and needs не. In a question, "ever" is колись.
+  > завжди: Завжди is "always". "Have you ever…?" is Ти колись…?
+  > ще: Ще is "still, yet". "Ever" is колись.
+? ___ не знав. (Nobody) | Ніхто | Нічого, Ніколи, Ніде | Nobody knew.
+  > Нічого: Нічого is "nothing". "Nobody" is ніхто.
+  > Ніколи: Ніколи is "never". "Nobody" is ніхто.
+  > Ніде: Ніде is "nowhere". "Nobody" is ніхто.
+? Я ___ не зрозумів. (anything) | нічого | ніхто, ніколи, ніде | I didn't understand anything.
+  > ніхто: Ніхто is "nobody". "Anything" in a negative sentence is нічого.
+  > ніколи: Ніколи is "never". "Anything" here is нічого.
+  > ніде: Ніде is "nowhere". "Anything" here is нічого.
 
 ## vocab
-когдА-нибудь | ever | adverb
-ни рАзу | not once, never | phrase
-чЕстно говорЯ | honestly speaking | phrase
-никогдА | never | adverb
-рАньше | before, earlier | adverb
-пЕрвый | first | adjective
+жОдного рАзу | not once, never | phrase
+ніколИ | never | adverb
+рАніше | before, earlier | adverb
+пЕрший | first | adjective
 стрАшно | scary, frightening | adverb
-ничегО | nothing | pronoun | ничего страшного = no big deal
-мечтАть | to dream | verb
-никтО | nobody | pronoun
-понЯть | to understand (perfective) | verb
-нигдЕ | nowhere | adverb
+нічОго | nothing | pronoun | нічого страшного = no big deal
+ніхтО | nobody | pronoun
+зрозумІти | to understand (perfective) | verb
+нідЕ | nowhere | adverb
+стрибАти | to jump | verb
 
-# lesson b1-04 | emotions | Feelings | Чувства
+# lesson b1-04 | emotions | Feelings | Почуття
 summary: Say how you feel, ask what happened and comfort someone.
-intro: Russian expresses many feelings as "it is (sad) to me": мне грустно. Others use verbs ending in -ся: волноваться, злиться.
+intro: Ukrainian expresses many feelings as "it is (sad) to me": мені сумно. Others use verbs ending in -ся: хвилюватися, злитися.
 
 ## phrases: How do you feel?
-Я|I так|so рад{рада}|glad тебя|you видеть!|to_see = I'm so happy to see you!
-Мне|to_me грустно.|sad = I feel sad.
-Я|I волнуюсь|am_nervous из-за|because_of экзамена.|the_exam = I'm nervous about the exam.
-Не|don't волнуйся,|worry всё|everything будет|will_be хорошо.|fine = Don't worry, everything will be fine.
-Я|I злюсь|am_angry на|at себя.|myself = I'm angry at myself.
-Мне|to_me стыдно.|ashamed = I'm embarrassed.
-Я|I в|in восторге!|delight = I'm thrilled!
-Что|what случилось?|happened = What happened?
-Ты|you выглядишь|look расстроенным{расстроенной}.|upset = You look upset.
-  > Выглядеть takes the instrumental, so the adjective agrees: расстроенным (m), расстроенной (f).
-Я|I тебя|you понимаю.|understand = I understand how you feel.
+Я|I так|so радий{рада}|glad тебе|you бачити!|to_see = I'm so happy to see you!
+Мені|to_me сумно.|sad = I feel sad.
+Я|I хвилююся|am_nervous через|because_of іспит.|the_exam = I'm nervous about the exam.
+Не|don't хвилюйся,|worry все|everything буде|will_be добре.|fine = Don't worry, everything will be fine.
+Я|I злюся|am_angry на|at себе.|myself = I'm angry at myself.
+Мені|to_me соромно.|ashamed = I'm embarrassed.
+Я|I у|in захваті!|delight = I'm thrilled!
+Що|what сталося?|happened = What happened?
+Ти|you виглядаєш|look засмученим{засмученою}.|upset = You look upset.
+  > Виглядати takes the instrumental, so the adjective agrees: засмученим (m), засмученою (f).
+Я|I тебе|you розумію.|understand = I understand how you feel.
 
 ## grammar: Two ways to feel
-**Dative + adverb** for states: мне грустно, весело, скучно, стыдно, страшно, обидно.
-**Reflexive verbs** for emotions you experience: я волнуюсь, я злюсь, я радуюсь.
-**Из-за** + genitive gives a (usually negative) cause: из-за экзамена, из-за погоды.
-ex: Мне скучно. = I'm bored.
-ex: Не злись на меня! = Don't be angry with me!
+**Dative + adverb** for states: мені сумно, весело, нудно, соромно, страшно, прикро.
+**Reflexive verbs** for emotions you experience: я хвилююся, я злюся, я тішуся.
+**Через** + accusative gives a (usually negative) cause: через іспит, через погоду.
+ex: Мені нудно. = I'm bored.
+ex: Не злися на мене! = Don't be angry with me!
 
 ## drills
-? Мне ___. (I'm bored) | скучно | скучный, скучать, скука | I'm bored.
-  > скучный: Скучный is an adjective ("a boring film"). Feelings with мне use the -о form: мне скучно.
-  > скучать: Скучать is a verb (я скучаю — I miss, I'm bored). With мне use скучно.
-  > скука: Скука is the noun "boredom". "I'm bored" is мне скучно.
-? Я волнуюсь из-за ___. | экзамена | экзамен, экзаменом, экзамену | I'm nervous about the exam.
-  > экзамен: Из-за takes the genitive: из-за экзамена.
-  > экзаменом: Экзаменом is the instrumental (перед экзаменом). Из-за needs экзамена.
-  > экзамену: Экзамену is the dative. Из-за needs экзамена.
-? Не ___, всё будет хорошо. | волнуйся | волнуюсь, волнуется, волноваться | Don't worry, everything will be fine.
-  > волнуюсь: Волнуюсь is "I worry". A command to ты is волнуйся.
-  > волнуется: Волнуется is "he/she worries". A command to ты is волнуйся.
-  > волноваться: Волноваться is the infinitive. A command to ты is волнуйся.
-? Что ___? | случилось | случился, случай, случаться | What happened?
-  > случился: Случился is masculine. With что, use the neuter: случилось.
-  > случай: Случай is the noun "case, incident". "What happened?" is Что случилось?
-  > случаться: Случаться is the infinitive. "What happened?" is Что случилось?
+? Мені ___. (I'm bored) | нудно | нудний, нудьгувати, нудьга | I'm bored.
+  > нудний: Нудний is an adjective ("a boring film"). Feelings with мені use the -о form: мені нудно.
+  > нудьгувати: Нудьгувати is a verb (я нудьгую — I'm bored, I miss someone). With мені use нудно.
+  > нудьга: Нудьга is the noun "boredom". "I'm bored" is мені нудно.
+? Я хвилююся через ___. | іспит | іспиту, іспитом, іспиті | I'm nervous about the exam.
+  > іспиту: Іспиту is the genitive. Через takes the accusative: через іспит.
+  > іспитом: Іспитом is the instrumental (перед іспитом). Через needs іспит.
+  > іспиті: Іспиті is the locative (на іспиті). Через needs іспит.
+? Не ___, все буде добре. | хвилюйся | хвилююся, хвилюється, хвилюватися | Don't worry, everything will be fine.
+  > хвилююся: Хвилююся is "I worry". A command to ти is хвилюйся.
+  > хвилюється: Хвилюється is "he/she worries". A command to ти is хвилюйся.
+  > хвилюватися: Хвилюватися is the infinitive. A command to ти is хвилюйся.
+? Що ___? | сталося | стався, випадок, ставатися | What happened?
+  > стався: Стався is masculine. With що, use the neuter: сталося.
+  > випадок: Випадок is the noun "case, incident". "What happened?" is Що сталося?
+  > ставатися: Ставатися is the infinitive. "What happened?" is Що сталося?
 
 ## vocab
-грУстно | sad | adverb | мне грустно = I'm sad
-волновАться | to worry, to be nervous | verb
-из-за | because of | preposition | Takes the genitive.
-экзАмен | exam | noun, m.
-злИться | to be angry | verb
-стЫдно | ashamed, embarrassing | adverb
-востОрг | delight | noun, m. | в восторге = thrilled
-случИться | to happen | verb
-вЫглядеть | to look, to appear | verb
-расстрОенный | upset | adjective
-скУчно | boring, bored | adverb
+сУмно | sad | adverb | мені сумно = I'm sad
+хвилювАтися | to worry, to be nervous | verb
+Іспит | exam | noun, m.
+сОромно | ashamed, embarrassing | adverb
+зАхват | delight | noun, m. | у захваті = thrilled
+вИглядати | to look, to appear | verb
+засмУчений | upset | adjective
+нУдно | boring, bored | adverb
 вЕсело | fun, cheerful | adverb
 
-# lesson b1-05 | work | Work and careers | Работа и карьера
+# lesson b1-05 | work | Work and careers | Робота й кар'єра
 summary: Talk about your job, meetings, deadlines and career plans.
-intro: To say what you do for a living, use работать + instrumental: работаю менеджером, учителем, врачом.
+intro: To say what you do for a living, use працювати + instrumental: працюю менеджером, учителем, лікарем.
 
 ## phrases: At work
-Кем|as_what ты|you работаешь?|work = What do you do for a living?
-Я|I работаю|work менеджером|as_a_manager в|in крупной|large компании.|company = I work as a manager at a large company.
-Мне|to_me предложили|(they)_offered новую|new должность.|position = I've been offered a new position.
-У|by меня|me завтра|tomorrow собеседование.|interview = I have a job interview tomorrow.
-У|by нас|us совещание|meeting в|at десять.|ten = We have a meeting at ten.
-Мне|to_me нужно|need закончить|to_finish проект|the_project до|by пятницы.|Friday = I need to finish the project by Friday.
-Мой|my начальник|boss очень|very строгий.|strict = My boss is very strict.
-Мне|to_me нравится|like моя|my работа,|job но|but я|I много|a_lot работаю.|work = I like my job, but I work a lot.
-Я|I хочу|want сменить|to_change работу.|jobs = I want to change jobs.
-Я|I работаю|work удалённо.|remotely = I work remotely.
-Коллеги|colleagues мне|me помогают.|help = My colleagues help me.
+Ким|as_what ти|you працюєш?|work = What do you do for a living?
+Я|I працюю|work менеджером|as_a_manager у|in великій|large компанії.|company = I work as a manager at a large company.
+Мені|to_me запропонували|(they)_offered нову|new посаду.|position = I've been offered a new position.
+У|by мене|me завтра|tomorrow співбесіда.|interview = I have a job interview tomorrow.
+У|by нас|us нарада|meeting о|at десятій.|ten = We have a meeting at ten.
+Мені|to_me треба|need закінчити|to_finish проєкт|the_project до|by п'ятниці.|Friday = I need to finish the project by Friday.
+Мій|my начальник|boss дуже|very суворий.|strict = My boss is very strict.
+Мені|to_me подобається|like моя|my робота,|job але|but я|I багато|a_lot працюю.|work = I like my job, but I work a lot.
+Я|I хочу|want змінити|to_change роботу.|jobs = I want to change jobs.
+Я|I працюю|work віддалено.|remotely = I work remotely.
+Колеги|colleagues мені|me допомагають.|help = My colleagues help me.
 
-## grammar: Профессия and "they"
-**Работать** + instrumental: работать программист**ом**, учител**ем**, медсестр**ой**. The question is **Кем ты работаешь?**
-Russian often uses an unnamed "they" instead of the passive: **мне предложили** = "I was offered", **мне сказали** = "I was told".
-ex: Она работает врачом. = She works as a doctor.
-ex: Нам сказали, что совещание перенесли. = We were told the meeting was moved.
+## grammar: Professions and "they"
+**Працювати** + instrumental: працювати програміст**ом**, учител**ем**, медсестр**ою**. The question is **Ким ти працюєш?**
+Ukrainian often uses an unnamed "they" instead of the passive: **мені запропонували** = "I was offered", **мені сказали** = "I was told".
+ex: Вона працює лікаркою. = She works as a doctor.
+ex: Нам сказали, що нараду перенесли. = We were told the meeting was moved.
 
 ## drills
-? ___ ты работаешь? | Кем | Кто, Как, Где | What do you do for a living?
-  > Кто: A job after работать is in the instrumental (работать кем?), so the question is Кем.
-  > Как: Как is "how". To ask about someone's job: Кем ты работаешь?
-  > Где: Где is "where" — the answer would be a place. For a job title: Кем.
-? Я работаю ___. (менеджер) | менеджером | менеджер, менеджера, менеджеру | I work as a manager.
-  > менеджер: Работать (as a job) takes the instrumental: работаю менеджером.
-  > менеджера: Менеджера is the genitive or accusative. Работать needs менеджером.
-  > менеджеру: Менеджеру is the dative. Работать needs менеджером.
-? Мне ___ новую должность. | предложили | предложил, предлагаю, предложить | I've been offered a new position.
-  > предложил: Предложил is "he offered" and needs a subject. With no subject ("they offered", meaning "I was offered"): предложили.
-  > предлагаю: Предлагаю is "I offer" (present). "I was offered" is мне предложили.
-  > предложить: Предложить is the infinitive. "I was offered" is мне предложили.
-? Мне нужно закончить проект до ___. | пятницы | пятница, пятницу, пятницей | I need to finish the project by Friday.
-  > пятница: До takes the genitive: до пятницы.
-  > пятницу: Пятницу is the accusative (в пятницу, "on Friday"). До needs пятницы.
-  > пятницей: Пятницей is the instrumental (перед пятницей). До needs пятницы.
+? ___ ти працюєш? | Ким | Хто, Як, Де | What do you do for a living?
+  > Хто: A job after працювати is in the instrumental (працювати ким?), so the question is Ким.
+  > Як: Як is "how". To ask about someone's job: Ким ти працюєш?
+  > Де: Де is "where" — the answer would be a place. For a job title: Ким.
+? Я працюю ___. (менеджер) | менеджером | менеджер, менеджера, менеджеру | I work as a manager.
+  > менеджер: Працювати (as a job) takes the instrumental: працюю менеджером.
+  > менеджера: Менеджера is the genitive or accusative. Працювати needs менеджером.
+  > менеджеру: Менеджеру is the dative. Працювати needs менеджером.
+? Мені ___ нову посаду. | запропонували | запропонував, пропоную, запропонувати | I've been offered a new position.
+  > запропонував: Запропонував is "he offered" and needs a subject. With no subject ("they offered", meaning "I was offered"): запропонували.
+  > пропоную: Пропоную is "I offer" (present). "I was offered" is мені запропонували.
+  > запропонувати: Запропонувати is the infinitive. "I was offered" is мені запропонували.
+? Мені треба закінчити проєкт до ___. | п'ятниці | п'ятниця, п'ятницю, п'ятницею | I need to finish the project by Friday.
+  > п'ятниця: До takes the genitive: до п'ятниці.
+  > п'ятницю: П'ятницю is the accusative (у п'ятницю, "on Friday"). До needs п'ятниці.
+  > п'ятницею: П'ятницею is the instrumental (перед п'ятницею). До needs п'ятниці.
 
 ## vocab
-кем | as what, as whom | pronoun | Кем ты работаешь?
+ким | as what, as whom | pronoun | Ким ти працюєш?
 мЕнеджер | manager | noun, m.
-компАния | company | noun, f.
-предложИть | to offer, to suggest | verb
-дОлжность | position, post | noun, f.
-собесЕдование | job interview | noun, n.
-совещАние | meeting | noun, n.
-закОнчить | to finish | verb
-прОект | project | noun, m.
+компАнія | company | noun, f.
+запропонувАти | to offer, to suggest | verb
+посАда | position, post | noun, f.
+співбЕсіда | job interview | noun, f.
+нарАда | meeting | noun, f.
 начАльник | boss | noun, m.
-стрОгий | strict | adjective
-сменИть | to change | verb
-удалённо | remotely | adverb
-коллЕга | colleague | noun, m./f.
-помогАть | to help | verb | Takes the dative.
-карьЕра | career | noun, f.
+сувОрий | strict | adjective
+віддАлено | remotely | adverb
+допомагАти | to help | verb | Takes the dative.
+кар'Єра | career | noun, f.
 
-# lesson b1-06 | dating | Dating and communication | Свидания и общение
+# lesson b1-06 | dating | Dating and communication | Побачення та спілкування
 summary: Invite someone out, say you like them and keep the conversation warm.
-intro: «Ты мне нравишься» — "you are pleasing to me" — is how Russians say "I like you" romantically. The roles are reversed compared with English.
+intro: «Ти мені подобаєшся» — "you are pleasing to me" — is how Ukrainians say "I like you" romantically. The roles are reversed compared with English.
 
 ## phrases: Getting closer
-Можно|may_I пригласить|invite тебя|you на|to ужин?|dinner = May I take you out to dinner?
-С|with удовольствием.|pleasure Когда|when тебе|for_you удобно?|convenient = I'd love to. When works for you?
-Мне|to_me с|with тобой|you интересно.|interesting = I really enjoy talking with you.
-Ты|you мне|to_me нравишься.|are_pleasing = I like you.
+Можна|may_I запросити|invite тебе|you на|to вечерю?|dinner = May I take you out to dinner?
+Із|with задоволенням.|pleasure Коли|when тобі|for_you зручно?|convenient = I'd love to. When works for you?
+Мені|to_me з|with тобою|you цікаво.|interesting = I really enjoy talking with you.
+Ти|you мені|to_me подобаєшся.|are_pleasing = I like you.
   > Literally "you are pleasing to me".
-Я|I тебе|to_you нравлюсь?|am_pleasing = Do you like me?
-Давай|let's ещё|again встретимся.|meet = Let's see each other again.
-Мне|to_me кажется,|it_seems нам|we нужно|need поговорить.|to_talk = I think we need to talk.
-Я|I скучаю|miss по|— тебе.|you = I miss you.
-  > Скучать по + dative: скучаю по тебе, по дому.
-Спасибо|thanks за|for чудесный|wonderful вечер!|evening = Thank you for a wonderful evening!
-Напиши,|text_me когда|when доедешь.|you_get_home = Text me when you get home.
-  > A caring Russian goodbye: let me know you got there safely.
+Я|I тобі|to_you подобаюся?|am_pleasing = Do you like me?
+Давай|let's ще|again зустрінемося.|meet = Let's see each other again.
+Мені|to_me здається,|it_seems нам|we треба|need поговорити.|to_talk = I think we need to talk.
+Я|I сумую|miss за|— тобою.|you = I miss you.
+  > Сумувати за + instrumental: сумую за тобою, за домом.
+Дякую|thanks за|for чудовий|wonderful вечір!|evening = Thank you for a wonderful evening!
+Напиши,|text_me коли|when доїдеш.|you_get_home = Text me when you get home.
+  > A caring Ukrainian goodbye: let me know you got there safely.
 
 ## grammar: Who likes whom
-With **нравиться**, the person who likes is in the dative and the person liked is the subject:
-**ты** мне нравишься (I like you) · **я** тебе нравлюсь? (do you like me?) · **она** ему нравится (he likes her).
-**Пригласить** + accusative + **на** + accusative: пригласить тебя на ужин, на свидание.
-ex: Он мне очень нравится. = I really like him.
-ex: Я скучаю по родителям. = I miss my parents.
+With **подобатися**, the person who likes is in the dative and the person liked is the subject:
+**ти** мені подобаєшся (I like you) · **я** тобі подобаюся? (do you like me?) · **вона** йому подобається (he likes her).
+**Запросити** + accusative + **на** + accusative: запросити тебе на вечерю, на побачення.
+ex: Він мені дуже подобається. = I really like him.
+ex: Я сумую за батьками. = I miss my parents.
 
 ## drills
-? Ты мне ___. | нравишься | нравлюсь, нравится, нравятся | I like you.
-  > нравлюсь: Нравлюсь is "I am liked" and goes with я (я тебе нравлюсь). With ты: нравишься.
-  > нравится: Нравится is the он/она/оно form. With ты: нравишься.
-  > нравятся: Нравятся is plural. With ты: нравишься.
-? Я скучаю по ___. | тебе | тебя, ты, тобой | I miss you.
-  > тебя: Тебя is the genitive or accusative. Скучать по takes the dative: по тебе.
-  > ты: Ты is the subject form. Скучать по needs тебе.
-  > тобой: Тобой is the instrumental (с тобой). Скучать по needs тебе.
-? Можно пригласить тебя на ___? | ужин | ужина, ужине, ужином | May I invite you to dinner?
-  > ужина: Ужина is the genitive. Inviting to an event is на + accusative: на ужин.
-  > ужине: На ужине means "at dinner". Inviting someone to dinner is на ужин.
-  > ужином: Ужином is the instrumental (за ужином, "over dinner"). Inviting is на ужин.
-? Спасибо за ___ вечер! | чудесный | чудесного, чудесным, чудесная | Thank you for a wonderful evening!
-  > чудесного: Чудесного is genitive (or for living things). Вечер isn't alive, so after за it keeps the plain form: чудесный.
-  > чудесным: Чудесным is the instrumental. За ("for") takes the accusative: чудесный.
-  > чудесная: Чудесная is feminine. Вечер is masculine: чудесный.
+? Ти мені ___. | подобаєшся | подобаюся, подобається, подобаються | I like you.
+  > подобаюся: Подобаюся is "I am liked" and goes with я (я тобі подобаюся). With ти: подобаєшся.
+  > подобається: Подобається is the він/вона/воно form. With ти: подобаєшся.
+  > подобаються: Подобаються is plural. With ти: подобаєшся.
+? Я сумую за ___. | тобою | тебе, ти, тобі | I miss you.
+  > тебе: Тебе is the genitive or accusative. Сумувати за takes the instrumental: за тобою.
+  > ти: Ти is the subject form. Сумувати за needs тобою.
+  > тобі: Тобі is the dative. Сумувати за needs тобою.
+? Можна запросити тебе на ___? | вечерю | вечеря, вечері, вечерею | May I invite you to dinner?
+  > вечеря: Inviting to an event is на + accusative: на вечерю.
+  > вечері: На вечері means "at dinner". Inviting someone to dinner is на вечерю.
+  > вечерею: Вечерею is the instrumental (за вечерею, "over dinner"). Inviting is на вечерю.
+? Дякую за ___ вечір! | чудовий | чудового, чудовим, чудова | Thank you for a wonderful evening!
+  > чудового: Чудового is genitive (or for living things). Вечір isn't alive, so after за it keeps the plain form: чудовий.
+  > чудовим: Чудовим is the instrumental. За ("for") takes the accusative: чудовий.
+  > чудова: Чудова is feminine. Вечір is masculine: чудовий.
 
 ## vocab
-свидАние | date (romantic) | noun, n.
-пригласИть | to invite | verb
-удОбно | convenient | adverb
-обИдеть | to offend, to hurt | verb
-скучАть | to miss; to be bored | verb | скучать по + dative
-чудЕсный | wonderful | adjective
-общЕние | communication | noun, n.
-отношЕния | relationship | noun, plural
-нрАвиться | to be liked by | verb | ты мне нравишься = I like you
+побАчення | date (romantic) | noun, n.
+запросИти | to invite | verb
+обрАзити | to offend, to hurt | verb
+сумувАти | to miss; to be sad | verb | сумувати за + instrumental
+чудОвий | wonderful | adjective
+спілкувАння | communication | noun, n.
+подОбатися | to be liked by | verb | ти мені подобаєшся = I like you
 
-# lesson b1-07 | movies | Movies and entertainment | Кино и развлечения
+# lesson b1-07 | movies | Movies and entertainment | Кіно та розваги
 summary: Discuss films and series — genres, plot, actors and what you thought.
-intro: In the past tense, понравиться agrees with the thing you liked: мне понравился фильм, мне понравилась книга.
+intro: In the past tense, сподобатися agrees with the thing you liked: мені сподобався фільм, мені сподобалася книжка.
 
 ## phrases: Talking about films
-Какие|what_kind_of фильмы|films тебе|to_you нравятся?|appeal = What kind of movies do you like?
-Мне|to_me нравятся|appeal комедии|comedies и|and детективы.|crime_dramas = I like comedies and crime dramas.
-Этот|this фильм|film основан|is_based на|on реальных|real событиях.|events = This film is based on true events.
-Кто|who играет|plays главную|the_lead роль?|role = Who plays the lead?
-Сюжет|the_plot очень|very захватывающий.|gripping = The plot is really gripping.
-Мне|to_me не|not понравился|appealed конец.|the_ending = I didn't like the ending.
-Давай|let's посмотрим|watch что-нибудь|something на|on выходных.|the_weekend = Let's watch something this weekend.
-Ты|you смотрел{смотрела}|watched этот|this сериал?|series = Have you watched this series?
-Не|don't рассказывай,|tell я|I ещё|still не|not досмотрел{досмотрела}!|finished_watching = Don't tell me — I haven't finished it yet!
+Які|what_kind_of фільми|films тобі|to_you подобаються?|appeal = What kind of movies do you like?
+Мені|to_me подобаються|appeal комедії|comedies і|and детективи.|crime_dramas = I like comedies and crime dramas.
+Цей|this фільм|film заснований|is_based на|on реальних|real подіях.|events = This film is based on true events.
+Хто|who грає|plays головну|the_lead роль?|role = Who plays the lead?
+Сюжет|the_plot дуже|very захопливий.|gripping = The plot is really gripping.
+Мені|to_me не|not сподобався|appealed кінець.|the_ending = I didn't like the ending.
+Давай|let's подивимося|watch щось|something на|on вихідних.|the_weekend = Let's watch something this weekend.
+Ти|you дивився{дивилася}|watched цей|this серіал?|series = Have you watched this series?
+Не|don't розповідай,|tell я|I ще|still не|not додивився{додивилася}!|finished_watching = Don't tell me — I haven't finished it yet!
 
-## grammar: Понравился, понравилась…
-The past tense of **(по)нравиться** agrees with the thing liked, not with you:
-мне понравил**ся** фильм · мне понравил**ась** книга · мне понравил**ось** кино · мне понравил**ись** актёры.
-ex: Тебе понравилась музыка? = Did you like the music?
-ex: Нам очень понравился спектакль. = We really enjoyed the play.
+## grammar: Сподобався, сподобалася…
+The past tense of **(с)подобатися** agrees with the thing liked, not with you:
+мені сподобав**ся** фільм · мені сподобала**ся** книжка · мені сподобало**ся** кіно · мені сподобали**ся** актори.
+ex: Тобі сподобалася музика? = Did you like the music?
+ex: Нам дуже сподобалася вистава. = We really enjoyed the play.
 
 ## drills
-? Мне не ___ конец. | понравился | понравилась, понравилось, понравились | I didn't like the ending.
-  > понравилась: Понравилась is feminine. Конец is masculine: понравился.
-  > понравилось: Понравилось is neuter. Конец is masculine: понравился.
-  > понравились: Понравились is plural. One конец: понравился.
-? Тебе ___ книга? | понравилась | понравился, понравилось, понравились | Did you like the book?
-  > понравился: Понравился is masculine. Книга is feminine: понравилась.
-  > понравилось: Понравилось is neuter. Книга is feminine: понравилась.
-  > понравились: Понравились is plural. One книга: понравилась.
-? Фильм основан на реальных ___. | событиях | события, событий, событиями | The film is based on true events.
-  > события: Основан на takes the prepositional: на реальных событиях.
-  > событий: Событий is the genitive plural. Основан на needs событиях.
-  > событиями: Событиями is the instrumental. Основан на needs событиях.
-? Кто играет главную ___? | роль | роли, ролью, ролей | Who plays the lead?
-  > роли: Роли is the genitive or plural. Играть takes the accusative, which for роль is just роль.
-  > ролью: Ролью is the instrumental. The object of играть is роль.
+? Мені не ___ кінець. | сподобався | сподобалася, сподобалося, сподобалися | I didn't like the ending.
+  > сподобалася: Сподобалася is feminine. Кінець is masculine: сподобався.
+  > сподобалося: Сподобалося is neuter. Кінець is masculine: сподобався.
+  > сподобалися: Сподобалися is plural. One кінець: сподобався.
+? Тобі ___ книжка? | сподобалася | сподобався, сподобалося, сподобалися | Did you like the book?
+  > сподобався: Сподобався is masculine. Книжка is feminine: сподобалася.
+  > сподобалося: Сподобалося is neuter. Книжка is feminine: сподобалася.
+  > сподобалися: Сподобалися is plural. One книжка: сподобалася.
+? Фільм заснований на реальних ___. | подіях | події, подій, подіями | The film is based on true events.
+  > події: Заснований на takes the locative: на реальних подіях.
+  > подій: Подій is the genitive plural. Заснований на needs подіях.
+  > подіями: Подіями is the instrumental. Заснований на needs подіях.
+? Хто грає головну ___? | роль | ролі, роллю, ролей | Who plays the lead?
+  > ролі: Ролі is the genitive or plural. Грати takes the accusative, which for роль is just роль.
+  > роллю: Роллю is the instrumental. The object of грати is роль.
   > ролей: Ролей is the genitive plural. One role: роль.
 
 ## vocab
-комЕдия | comedy | noun, f.
+комЕдія | comedy | noun, f.
 детектИв | detective story, crime drama | noun, m.
-оснОван | based | short participle | основан на + prepositional
-реАльный | real | adjective
-собЫтие | event | noun, n.
-глАвная роль | lead role | phrase
-сюжЕт | plot | noun, m.
-захвАтывающий | gripping, exciting | adjective
-конЕц | end | noun, m.
-понрАвиться | to like (perfective) | verb
-расскАзывать | to tell | verb
-досмотрЕть | to watch to the end | verb
-развлечЕние | entertainment | noun, n.
+заснОваний | based | adjective | заснований на + locative
+реАльний | real | adjective
+пОдія | event | noun, f.
+головнА роль | lead role | phrase
+захОпливий | gripping, exciting | adjective
+кінЕць | end | noun, m.
+розповідАти | to tell | verb
+додивИтися | to watch to the end | verb
+розвАга | entertainment | noun, f.
 
-# lesson b1-08 | money | Money | Деньги
+# lesson b1-08 | money | Money | Гроші
 summary: Pay, borrow, save and talk about prices without awkwardness.
-intro: Russian has a lovely idiom for "I can't afford it": «Это мне не по карману» — "it doesn't fit my pocket".
+intro: Ukrainian has a handy phrase for "I can't afford it": «Це мені не по кишені» — "it doesn't fit my pocket".
 
 ## phrases: Money talk
-Я|I коплю|am_saving на|for отпуск.|a_vacation = I'm saving up for a vacation.
-Это|this мне|to_me не|not по|within карману.|pocket = I can't afford it.
-Можно|may_I заплатить|pay наличными?|in_cash = Can I pay in cash?
-Сколько|how_much с|from меня?|me = How much do I owe?
-Я|I забыл{забыла}|forgot кошелёк|wallet дома.|at_home = I left my wallet at home.
-Одолжи|lend мне,|me пожалуйста,|please тысячу|a_thousand рублей.|rubles = Could you lend me a thousand rubles?
-Я|I верну|will_return завтра.|tomorrow = I'll pay you back tomorrow.
-Цены|prices выросли.|have_risen = Prices have gone up.
-Здесь|here есть|is_there банкомат?|an_ATM = Is there an ATM here?
-Я|I слежу|keep_track за|of своими|my_own расходами.|expenses = I keep track of my spending.
+Я|I відкладаю|am_saving на|for відпустку.|a_vacation = I'm saving up for a vacation.
+Це|this мені|to_me не|not по|within кишені.|pocket = I can't afford it.
+Можна|may_I заплатити|pay готівкою?|in_cash = Can I pay in cash?
+Скільки|how_much з|from мене?|me = How much do I owe?
+Я|I забув{забула}|forgot гаманець|wallet удома.|at_home = I left my wallet at home.
+Позич|lend мені,|me будь|be ласка,|kind тисячу|a_thousand гривень.|hryvnias = Could you lend me a thousand hryvnias?
+Я|I поверну|will_return завтра.|tomorrow = I'll pay you back tomorrow.
+Ціни|prices зросли.|have_risen = Prices have gone up.
+Тут|here є|is_there банкомат?|an_ATM = Is there an ATM here?
+Я|I стежу|keep_track за|of своїми|my_own витратами.|expenses = I keep track of my spending.
 
 ## grammar: Useful money verbs
-**Копить на** + accusative = "save up for": копить на машину. **Платить / заплатить** + instrumental for the means: картой, наличными.
-**Следить за** + instrumental = "keep an eye on": следить за расходами, за ценами.
-ex: Мы копим на квартиру. = We're saving up for an apartment.
-ex: Я заплачу картой. = I'll pay by card.
+**Відкладати на** + accusative = "save up for": відкладати на машину. **Платити / заплатити** + instrumental for the means: карткою, готівкою.
+**Стежити за** + instrumental = "keep an eye on": стежити за витратами, за цінами.
+ex: Ми відкладаємо на квартиру. = We're saving up for an apartment.
+ex: Я заплачу карткою. = I'll pay by card.
 
 ## drills
-? Я коплю на ___. | отпуск | отпуска, отпуском, отпуске | I'm saving for a vacation.
-  > отпуска: Отпуска is the genitive. Saving for something is копить на + accusative: на отпуск.
-  > отпуском: Отпуском is the instrumental. Saving for it: на отпуск.
-  > отпуске: В отпуске means "on vacation". Saving for one is копить на отпуск.
-? Это мне не по ___. | карману | карман, кармана, карманом | I can't afford it.
-  > карман: The idiom is не по карману ("not for my pocket"), with по + dative.
-  > кармана: Кармана is the genitive. The idiom is не по карману.
-  > карманом: Карманом is the instrumental. The idiom is не по карману.
-? Можно заплатить ___? (in cash) | наличными | наличные, наличных, наличным | Can I pay in cash?
-  > наличные: Paying with something uses the instrumental: платить наличными.
-  > наличных: Наличных is the genitive. Paying with it: наличными.
-  > наличным: Наличным is the dative. Paying with it: наличными.
-? Я слежу за своими ___. | расходами | расходы, расходов, расходам | I keep track of my spending.
-  > расходы: Следить за takes the instrumental: за своими расходами.
-  > расходов: Расходов is the genitive. Следить за needs расходами.
-  > расходам: Расходам is the dative. Следить за needs расходами.
+? Я відкладаю на ___. | відпустку | відпустки, відпусткою, відпустці | I'm saving for a vacation.
+  > відпустки: Відпустки is the genitive. Saving for something is відкладати на + accusative: на відпустку.
+  > відпусткою: Відпусткою is the instrumental. Saving for it: на відпустку.
+  > відпустці: У відпустці means "on vacation". Saving for one is відкладати на відпустку.
+? Це мені не по ___. | кишені | кишеня, кишеню, кишенею | I can't afford it.
+  > кишеня: The idiom is не по кишені ("not for my pocket"), with по + locative.
+  > кишеню: Кишеню is the accusative. The idiom is не по кишені.
+  > кишенею: Кишенею is the instrumental. The idiom is не по кишені.
+? Можна заплатити ___? (in cash) | готівкою | готівка, готівки, готівці | Can I pay in cash?
+  > готівка: Paying with something uses the instrumental: платити готівкою.
+  > готівки: Готівки is the genitive. Paying with it: готівкою.
+  > готівці: Готівці is the dative or locative. Paying with it: готівкою.
+? Я стежу за своїми ___. | витратами | витрати, витрат, витратам | I keep track of my spending.
+  > витрати: Стежити за takes the instrumental: за своїми витратами.
+  > витрат: Витрат is the genitive. Стежити за needs витратами.
+  > витратам: Витратам is the dative. Стежити за needs витратами.
 
 ## vocab
-дЕньги | money | noun, plural
-копИть | to save up | verb
-Отпуск | vacation, leave | noun, m.
-кармАн | pocket | noun, m.
-налИчные | cash | noun, plural
-кошелёк | wallet | noun, m.
-одолжИть | to lend, to borrow | verb
-вернУть | to return, to pay back | verb
-ценА | price | noun, f.
-вЫрасти | to grow, to rise | verb
+відпУстка | vacation, leave | noun, f.
+кишЕня | pocket | noun, f.
+готІвка | cash | noun, f.
+гамАнець | wallet | noun, m.
+позИчити | to lend, to borrow | verb
+повернУти | to return, to pay back | verb
+цінА | price | noun, f.
+зростИ | to grow, to rise | verb
 банкомАт | ATM | noun, m.
-следИть | to keep track of | verb | следить за + instrumental
-расхОды | expenses | noun, plural
+стЕжити | to keep track of | verb | стежити за + instrumental
 
-# lesson b1-09 | problems | Problems and disagreements | Проблемы и споры
+# lesson b1-09 | problems | Problems and disagreements | Проблеми та суперечки
 summary: Disagree, apologise, clear up a misunderstanding and make peace.
 intro: Arguments happen in every language. Here you'll learn to defend your view, admit a mistake and move on gracefully.
 
 ## phrases: Working it out
-Мне|to_me кажется,|it_seems ты|you не|not прав{права}.|right = I think you're wrong.
-Давай|let's не|not будем|— ссориться.|quarrel = Let's not argue.
-Извини,|sorry я|I не|not хотел{хотела}|meant тебя|you обидеть.|to_offend = Sorry, I didn't mean to offend you.
-Ты|you меня|me не|not так|right понял{поняла}.|understood = You've misunderstood me.
-Я|I имел{имела}|had в|in виду|view другое.|something_else = I meant something else.
-Это|it's не|not моя|my вина.|fault = It's not my fault.
-Давай|let's найдём|find компромисс.|a_compromise = Let's find a compromise.
-Меня|me это|this раздражает.|irritates = That annoys me.
-Я|I готов{готова}|ready обсудить|to_discuss это|it спокойно.|calmly = I'm ready to talk about it calmly.
-Ладно,|okay проехали.|moving_on = Okay, let's drop it.
-  > Проехали — colloquial "let's move on", literally "we've driven past".
+Мені|to_me здається,|it_seems ти|you не|not маєш|have рації.|right = I think you're wrong.
+Давай|let's не|not будемо|— сваритися.|quarrel = Let's not argue.
+Вибач,|sorry я|I не|not хотів{хотіла}|meant тебе|you образити.|to_offend = Sorry, I didn't mean to offend you.
+Ти|you мене|me не|not так|right зрозумів{зрозуміла}.|understood = You've misunderstood me.
+Я|I мав{мала}|had на|in увазі|mind інше.|something_else = I meant something else.
+Це|it's не|not моя|my провина.|fault = It's not my fault.
+Давай|let's знайдемо|find компроміс.|a_compromise = Let's find a compromise.
+Мене|me це|this дратує.|irritates = That annoys me.
+Я|I готовий{готова}|ready обговорити|to_discuss це|it спокійно.|calmly = I'm ready to talk about it calmly.
+Гаразд,|okay забудьмо.|let's_forget = Okay, let's drop it.
+  > Забудьмо — "let's forget it" — is a friendly way to drop an argument.
 
 ## grammar: Clearing things up
-**Иметь в виду** = "to mean": я имел в виду другое. **Не так понять** = "to misunderstand".
-**Давай не будем** + imperfective infinitive = "let's not…": давай не будем спорить.
-ex: Что ты имеешь в виду? = What do you mean?
-ex: Давай не будем об этом. = Let's not talk about that.
+**Мати на увазі** = "to mean": я мав на увазі інше. **Не так зрозуміти** = "to misunderstand".
+**Давай не будемо** + imperfective infinitive = "let's not…": давай не будемо сперечатися.
+ex: Що ти маєш на увазі? = What do you mean?
+ex: Давай не будемо про це. = Let's not talk about that.
 
 ## drills
-? Давай не будем ___. | ссориться | поссоримся, ссорились, ссора | Let's not argue.
-  > поссоримся: Поссоримся is "we'll fall out". After не будем, use an infinitive: ссориться.
-  > ссорились: Ссорились is past. After не будем, use an infinitive: ссориться.
-  > ссора: Ссора is the noun "a quarrel". After не будем, use the verb: ссориться.
-? Я имел в ___ другое. | виду | вид, виде, видом | I meant something else.
-  > вид: The fixed phrase is иметь в виду ("to mean").
-  > виде: В виде means "in the form of". "I meant" is имел в виду.
-  > видом: Видом is the instrumental. The fixed phrase is иметь в виду.
-? Это не моя ___. | вина | вину, вины, виной | It's not my fault.
-  > вину: Вину is the accusative (an object). Here вина is the subject: моя вина.
-  > вины: Вины is the genitive. As the subject: вина.
-  > виной: Виной is the instrumental. With моя, use вина.
-? Ты меня не так ___. | понял | понимаю, понять, понятно | You misunderstood me.
-  > понимаю: Понимаю is "I understand" (я, present). "You understood" to a man is понял.
-  > понять: Понять is the infinitive. "You understood" is ты понял.
-  > понятно: Понятно means "it's clear". "You understood" is ты понял.
+? Давай не будемо ___. | сваритися | посваримося, сварилися, сварка | Let's not argue.
+  > посваримося: Посваримося is "we'll fall out". After не будемо, use an infinitive: сваритися.
+  > сварилися: Сварилися is past. After не будемо, use an infinitive: сваритися.
+  > сварка: Сварка is the noun "a quarrel". After не будемо, use the verb: сваритися.
+? Я мав на ___ інше. | увазі | увага, увагу, увагою | I meant something else.
+  > увага: The fixed phrase is мати на увазі ("to mean"), with the locative увазі.
+  > увагу: Увагу is the accusative (звернути увагу — to pay attention). "I meant" is мав на увазі.
+  > увагою: Увагою is the instrumental. The fixed phrase is мати на увазі.
+? Це не моя ___. | провина | провину, провини, провиною | It's not my fault.
+  > провину: Провину is the accusative (an object). Here провина is the subject: моя провина.
+  > провини: Провини is the genitive. As the subject: провина.
+  > провиною: Провиною is the instrumental. With моя, use провина.
+? Ти мене не так ___. | зрозумів | розумію, зрозуміти, зрозуміло | You misunderstood me.
+  > розумію: Розумію is "I understand" (я, present). "You understood" to a man is зрозумів.
+  > зрозуміти: Зрозуміти is the infinitive. "You understood" is ти зрозумів.
+  > зрозуміло: Зрозуміло means "it's clear". "You understood" is ти зрозумів.
 
 ## vocab
-ссОриться | to quarrel | verb
-имЕть в видУ | to mean | phrase
-винА | fault, guilt | noun, f.
-компромИсс | compromise | noun, m.
-раздражАть | to irritate | verb
-обсудИть | to discuss | verb
-спокОйно | calmly | adverb
-спор | argument, dispute | noun, m.
-проЕхали | let's drop it | phrase | Colloquial.
+сварИтися | to quarrel | verb
+провИна | fault, guilt | noun, f.
+компромІс | compromise | noun, m.
+суперЕчка | argument, dispute | noun, f.
+сперечАтися | to argue | verb
+забУдьмо | let's drop it | phrase | Literally "let's forget".
 
-# lesson b1-10 | grammar | If… | Если бы…
+# lesson b1-10 | grammar | If… | Якби…
 summary: Make real and hypothetical conditions — in life and at the board.
-intro: Russian uses one simple pattern for "if I had…" and "if I had had…": если бы + past tense, then бы + past tense.
+intro: Ukrainian uses one simple pattern for "if I had…" and "if I had had…": якби + past tense, then б + past tense.
 
 ## phrases: Conditions
-Если|if ты|you пойдёшь|go конём,|with_the_knight я|I возьму|will_take ладью.|the_rook = If you move your knight, I'll take the rook.
-Если|if будет|it_will_be дождь,|rain мы|we останемся|will_stay дома.|at_home = If it rains, we'll stay home.
-Если|if бы|— у|by меня|me было|was время,|time я|I бы|would поехал{поехала}|go в|to Россию.|Russia = If I had time, I'd go to Russia.
-Если|if бы|— ты|you взял{взяла}|took пешку,|the_pawn ты|you бы|would выиграл{выиграла}.|have_won = If you'd taken the pawn, you would have won.
-На|in твоём|your месте|place я|I бы|would не|not торопился{торопилась}.|hurry = If I were you, I wouldn't rush.
-Что|what бы|would ты|you сделал{сделала}?|do = What would you do?
-Если|if хочешь,|you_want приходи.|come = Come over if you want.
+Якщо|if ти|you підеш|go конем,|with_the_knight я|I візьму|will_take туру.|the_rook = If you move your knight, I'll take the rook.
+Якщо|if буде|it_will_be дощ,|rain ми|we залишимося|will_stay вдома.|at_home = If it rains, we'll stay home.
+Якби|if у|by мене|me був|was час,|time я|I б|would поїхав{поїхала}|go в|to Україну.|Ukraine = If I had time, I'd go to Ukraine.
+Якби|if ти|you взяв{взяла}|took пішака,|the_pawn ти|you б|would виграв{виграла}.|have_won = If you'd taken the pawn, you would have won.
+На|in твоєму|your місці|place я|I б|would не|not поспішав{поспішала}.|hurry = If I were you, I wouldn't rush.
+Що|what б|would ти|you зробив{зробила}?|do = What would you do?
+Якщо|if хочеш,|you_want приходь.|come = Come over if you want.
 
 ## grammar: Real and unreal
-**Real:** если + future → future. Если пойдёт дождь, мы останемся дома.
-**Unreal:** если **бы** + past → **бы** + past. The same form covers "if I had" and "if I had had": если бы я знал, я бы сказал = "if I knew, I'd tell" or "if I'd known, I'd have told".
-**На твоём месте** = "in your place / if I were you".
-ex: Если бы я знал, я бы позвонил. = If I'd known, I would have called.
-ex: Я бы на твоём месте отдохнул. = If I were you, I'd get some rest.
+**Real:** якщо + future → future. Якщо піде дощ, ми залишимося вдома.
+**Unreal:** **якби** + past → **б** + past. The same form covers "if I had" and "if I had had": якби я знав, я б сказав = "if I knew, I'd tell" or "if I'd known, I'd have told".
+**На твоєму місці** = "in your place / if I were you".
+ex: Якби я знав, я б подзвонив. = If I'd known, I would have called.
+ex: Я б на твоєму місці відпочив. = If I were you, I'd get some rest.
 
 ## drills
-? Если ___ у меня было время, я бы поехал. | бы | будет, был, будь | If I had time, I'd go.
-  > будет: Будет is "will be" — a real future condition. This one is imaginary (я бы поехал), so: если бы.
-  > был: Был is "was". An imaginary condition needs бы.
-  > будь: Будь is the command "be!". An imaginary condition needs бы.
-? Если будет дождь, мы ___ дома. | останемся | остались, остаёмся, оставались | If it rains, we'll stay home.
-  > остались: Остались is past. A real future condition (если будет) needs the future: останемся.
-  > остаёмся: Остаёмся is present. The result of a future condition is future: останемся.
-  > оставались: Оставались is past. The result here is future: останемся.
-? На твоём ___ я бы не торопился. | месте | место, места, местом | If I were you, I wouldn't rush.
-  > место: The fixed phrase is на твоём месте ("in your place"), with the prepositional.
-  > места: Места is the genitive. The phrase is на твоём месте.
-  > местом: Местом is the instrumental. The phrase is на твоём месте.
-? Если бы ты взял пешку, ты бы ___. | выиграл | выиграешь, выигрываешь, выиграть | If you'd taken the pawn, you'd have won.
-  > выиграешь: Выиграешь is future. After бы, use the past form: ты бы выиграл.
-  > выигрываешь: Выигрываешь is present. After бы, use the past form: выиграл.
-  > выиграть: Выиграть is the infinitive. After бы, use the past form: выиграл.
+? ___ у мене був час, я б поїхав. | Якби | Якщо, Коли, Бо | If I had time, I'd go.
+  > Якщо: Якщо is for real conditions (якщо буде час). This one is imaginary (я б поїхав), so: якби.
+  > Коли: Коли is "when". An imaginary condition needs якби.
+  > Бо: Бо means "because". An imaginary condition needs якби.
+? Якщо буде дощ, ми ___ вдома. | залишимося | залишилися, залишаємося, залишалися | If it rains, we'll stay home.
+  > залишилися: Залишилися is past. A real future condition (якщо буде) needs the future: залишимося.
+  > залишаємося: Залишаємося is present. The result of a future condition is future: залишимося.
+  > залишалися: Залишалися is past. The result here is future: залишимося.
+? На твоєму ___ я б не поспішав. | місці | місце, місця, місцем | If I were you, I wouldn't rush.
+  > місце: The fixed phrase is на твоєму місці ("in your place"), with the locative.
+  > місця: Місця is the genitive. The phrase is на твоєму місці.
+  > місцем: Місцем is the instrumental. The phrase is на твоєму місці.
+? Якби ти взяв пішака, ти б ___. | виграв | виграєш, вигравав, виграти | If you'd taken the pawn, you'd have won.
+  > виграєш: Виграєш is future. After б, use the past form: ти б виграв.
+  > вигравав: Вигравав is imperfective ("were winning"). One result: виграв.
+  > виграти: Виграти is the infinitive. After б, use the past form: виграв.
 
 ## vocab
-Если | if | conjunction
-остАться | to stay, to remain | verb
-мЕсто | place, seat | noun, n. | на твоём месте = if I were you
-торопИться | to hurry | verb
-приходИть | to come | verb | приходи = come over
+якщО | if | conjunction
+якбИ | if (imaginary) | conjunction
+мІсце | place, seat | noun, n. | на твоєму місці = if I were you
+поспішАти | to hurry | verb
+прихОдити | to come | verb | приходь = come over
 
-# lesson b1-11 | grammar | Verbs of motion | Глаголы движения
-summary: Choose between идти and ходить, ехать and ездить — and use prefixes to say exactly where.
-intro: Russian distinguishes one trip in one direction (идти, ехать) from repeated or round trips (ходить, ездить). Prefixes add the direction: in, out, across, up to.
+# lesson b1-11 | grammar | Verbs of motion | Дієслова руху
+summary: Choose between іти and ходити, їхати and їздити — and use prefixes to say exactly where.
+intro: Ukrainian distinguishes one trip in one direction (іти, їхати) from repeated or round trips (ходити, їздити). Prefixes add the direction: in, out, across, up to.
 
 ## phrases: Coming and going
-Я|I иду|am_walking в|to магазин.|the_store = I'm on my way to the store.
-Я|I часто|often хожу|go в|to этот|this клуб.|club = I often go to this club.
-Мы|we едем|are_driving на|to дачу.|the_dacha = We're driving to the dacha.
-Каждое|every лето|summer мы|we ездим|go на|to море.|the_sea = Every summer we go to the seaside.
-Он|he вышел|went_out из|of дома.|the_house = He left the house.
-Она|she пришла|came домой|home поздно.|late = She came home late.
-Заходи|drop_in в|as гости!|a_guest = Come over sometime!
-Конь|the_knight перешёл|went_across на|to другой|the_other фланг.|flank = The knight switched to the other flank.
-Мы|we подъезжаем|are_approaching к|to Москве.|Moscow = We're approaching Moscow.
+Я|I іду|am_walking в|to магазин.|the_store = I'm on my way to the store.
+Я|I часто|often ходжу|go в|to цей|this клуб.|club = I often go to this club.
+Ми|we їдемо|are_driving на|to дачу.|the_dacha = We're driving to the dacha.
+Кожного|every літа|summer ми|we їздимо|go на|to море.|the_sea = Every summer we go to the seaside.
+Він|he вийшов|went_out з|of дому.|the_house = He left the house.
+Вона|she прийшла|came додому|home пізно.|late = She came home late.
+Заходь|drop_in у|as гості!|a_guest = Come over sometime!
+Кінь|the_knight перейшов|went_across на|to інший|the_other фланг.|flank = The knight switched to the other flank.
+Ми|we під'їжджаємо|are_approaching до|to Києва.|Kyiv = We're approaching Kyiv.
 
 ## grammar: One way or many
-**Идти / ехать** — one direction, right now or on a specific trip. **Ходить / ездить** — habitual, repeated or round trips.
-Prefixes (with the one-way verb for perfective forms): **в-** in (войти), **вы-** out (выйти), **при-** arrive (прийти), **у-** leave (уйти), **пере-** across (перейти), **под-** approach (подойти), **за-** drop by (зайти).
-ex: Завтра я иду в театр. = Tomorrow I'm going to the theater.
-ex: Я хожу в театр каждый месяц. = I go to the theater every month.
+**Іти / їхати** — one direction, right now or on a specific trip. **Ходити / їздити** — habitual, repeated or round trips.
+Prefixes (with the one-way verb for perfective forms): **в-/у-** in (увійти), **ви-** out (вийти), **при-** arrive (прийти), **пі-** leave (піти), **пере-** across (перейти), **під-** approach (підійти), **за-** drop by (зайти).
+ex: Завтра я йду в театр. = Tomorrow I'm going to the theater.
+ex: Я ходжу в театр щомісяця. = I go to the theater every month.
 
 ## drills
-? Сейчас я ___ в магазин. | иду | хожу, ходил, ездить | I'm walking to the store right now.
-  > хожу: Хожу is for repeated trips (I go regularly). Right now, in one direction: иду.
-  > ходил: Ходил is past. Сейчас (now) needs иду.
-  > ездить: Ездить is an infinitive, and means going by vehicle. On foot, right now: иду.
-? Каждое лето мы ___ на море. | ездим | едем, поедем, ехали | Every summer we go to the seaside.
-  > едем: Едем is one trip under way ("we're on our way"). Every summer is a habit: ездим.
-  > поедем: Поедем is one future trip. A repeated habit: ездим.
-  > ехали: Ехали is past, one trip. A habit in the present: ездим.
-? Она ___ домой поздно. (arrived) | пришла | ушла, вышла, перешла | She came home late.
-  > ушла: У- means leaving ("she left"). Arriving is при-: пришла.
-  > вышла: Вы- means going out. Arriving is при-: пришла.
-  > перешла: Пере- means crossing over. Arriving is при-: пришла.
-? Он ___ из дома в восемь. (went out) | вышел | вошёл, пришёл, подошёл | He left the house at eight.
-  > вошёл: Во- means going in. Going out of somewhere is вы-: вышел.
-  > пришёл: При- means arriving. Going out is вы-: вышел.
-  > подошёл: Под- means coming up to someone. Going out is вы-: вышел.
+? Зараз я ___ в магазин. | іду | ходжу, ходив, їздити | I'm walking to the store right now.
+  > ходжу: Ходжу is for repeated trips (I go regularly). Right now, in one direction: іду.
+  > ходив: Ходив is past. Зараз (now) needs іду.
+  > їздити: Їздити is an infinitive, and means going by vehicle. On foot, right now: іду.
+? Кожного літа ми ___ на море. | їздимо | їдемо, поїдемо, їхали | Every summer we go to the seaside.
+  > їдемо: Їдемо is one trip under way ("we're on our way"). Every summer is a habit: їздимо.
+  > поїдемо: Поїдемо is one future trip. A repeated habit: їздимо.
+  > їхали: Їхали is past, one trip. A habit in the present: їздимо.
+? Вона ___ додому пізно. (arrived) | прийшла | пішла, вийшла, перейшла | She came home late.
+  > пішла: Пішла means leaving ("she left"). Arriving is при-: прийшла.
+  > вийшла: Ви- means going out. Arriving is при-: прийшла.
+  > перейшла: Пере- means crossing over. Arriving is при-: прийшла.
+? Він ___ з дому о восьмій. (went out) | вийшов | увійшов, прийшов, підійшов | He left the house at eight.
+  > увійшов: У- means going in. Going out of somewhere is ви-: вийшов.
+  > прийшов: При- means arriving. Going out is ви-: вийшов.
+  > підійшов: Під- means coming up to someone. Going out is ви-: вийшов.
 
 ## vocab
 чАсто | often | adverb
 клуб | club | noun, m.
 дАча | dacha, country house | noun, f.
-кАждый | every | adjective
-Ездить | to go (by vehicle, regularly) | verb
-вЫйти | to go out | verb
+кОжний | every | adjective
+Їздити | to go (by vehicle, regularly) | verb
 прийтИ | to arrive, to come | verb
-пОздно | late | adverb
+пІзно | late | adverb
 зайтИ | to drop by | verb
-в гОсти | as a guest, visiting | phrase
+у гОсті | as a guest, visiting | phrase
 перейтИ | to cross, to go over | verb
 флАнг | flank | noun, m.
-подъезжАть | to approach (by vehicle) | verb
-уйтИ | to leave | verb
+під'їжджАти | to approach (by vehicle) | verb
 
-# lesson b1-12 | chess_talk | Analysing the game | Анализ партии
+# lesson b1-12 | chess_talk | Analysing the game | Аналіз партії
 summary: Go through a game together: spot mistakes, missed chances and the turning point.
-intro: Post-game analysis is a big part of Russian chess culture. You'll learn to point out a mistake tactfully and explain what would have happened.
+intro: Post-game analysis is a big part of chess culture in Ukraine. You'll learn to point out a mistake tactfully and explain what would have happened.
 
 ## dialogue: Going over the game
-Анна: Я|I заметила,|noticed что|that ты|you оставил|left ферзя|the_queen без|without защиты.|protection = I noticed that you left your queen undefended.
-Максим: Да,|yes это|it была|was грубая|gross ошибка.|mistake = Yes, that was a blunder.
-Анна: Если|if бы|— ты|you сыграл|played слоном|the_bishop на|to e3,|e3 позиция|the_position была|was бы|would равной.|equal = If you'd played your bishop to e3, the position would have been equal.
-Максим: Я|I слишком|too торопился.|was_rushing = I was rushing too much.
-Анна: В|in дебюте|the_opening ты|you играл|played хорошо.|well = You played well in the opening.
-Максим: А|and где|where я|I упустил|let_slip преимущество?|the_advantage = So where did I let the advantage slip?
-Анна: На|on двадцатом|the_twentieth ходу.|move = On move twenty.
+Анна: Я|I помітила,|noticed що|that ти|you залишив|left ферзя|the_queen без|without захисту.|protection = I noticed that you left your queen undefended.
+Максим: Так,|yes це|it була|was груба|gross помилка.|mistake = Yes, that was a blunder.
+Анна: Якби|if ти|you зіграв|played слоном|the_bishop на|to e3,|e3 позиція|the_position була|was б|would рівною.|equal = If you'd played your bishop to e3, the position would have been equal.
+Максим: Я|I занадто|too поспішав.|was_rushing = I was rushing too much.
+Анна: У|in дебюті|the_opening ти|you грав|played добре.|well = You played well in the opening.
+Максим: А|and де|where я|I упустив|let_slip перевагу?|the_advantage = So where did I let the advantage slip?
+Анна: На|on двадцятому|the_twentieth ході.|move = On move twenty.
 
 ## phrases: Analysis phrases
-Давай|let's разберём|go_through эту|this партию.|game = Let's go through this game.
-Здесь|here был|was лучший|a_better ход.|move = There was a better move here.
-Это|this решающий|the_decisive момент.|moment = This is the turning point.
-Я|I заметил{заметила},|noticed что|that твой|your слон|bishop не|not участвует|takes_part в|in игре.|the_game = I noticed your bishop isn't involved in the game.
+Давай|let's розберемо|go_through цю|this партію.|game = Let's go through this game.
+Тут|here був|was кращий|a_better хід.|move = There was a better move here.
+Це|this вирішальний|the_decisive момент.|moment = This is the turning point.
+Я|I помітив{помітила},|noticed що|that твій|your слон|bishop не|not бере|takes участі|part у|in грі.|the_game = I noticed your bishop isn't involved in the game.
 
 ## grammar: Reporting what you noticed
-**Заметить, что…** / **видеть, что…** introduce a clause; keep the comma before **что**.
-**Без** + genitive: без защиты ("undefended"), без плана, без шансов.
-"On move twenty": **на** + prepositional ordinal + **ходу**: на пятом ходу, на двадцатом ходу.
-ex: Я заметил, что у тебя слабая пешка. = I noticed you have a weak pawn.
-ex: На десятом ходу ты ошибся. = You made a mistake on move ten.
+**Помітити, що…** / **бачити, що…** introduce a clause; keep the comma before **що**.
+**Без** + genitive: без захисту ("undefended"), без плану, без шансів.
+"On move twenty": **на** + locative ordinal + **ході**: на п'ятому ході, на двадцятому ході.
+ex: Я помітив, що в тебе слабкий пішак. = I noticed you have a weak pawn.
+ex: На десятому ході ти помилився. = You made a mistake on move ten.
 
 ## drills
-? Ты оставил ферзя без ___. | защиты | защита, защиту, защитой | You left your queen undefended.
-  > защита: Без takes the genitive: без защиты.
-  > защиту: Защиту is the accusative. Без needs защиты.
-  > защитой: Защитой is the instrumental. Без needs защиты.
-? Это была грубая ___. | ошибка | ошибку, ошибки, ошибкой | That was a blunder.
-  > ошибку: Ошибку is the accusative (an object). Here ошибка is the subject: грубая ошибка.
-  > ошибки: Ошибки is the genitive or plural. With грубая: ошибка.
-  > ошибкой: Ошибкой would need грубой too (это было грубой ошибкой). With грубая: ошибка.
-? Где я упустил ___? | преимущество | преимущества, преимуществом, преимуществе | Where did I let the advantage slip?
-  > преимущества: Преимущества is the genitive or plural. Упустить takes the accusative: преимущество.
-  > преимуществом: Преимуществом is the instrumental. The object of упустить is преимущество.
-  > преимуществе: Преимуществе is the prepositional. The object of упустить is преимущество.
-? Давай ___ эту партию. | разберём | разбираем, разобрали, разобрать | Let's go through this game.
-  > разбираем: Разбираем is present. "Let's…" is давай + the мы future: давай разберём.
-  > разобрали: Разобрали is past. "Let's…" is давай разберём.
-  > разобрать: Давай doesn't take this infinitive. Use the мы form: давай разберём.
+? Ти залишив ферзя без ___. | захисту | захист, захистом, захисті | You left your queen undefended.
+  > захист: Без takes the genitive: без захисту.
+  > захистом: Захистом is the instrumental. Без needs захисту.
+  > захисті: Захисті is the locative. Без needs захисту.
+? Це була груба ___. | помилка | помилку, помилки, помилкою | That was a blunder.
+  > помилку: Помилку is the accusative (an object). Here помилка is the subject: груба помилка.
+  > помилки: Помилки is the genitive or plural. With груба: помилка.
+  > помилкою: Помилкою would need грубою too (це було грубою помилкою). With груба: помилка.
+? Де я упустив ___? | перевагу | перевага, переваги, перевагою | Where did I let the advantage slip?
+  > перевага: Упустити takes the accusative: перевагу.
+  > переваги: Переваги is the genitive or plural. The object of упустити is перевагу.
+  > перевагою: Перевагою is the instrumental. The object of упустити is перевагу.
+? Давай ___ цю партію. | розберемо | розбираємо, розібрали, розібрати | Let's go through this game.
+  > розбираємо: Розбираємо is present. "Let's…" is давай + the ми future: давай розберемо.
+  > розібрали: Розібрали is past. "Let's…" is давай розберемо.
+  > розібрати: Давай doesn't take this infinitive. Use the ми form: давай розберемо.
 
 ## vocab
-замЕтить | to notice | verb
-защИта | defence, protection | noun, f. | без защиты = undefended
-грУбая ошИбка | blunder | phrase
-позИция | position | noun, f.
-рАвный | equal | adjective
-слИшком | too (much) | adverb
+помІтити | to notice | verb
+зАхист | defence, protection | noun, m. | без захисту = undefended
+грУба пОмилка | blunder | phrase
+позИція | position | noun, f.
+рІвний | equal | adjective
 дебЮт | opening (chess) | noun, m.
-упустИть | to let slip, to miss | verb
-преимУщество | advantage | noun, n.
-разобрАть | to analyse, to go through | verb
-решАющий | decisive | adjective
+упустИти | to let slip, to miss | verb
+перевАга | advantage | noun, f.
+розібрАти | to analyse, to go through | verb
+вирішАльний | decisive | adjective
 момЕнт | moment | noun, m.
-анАлиз | analysis | noun, m.
-учАствовать | to take part | verb
+анАліз | analysis | noun, m.
+брАти Участь | to take part | phrase
 
-# lesson b1-13 | chess_vocab | Strategy | Стратегия
+# lesson b1-13 | chess_vocab | Strategy | Стратегія
 summary: Describe a position: who's better, which pawns are weak and what the plan is.
-intro: Russian chess literature is famous, and its strategic vocabulary is everyday language for club players.
+intro: Ukraine has a famous chess school, and its strategic vocabulary is everyday language for club players.
 
 ## phrases: Evaluating a position
-У|by белых|White есть|there_is преимущество.|an_advantage = White has the advantage.
-Чёрные|Black контролируют|control центр.|the_center = Black controls the center.
-Это|this слабая|weak пешка.|pawn = That's a weak pawn.
-У|by тебя|you лишняя|extra пешка.|pawn = You're a pawn up.
-Я|I перехватил{перехватила}|seized инициативу.|the_initiative = I've seized the initiative.
-Король|the_king в|in безопасности.|safety = The king is safe.
-Нужно|(you)_need развивать|to_develop фигуры.|the_pieces = You need to develop your pieces.
-Это|this открытая|open линия.|file = That's an open file.
-Конь|a_knight на|on краю|the_edge доски|of_the_board —|(is) плохой|a_bad конь.|knight = A knight on the rim is dim.
+У|by білих|White є|there_is перевага.|an_advantage = White has the advantage.
+Чорні|Black контролюють|control центр.|the_center = Black controls the center.
+Це|this слабкий|weak пішак.|pawn = That's a weak pawn.
+У|by тебе|you зайвий|extra пішак.|pawn = You're a pawn up.
+Я|I перехопив{перехопила}|seized ініціативу.|the_initiative = I've seized the initiative.
+Король|the_king у|in безпеці.|safety = The king is safe.
+Треба|(you)_need розвивати|to_develop фігури.|the_pieces = You need to develop your pieces.
+Це|this відкрита|open лінія.|file = That's an open file.
+Кінь|a_knight на|on краю|the_edge дошки|of_the_board —|(is) поганий|a_bad кінь.|knight = A knight on the rim is dim.
   > A classic proverb: a knight on the edge of the board is a bad knight.
-Позиция|the_position примерно|roughly равная.|equal = The position is roughly equal.
+Позиція|the_position приблизно|roughly рівна.|equal = The position is roughly equal.
 
 ## grammar: The two sides
-The sides are plural nouns: **белые** (White), **чёрные** (Black). "White has…" = **у белых** есть…; "Black has…" = **у чёрных**.
-Adjectives agree with chess nouns: слаб**ая** пешка, сильн**ый** слон, открыт**ая** линия, лишн**ее** качество.
-ex: У чёрных слабый король. = Black's king is weak.
-ex: Белые атакуют на ферзевом фланге. = White is attacking on the queenside.
+The sides are plural nouns: **білі** (White), **чорні** (Black). "White has…" = **у білих** є…; "Black has…" = **у чорних**.
+Adjectives agree with chess nouns: слабк**ий** пішак, сильн**ий** слон, відкрит**а** лінія, слабк**е** поле.
+ex: У чорних слабкий король. = Black's king is weak.
+ex: Білі атакують на ферзевому фланзі. = White is attacking on the queenside.
 
 ## drills
-? У ___ есть преимущество. (White) | белых | белые, белым, белыми | White has the advantage.
-  > белые: У takes the genitive: у белых.
-  > белым: Белым is the dative. У needs белых.
-  > белыми: Белыми is the instrumental (играть белыми). У needs белых.
-? Это ___ пешка. | слабая | слабый, слабое, слабые | That's a weak pawn.
-  > слабый: Слабый is masculine. Пешка is feminine: слабая.
-  > слабое: Слабое is neuter. Пешка is feminine: слабая.
-  > слабые: Слабые is plural. One пешка: слабая.
-? Я перехватил ___. | инициативу | инициатива, инициативы, инициативой | I've seized the initiative.
-  > инициатива: Перехватить takes the accusative: инициативу.
-  > инициативы: Инициативы is the genitive. The object is инициативу.
-  > инициативой: Инициативой is the instrumental. The object is инициативу.
-? Король в ___. | безопасности | безопасность, безопасный, безопасно | The king is safe.
-  > безопасность: В for location takes the prepositional: в безопасности.
-  > безопасный: Безопасный is the adjective "safe". "In safety" is в безопасности.
-  > безопасно: Безопасно is the adverb "safely". "The king is safe" is король в безопасности.
+? У ___ є перевага. (White) | білих | білі, білим, білими | White has the advantage.
+  > білі: У takes the genitive: у білих.
+  > білим: Білим is the dative. У needs білих.
+  > білими: Білими is the instrumental (грати білими). У needs білих.
+? Це ___ лінія. | відкрита | відкритий, відкрите, відкриті | That's an open file.
+  > відкритий: Відкритий is masculine. Лінія is feminine: відкрита.
+  > відкрите: Відкрите is neuter. Лінія is feminine: відкрита.
+  > відкриті: Відкриті is plural. One лінія: відкрита.
+? Я перехопив ___. | ініціативу | ініціатива, ініціативи, ініціативою | I've seized the initiative.
+  > ініціатива: Перехопити takes the accusative: ініціативу.
+  > ініціативи: Ініціативи is the genitive. The object is ініціативу.
+  > ініціативою: Ініціативою is the instrumental. The object is ініціативу.
+? Король у ___. | безпеці | безпека, безпечний, безпечно | The king is safe.
+  > безпека: У for location takes the locative: у безпеці.
+  > безпечний: Безпечний is the adjective "safe". "In safety" is у безпеці.
+  > безпечно: Безпечно is the adverb "safely". "The king is safe" is король у безпеці.
 
 ## vocab
-стратЕгия | strategy | noun, f.
-контролИровать | to control | verb
+стратЕгія | strategy | noun, f.
+контролювАти | to control | verb
 центр | center | noun, m.
-слАбый | weak | adjective
-лИшний | extra, spare | adjective
-инициатИва | initiative | noun, f.
-перехватИть | to seize, to intercept | verb
-безопАсность | safety | noun, f.
-развивАть | to develop | verb
-открЫтый | open | adjective
-лИния | line, file | noun, f.
+слабкИй | weak | adjective
+зАйвий | extra, spare | adjective
+ініціатИва | initiative | noun, f.
+перехопИти | to seize, to intercept | verb
+бЕзпека | safety | noun, f.
+відкрИтий | open | adjective
+лІнія | line, file | noun, f.
 край | edge | noun, m.
-прИмерно | approximately | adverb
+приблИзно | approximately | adverb
 
-# lesson b1-14 | family | Family and relationships | Семья и отношения
+# lesson b1-14 | family | Family and relationships | Сім'я та стосунки
 summary: Describe the people close to you and how you get along.
-intro: «Мы с братом» means "my brother and I" — literally "we with brother". It's one of the most natural constructions in Russian.
+intro: «Ми з братом» means "my brother and I" — literally "we with brother". It's one of the most natural constructions in Ukrainian.
 
 ## phrases: People close to me
-Мы|we с|with братом|brother очень|very близки.|close = My brother and I are very close.
-Мои|my родители|parents живут|live в|in другом|another городе.|city = My parents live in another city.
-Мы|we видимся|see_each_other редко.|rarely = We rarely see each other.
-Я|I звоню|call маме|mom каждый|every день.|day = I call my mom every day.
-У|by моей|my сестры|sister двое|two детей.|children = My sister has two children.
-Я|I похож{похожа}|look_like на|— отца.|my_father = I look like my father.
-Мы|we часто|often спорим,|argue но|but любим|love друг|each друга.|other = We argue a lot, but we love each other.
-Бабушка|grandma всегда|always нас|us поддерживает.|supports = Grandma always supports us.
-Я|I вырос{выросла}|grew_up в|in маленьком|a_small городе.|town = I grew up in a small town.
-Мы|we собираемся|gather всей|as_the_whole семьёй|family на|for Новый|New год.|Year = The whole family gets together for New Year.
+Ми|we з|with братом|brother дуже|very близькі.|close = My brother and I are very close.
+Мої|my батьки|parents живуть|live в|in іншому|another місті.|city = My parents live in another city.
+Ми|we бачимося|see_each_other рідко.|rarely = We rarely see each other.
+Я|I дзвоню|call мамі|mom щодня.|every_day = I call my mom every day.
+У|by моєї|my сестри|sister двоє|two дітей.|children = My sister has two children.
+Я|I схожий{схожа}|look_like на|— батька.|my_father = I look like my father.
+Ми|we часто|often сперечаємося,|argue але|but любимо|love одне|each одного.|other = We argue a lot, but we love each other.
+Бабуся|grandma завжди|always нас|us підтримує.|supports = Grandma always supports us.
+Я|I виріс{виросла}|grew_up у|in маленькому|a_small місті.|town = I grew up in a small town.
+Ми|we збираємося|gather всією|as_the_whole сім'єю|family на|for Новий|New рік.|Year = The whole family gets together for New Year.
 
-## grammar: Мы с…, друг друга
-**Мы с** + instrumental = "X and I": мы с мамой, мы с другом, мы с женой.
-**Друг друга** = "each other" — the second word takes the case the verb needs: любим друг друга, помогаем друг другу.
-**Двое, трое** count people and children: двое детей, трое друзей.
-ex: Мы с подругой учимся вместе. = My friend and I study together.
-ex: Они часто звонят друг другу. = They often call each other.
+## grammar: Ми з…, одне одного
+**Ми з** + instrumental = "X and I": ми з мамою, ми з другом, ми з дружиною.
+**Одне одного** = "each other" — the second word takes the case the verb needs: любимо одне одного, допомагаємо одне одному.
+**Двоє, троє** count people and children: двоє дітей, троє друзів.
+ex: Ми з подругою вчимося разом. = My friend and I study together.
+ex: Вони часто дзвонять одне одному. = They often call each other.
 
 ## drills
-? Мы с ___ очень близки. (брат) | братом | брат, брата, брату | My brother and I are very close.
-  > брат: "Мы с X" ("X and I") takes the instrumental: мы с братом.
-  > брата: Брата is the genitive or accusative. With с: братом.
-  > брату: Брату is the dative. With с: братом.
-? Мы любим друг ___. | друга | другу, другом, друг | We love each other.
-  > другу: Другу is the dative, for verbs that take "to" (помогаем друг другу). Любить takes the accusative: друг друга.
-  > другом: Другом is the instrumental (друг с другом — with each other). Любить takes друг друга.
-  > друг: The second part always changes case. "Each other" as an object is друг друга.
-? Я похож на ___. | отца | отец, отцом, отцу | I look like my father.
-  > отец: Похож на takes the accusative. Отец is a person, so it's отца.
-  > отцом: Отцом is the instrumental. Похож на needs отца.
-  > отцу: Отцу is the dative. Похож на needs отца.
-? У сестры ___ детей. | двое | два, две, двух | My sister has two children.
-  > два: Дети is counted with collective numbers: двое детей.
-  > две: Две is the feminine "two" (две сестры). For children: двое.
-  > двух: Двух is the genitive (у двух детей). Counting children: двое.
+? Ми з ___ дуже близькі. (брат) | братом | брат, брата, братові | My brother and I are very close.
+  > брат: "Ми з X" ("X and I") takes the instrumental: ми з братом.
+  > брата: Брата is the genitive or accusative. With з: братом.
+  > братові: Братові is the dative. With з: братом.
+? Ми любимо одне ___. | одного | одному, одним, один | We love each other.
+  > одному: Одному is the dative, for verbs that take "to" (допомагаємо одне одному). Любити takes the accusative: одне одного.
+  > одним: Одним is the instrumental (одне з одним — with each other). Любити takes одне одного.
+  > один: The second part always changes case. "Each other" as an object is одне одного.
+? Я схожий на ___. | батька | батько, батьком, батькові | I look like my father.
+  > батько: Схожий на takes the accusative. Батько is a person, so it's батька.
+  > батьком: Батьком is the instrumental. Схожий на needs батька.
+  > батькові: Батькові is the dative. Схожий на needs батька.
+? У сестри ___ дітей. | двоє | два, дві, двох | My sister has two children.
+  > два: Діти is counted with collective numbers: двоє дітей.
+  > дві: Дві is the feminine "two" (дві сестри). For children: двоє.
+  > двох: Двох is the genitive (у двох дітей). Counting children: двоє.
 
 ## vocab
-блИзкий | close | adjective | близки (short form)
-вИдеться | to see each other | verb
-рЕдко | rarely | adverb
-двОе | two (people) | numeral
-похОж | similar, alike | short adjective | похож на + accusative
-отЕц | father | noun, m.
-спОрить | to argue | verb
-друг дрУга | each other | phrase
-всегдА | always | adverb
-поддЕрживать | to support | verb
-собирАться | to gather; to plan to | verb
-^нОвый год | New Year | phrase
+близькИй | close | adjective
+бАчитися | to see each other | verb
+рІдко | rarely | adverb
+двОє | two (people) | numeral
+схОжий | similar, alike | adjective | схожий на + accusative
+бАтько | father | noun, m.
+однЕ одногО | each other | phrase
+завждИ | always | adverb
+підтрИмувати | to support | verb
+^новИй рік | New Year | phrase

@@ -70,61 +70,69 @@ t("content: example answers and the partners' lines pass the corrector", () => {
 // ---------------------------------------------------------------- corrections
 t("corrections: the mistakes English speakers make", () => {
   const cases: [string, "m" | "f", boolean, string][] = [
-    ["Я работать в магазине", "m", false, "Я работаю в магазине"],
-    ["Я нравится шахматы", "m", false, "Мне нравится шахматы"],
-    ["Я имею собаку", "m", false, "У меня есть собака"],
-    ["Я 25 лет", "m", false, "Мне 25 лет"],
-    ["Мне 22 лет", "f", false, "Мне 22 года"],
-    ["Я пошёл в спортзале", "m", false, "Я пошёл в спортзал"],
-    ["Я был в спортзал", "m", false, "Я был в спортзале"],
-    ["Я иду дома", "m", false, "Я иду домой"],
-    ["Я люблю играть шахматы", "m", false, "Я люблю играть в шахматы"],
-    ["Я играю гитару", "f", false, "Я играю на гитаре"],
-    ["Я скучаю тебя", "m", false, "Я скучаю по тебе"],
-    ["Я работаю как продавец", "m", false, "Я работаю продавцом"],
-    ["Я из Америка", "m", false, "Я из Америки"],
-    ["Мой день был хорошо", "m", false, "Мой день был хороший"],
-    ["Я чувствую хорошо", "f", false, "Я чувствую себя хорошо"],
-    ["Хорошо, и ты?", "m", false, "Хорошо, а ты?"],
-    ["Очень спасибо!", "m", false, "Большое спасибо!"],
-    ["Я устала", "m", false, "Я устал"],
-    ["Я устал", "f", false, "Я устала"],
-    ["Я рад", "f", false, "Я рада"],
-    ["Привет! А у тебя?", "m", true, "Здравствуйте! А у вас?"],
-    ["Добрый утро", "m", false, "Доброе утро"],
-    ["Я говорю русский", "m", false, "Я говорю по-русски"],
-    ["Как твой дела?", "m", false, "Как твои дела?"],
-    ["Сколько ты лет?", "m", false, "Сколько тебе лет?"],
+    ["Я працювати в магазині", "m", false, "Я працюю в магазині"],
+    ["Я подобається шахи", "m", false, "Мені подобається шахи"],
+    ["Я 25 років", "m", false, "Мені 25 років"],
+    ["Мені 22 років", "f", false, "Мені 22 роки"],
+    ["Я пішов у спортзалі", "m", false, "Я пішов у спортзал"],
+    ["Я був у спортзал", "m", false, "Я був у спортзалі"],
+    ["Я іду вдома", "m", false, "Я іду додому"],
+    ["Я люблю грати шахи", "m", false, "Я люблю грати в шахи"],
+    ["Я граю гітару", "f", false, "Я граю на гітарі"],
+    ["Я сумую тебе", "m", false, "Я сумую за тобою"],
+    ["Я сумую по тобі", "f", false, "Я сумую за тобою"],
+    ["Я працюю як продавець", "m", false, "Я працюю продавцем"],
+    ["Я з Америка", "m", false, "Я з Америки"],
+    ["Мій день був добре", "m", false, "Мій день був добрий"],
+    ["Я відчуваю добре", "f", false, "Я почуваюся добре"],
+    ["Добре, і ти?", "m", false, "Добре, а ти?"],
+    ["Дуже спасибі!", "m", false, "Дуже дякую!"],
+    ["Я втомилася", "m", false, "Я втомився"],
+    ["Я втомився", "f", false, "Я втомилася"],
+    ["Я радий", "f", false, "Я рада"],
+    ["Я працював", "f", false, "Я працювала"],
+    ["Привіт! А в тебе?", "m", true, "Добрий день! А у вас?"],
+    ["Добрий ранку", "m", false, "Доброго ранку"],
+    ["Я розмовляю українська", "m", false, "Я розмовляю українською"],
+    ["Як твій справи?", "m", false, "Як твої справи?"],
+    ["Скільки ти років?", "m", false, "Скільки тобі років?"],
+    ["Що ти робиш сегодня?", "m", false, "Що ти робиш сьогодні?"],
+    ["Спасибо, всё хорошо", "m", false, "Дякую, все добре"],
   ];
   for (const [inp, g, vy, out] of cases) assert.equal(check(inp, { forms: g, vy, lex: LEX }).corrected, out, inp);
   // correct sentences stay untouched
-  for (const ok of ["Я работал и потом пошёл в спортзал.", "Я была в Москве", "Я смотрю сериал", "Я из села", "Мне нравится играть в шахматы", "Хорошо, спасибо! А у тебя?", "Я хочу работать в Москве"])
-    assert.equal(check(ok, { forms: ok.includes("была") ? "f" : "m", vy: false, lex: LEX }).fixes.length, 0, ok);
+  for (const ok of ["Я працював і потім пішов у спортзал.", "Я була в Києві", "Я дивлюся серіал", "Я з села", "Мені подобається грати в шахи", "Добре, дякую! А в тебе?", "Я хочу працювати в Києві", "Я маю собаку", "Я дивився багато фільмів", "Мені п'ять років"])
+    assert.equal(check(ok, { forms: ok.includes("була") ? "f" : "m", vy: false, lex: LEX }).fixes.length, 0, ok);
   // spelling is shown but never counted
-  const sp = check("Харашо, спосибо", { forms: "m", vy: false, lex: LEX });
-  assert.equal(sp.corrected, "Хорошо, спасибо");
+  const sp = check("Добрє, дякую", { forms: "m", vy: false, lex: LEX });
+  assert.equal(sp.corrected, "Добре, дякую");
   assert.equal(realFixes(sp.fixes).length, 0);
-  for (const f of check("Я работать", { forms: "m", vy: false }).fixes) assert.ok(f.why.length > 20, "explained in English");
+  // Russian words are flagged as word choice, and they count
+  assert.ok(realFixes(check("Я очень люблю шахи", { forms: "m", vy: false, lex: LEX }).fixes).some((f) => f.kind === "word" && f.to === "дуже"));
+  for (const f of check("Я працювати", { forms: "m", vy: false }).fixes) assert.ok(f.why.length > 20, "explained in English");
 });
 
 // ---------------------------------------------------------------- understanding
 t("understanding: mood, asking back, topics, names, English and Latin letters", () => {
   const u = (s: string) => understand(s, BANK.topics, LEX);
-  assert.ok(u("Хорошо, спасибо. А у тебя?").good && u("Хорошо, спасибо. А у тебя?").askback);
-  assert.ok(u("Честно говоря, не очень").bad);
-  assert.ok(u("Не могу жаловаться").good);
-  assert.ok(u("Потихоньку").ok);
-  assert.ok(u("Немного устал").tired && u("Немного устал").bad);
-  assert.ok(!u("Не очень хорошо").good);
-  assert.deepEqual(u("Я работал и потом пошёл в спортзал").topics.sort(), ["gym", "work"]);
-  assert.equal(u("Меня зовут Грант").name, "Грант");
-  assert.deepEqual(u("Да, стараюсь ходить пять раз в неделю").numbers, [5]);
-  assert.ok(u("Откуда ты?").asks.includes("from"));
-  assert.ok(!u("Я играю в шахматы").asks.length, "a topic word alone isn't a question");
+  assert.ok(u("Добре, дякую. А в тебе?").good && u("Добре, дякую. А в тебе?").askback);
+  assert.ok(u("Чесно кажучи, не дуже").bad);
+  assert.ok(u("Не можу скаржитися").good);
+  assert.ok(u("Потихеньку").ok);
+  assert.ok(u("Трохи втомився").tired && u("Трохи втомився").bad);
+  assert.ok(!u("Не дуже добре").good);
+  assert.ok(!u("Так собі").yes && u("Так, звичайно").yes);
+  assert.deepEqual(u("Я працював і потім пішов у спортзал").topics.sort(), ["gym", "work"]);
+  assert.equal(u("Мене звати Грант").name, "Грант");
+  assert.deepEqual(u("Так, намагаюся ходити п'ять разів на тиждень").numbers, [5]);
+  assert.deepEqual(u("Так, намагаюся ходити п’ять разів на тиждень").numbers, [5], "curly apostrophe");
+  assert.ok(u("Звідки ти?").asks.includes("from"));
+  assert.ok(u("А ти як?").askback);
+  assert.ok(!u("Я граю в шахи").asks.length, "a topic word alone isn't a question");
   assert.ok(u("I am very tired today").english);
-  const tr = script("privet, kak dela?", LEX);
-  assert.ok(tr.translit && tr.text === "привет, как дела?", tr.text);
-  assert.equal(script("horosho, spasibo", LEX).text, "хорошо, спасибо");
+  const tr = script("pryvit, yak spravy?", LEX);
+  assert.ok(tr.translit && tr.text === "привіт, як справи?", tr.text);
+  assert.equal(script("dobre, dyakuyu", LEX).text, "добре, дякую");
 });
 
 // ---------------------------------------------------------------- conversations
@@ -134,53 +142,53 @@ const play = (st: State, mem: Memory, said: string) => respond(st, mem, said, { 
 t("the spec's example: answers are understood and followed up", () => {
   let mem = newMemory();
   let { st, lines } = open(newState({ mode: "roleplay", scenario: "day", forms: "m", level: "A2" }), mem, { rand: zero });
-  assert.equal(lines.at(-1)!.ru, "Привет! Как дела?");
-  let r = play(st, mem, "Хорошо, спасибо. А у тебя?");
-  assert.match(r.turn.reaction[0].ru, /Отлично!.*Нормально, спасибо/);
+  assert.equal(lines.at(-1)!.ru, "Привіт! Як справи?");
+  let r = play(st, mem, "Добре, дякую. А в тебе?");
+  assert.match(r.turn.reaction[0].ru, /Чудово!.*Нормально, дякую/);
   assert.ok(r.turn.notes.some((n) => /asked back/.test(n)));
-  assert.equal(r.turn.next[0].ru, "Чем ты сегодня занимался?");
-  r = play(r.st, r.mem, "Я работал и потом пошёл в спортзал.");
-  assert.equal(r.turn.reaction[0].ru, "Здорово!");
-  assert.equal(r.turn.next[0].ru, "Ты часто ходишь в спортзал?");
+  assert.equal(r.turn.next[0].ru, "Чим ти сьогодні займався?");
+  r = play(r.st, r.mem, "Я працював і потім пішов у спортзал.");
+  assert.equal(r.turn.reaction[0].ru, "Чудово!");
+  assert.equal(r.turn.next[0].ru, "Ти часто ходиш у спортзал?");
   assert.ok(r.mem.topics.gym, "remembered the gym");
-  r = play(r.st, r.mem, "Да, стараюсь ходить пять раз в неделю.");
-  assert.match(r.turn.reaction[0].ru, /Отлично/);
-  assert.equal(r.turn.next[0].ru, "А что ты обычно тренируешь?");
+  r = play(r.st, r.mem, "Так, намагаюся ходити п'ять разів на тиждень.");
+  assert.match(r.turn.reaction[0].ru, /Чудово/);
+  assert.equal(r.turn.next[0].ru, "А що ти зазвичай тренуєш?");
   assert.ok(r.turn.perfect || r.turn.score >= 90);
   ({ st, mem } = r);
   // a female learner gets feminine forms
   const f = open(newState({ mode: "roleplay", scenario: "day", forms: "f", level: "A2" }), newMemory(), { rand: zero });
-  assert.equal(respond(f.st, newMemory(), "Хорошо!", { rand: zero }).turn.next[0].ru, "Чем ты сегодня занималась?");
+  assert.equal(respond(f.st, newMemory(), "Добре!", { rand: zero }).turn.next[0].ru, "Чим ти сьогодні займалася?");
 });
 
 t("corrections arrive with a natural alternative and why", () => {
   const mem = newMemory();
   const { st } = open(newState({ mode: "roleplay", scenario: "day", forms: "m", level: "A2" }), mem, { rand: zero });
-  const r1 = play(st, mem, "Хорошо");
-  const r = play(r1.st, r1.mem, "Я работать и пошла в спортзал");
-  assert.equal(r.turn.corrected, "Я работаю и пошёл в спортзал");
+  const r1 = play(st, mem, "Добре");
+  const r = play(r1.st, r1.mem, "Я працювати і пішла в спортзал");
+  assert.equal(r.turn.corrected, "Я працюю і пішов в спортзал");
   assert.ok(r.turn.fixes.some((f) => f.kind === "gender"));
   assert.ok(r.turn.natural && r.turn.natural.why.length > 10);
   assert.ok(r.turn.score < 80);
   const h = hints(r1.st, r1.mem);
-  assert.ok(h.length >= 2 && h[0].ru.includes("работал"));
+  assert.ok(h.length >= 2 && h[0].ru.includes("працював"));
 });
 
-t("English gets a gentle 'in Russian, please' and the same question again", () => {
+t("English gets a gentle 'in Ukrainian, please' and the same question again", () => {
   const mem = newMemory();
   const { st } = open(newState({ mode: "challenge", forms: "m", level: "A1" }), mem, { rand: zero });
-  const a = play(st, mem, "Хорошо, спасибо!");
+  const a = play(st, mem, "Добре, дякую!");
   assert.equal(a.st.streak, 1);
   const b = play(a.st, a.mem, "I don't know how to say it");
   assert.ok(b.turn.english && b.turn.events.includes("challenge-reset"));
   assert.equal(b.st.streak, 0);
   assert.equal(b.turn.next[0].ru, a.turn.next[0].ru, "asks the same question again");
-  // ten Russian answers in a row complete the challenge
+  // ten Ukrainian answers in a row complete the challenge
   let s = b.st;
   let m = b.mem;
   let done = false;
   for (let i = 0; i < 10; i++) {
-    const x = play(s, m, "Да, конечно, я очень люблю это!");
+    const x = play(s, m, "Так, звичайно, я дуже це люблю!");
     s = x.st;
     m = x.mem;
     if (x.turn.events.includes("challenge-done")) done = true;
@@ -191,7 +199,7 @@ t("English gets a gentle 'in Russian, please' and the same question again", () =
 t("memory carries over: name, topics, a callback and a 'welcome back'", () => {
   let mem = newMemory();
   let { st } = open(newState({ mode: "normal", partner: "nastya", forms: "m", level: "A2" }), mem, { rand: zero, now: 1000 });
-  let r = respond(st, mem, "Меня зовут Грант, я продаю машины", { rand: zero, now: 2000 });
+  let r = respond(st, mem, "Мене звати Грант, я продаю машини", { rand: zero, now: 2000 });
   assert.equal(r.mem.name, "Грант");
   assert.ok(r.mem.topics.car && r.mem.topics.work);
   mem = r.mem;
@@ -201,7 +209,7 @@ t("memory carries over: name, topics, a callback and a 'welcome back'", () => {
   st = again.st;
   let seenCallback = false;
   for (let i = 0; i < 9; i++) {
-    r = respond(st, mem, "Нормально, ничего особенного.", { rand: zero, now: 10_000_000 + i });
+    r = respond(st, mem, "Нормально, нічого особливого.", { rand: zero, now: 10_000_000 + i });
     st = r.st;
     mem = r.mem;
     if (r.turn.next[0]?.ru && Object.values(BANK.topics).some((tp) => tp.callback && r.turn.next[0].ru === form(tp.callback.ru, "m", "f"))) seenCallback = true;
@@ -212,8 +220,8 @@ t("memory carries over: name, topics, a callback and a 'welcome back'", () => {
 t("asking the partner a question gets a real answer from them", () => {
   const mem = newMemory();
   const { st } = open(newState({ mode: "normal", partner: "dima", forms: "m", level: "A2" }), mem, { rand: zero });
-  const r = play(st, mem, "Нормально. А откуда ты?");
-  assert.match(r.turn.reaction[0].ru, /Я из Москвы/);
+  const r = play(st, mem, "Нормально. А звідки ти?");
+  assert.match(r.turn.reaction[0].ru, /Я з Києва/);
 });
 
 t("role-play: finishing a scenario says goodbye and starts the next one", () => {
@@ -221,7 +229,7 @@ t("role-play: finishing a scenario says goodbye and starts the next one", () => 
   let st = open(newState({ mode: "roleplay", scenario: "restaurant", forms: "f", level: "A2" }), mem, { rand: zero }).st;
   let ended = false;
   for (let i = 0; i < 12 && !ended; i++) {
-    const r = play(st, mem, "Да, пожалуйста.");
+    const r = play(st, mem, "Так, будь ласка.");
     st = r.st;
     mem = r.mem;
     if (r.turn.events.includes("scenario-done")) {
@@ -234,12 +242,12 @@ t("role-play: finishing a scenario says goodbye and starts the next one", () => 
   assert.ok(nextScenario("restaurant", mem).id !== "restaurant");
 });
 
-t("vy scenarios correct ты; ty partners don't", () => {
+t("vy scenarios correct ти; ty partners don't", () => {
   const mem = newMemory();
   const rs = open(newState({ mode: "roleplay", scenario: "disagree", forms: "m", level: "B2" }), mem, { rand: zero }).st;
-  assert.ok(play(rs, mem, "Я думаю, ты не прав.").turn.fixes.some((f) => f.kind === "formality" && f.to === "вы"));
+  assert.ok(play(rs, mem, "Я думаю, ти не правий.").turn.fixes.some((f) => f.kind === "formality" && f.to === "ви"));
   const fr = open(newState({ mode: "normal", partner: "dima", forms: "m", level: "A2" }), mem, { rand: zero }).st;
-  assert.ok(!play(fr, mem, "Хорошо, а у тебя?").turn.fixes.length);
+  assert.ok(!play(fr, mem, "Добре, а в тебе?").turn.fixes.length);
 });
 
 t("quick answers: a round of ten with timing", () => {
@@ -247,7 +255,7 @@ t("quick answers: a round of ten with timing", () => {
   let { st } = open(newState({ mode: "quick", forms: "m", level: "A1" }), mem, { rand: zero, now: 0 });
   let summary = null;
   for (let i = 0; i < 10; i++) {
-    const r = respond(st, mem, "Да, конечно.", { rand: zero, now: (i + 1) * 4000 });
+    const r = respond(st, mem, "Так, звичайно.", { rand: zero, now: (i + 1) * 4000 });
     st = r.st;
     mem = r.mem;
     if (r.turn.quickSummary) summary = r.turn.quickSummary;
@@ -260,7 +268,7 @@ t("level adapts to how you do", () => {
   let { st } = open(newState({ mode: "normal", partner: "nastya", forms: "m", level: "A1" }), mem, { rand: zero });
   let up = false;
   for (let i = 0; i < 8; i++) {
-    const r = play(st, mem, "Хорошо, спасибо! Я сегодня работал, а вечером играл в шахматы. А у тебя?");
+    const r = play(st, mem, "Добре, дякую! Я сьогодні працював, а ввечері грав у шахи. А в тебе?");
     st = r.st;
     mem = r.mem;
     if (r.turn.events.includes("level-up")) up = true;
@@ -272,7 +280,7 @@ t("chess remarks are occasional and match the move", () => {
   const mem = newMemory();
   let st = newState({ mode: "normal", partner: "dima", forms: "m", level: "A2" });
   const a = remark(st, mem, { key: "capture", mine: true, bot: true }, { rand: zero });
-  assert.ok(a.line && /фигура|ход/i.test(a.line.ru));
+  assert.ok(a.line && /фігур|хід|розмін|улов/i.test(a.line.ru));
   st = a.st;
   assert.equal(remark(st, mem, { key: "check", mine: false, bot: true }, { rand: zero }).line, null, "not twice in a row");
 });

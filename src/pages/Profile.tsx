@@ -72,7 +72,7 @@ export default function Profile() {
       <div className="card mt-4 grid grid-cols-2 gap-5 p-5 md:grid-cols-4">
         <Stat label="Games vs players" value={p.stats.games} />
         <Stat label="Win rate" value={decided ? `${Math.round((100 * p.stats.wins) / decided)}%` : "—"} sub={`${p.stats.wins}W ${p.stats.losses}L ${p.stats.draws}D`} />
-        {learner && <Stat label="Russian level" value={p.ru_level} />}
+        {learner && <Stat label="Ukrainian level" value={p.ru_level} />}
         {learner && <Stat label="Lessons completed" value={p.lessons_completed} />}
       </div>
 
@@ -117,7 +117,7 @@ function ChallengeSheet({ open, onClose, username, name }: { open: boolean; onCl
         <Segmented size="sm" value={color} onChange={setColor} options={[{ v: "white", l: "White" }, { v: "random", l: "Random" }, { v: "black", l: "Black" }]} />
       </div>
       <Toggle checked={rated} onChange={setRated} label="Rated" />
-      <Toggle checked={ru} onChange={setRu} label="Russian-only chat" />
+      <Toggle checked={ru} onChange={setRu} label="Ukrainian-only chat" />
       <Button className="mt-3 w-full" loading={busy} onClick={async () => {
         setBusy(true);
         try {

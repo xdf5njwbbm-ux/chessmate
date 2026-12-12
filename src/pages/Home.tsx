@@ -12,10 +12,10 @@ import { Button, LevelBadge, PageLoader, Progress, Ring, SectionTitle, Stat, Tie
 
 function greeting() {
   const h = new Date().getHours();
-  if (h < 5) return ["Доброй ночи", "Good night"];
-  if (h < 12) return ["Доброе утро", "Good morning"];
-  if (h < 18) return ["Добрый день", "Good afternoon"];
-  return ["Добрый вечер", "Good evening"];
+  if (h < 5) return ["Доброї ночі", "Good night"];
+  if (h < 12) return ["Доброго ранку", "Good morning"];
+  if (h < 18) return ["Добрий день", "Good afternoon"];
+  return ["Добрий вечір", "Good evening"];
 }
 
 export default function Home() {
@@ -36,10 +36,10 @@ export default function Home() {
   const [ru, en] = greeting();
   const r = d.russian;
   const objectives = [
-    { label: "Complete one Russian lesson", done: d.objectives.lesson >= 1, value: Math.min(1, d.objectives.lesson), goal: 1, Icon: BookOpen, to: r.next_lesson ? `/learn/lesson/${r.next_lesson.id}` : "/learn" },
+    { label: "Complete one Ukrainian lesson", done: d.objectives.lesson >= 1, value: Math.min(1, d.objectives.lesson), goal: 1, Icon: BookOpen, to: r.next_lesson ? `/learn/lesson/${r.next_lesson.id}` : "/learn" },
     { label: "Play one chess game", done: d.objectives.game >= 1, value: Math.min(1, d.objectives.game), goal: 1, Icon: Swords, to: "/play" },
     { label: `Learn ${d.objectives.words_goal} new words`, done: d.objectives.words >= d.objectives.words_goal, value: Math.min(d.objectives.words, d.objectives.words_goal), goal: d.objectives.words_goal, Icon: Sparkles, to: r.next_lesson ? `/learn/lesson/${r.next_lesson.id}` : "/learn" },
-    { label: "Practise five Russian sentences", done: d.objectives.sentences >= 5, value: Math.min(5, d.objectives.sentences), goal: 5, Icon: Mic, to: "/practice" },
+    { label: "Practise five Ukrainian sentences", done: d.objectives.sentences >= 5, value: Math.min(5, d.objectives.sentences), goal: 5, Icon: Mic, to: "/practice" },
   ];
   const doneCount = objectives.filter((o) => o.done).length;
   const myTurn = (inbox?.active ?? []).filter((g) => (g.turn === "w") === (g.my_color === "white"));
@@ -90,7 +90,7 @@ export default function Home() {
               </div>
             </Ring>
             <div className="min-w-0 flex-1">
-              <div className="text-xs font-semibold uppercase tracking-wider text-mist">Russian · level {r.level}</div>
+              <div className="text-xs font-semibold uppercase tracking-wider text-mist">Ukrainian · level {r.level}</div>
               {r.next_lesson ? (
                 <>
                   <div className="mt-1 font-display text-2xl font-semibold">{r.next_lesson.title}</div>
@@ -118,8 +118,8 @@ export default function Home() {
         {/* play */}
         <div className="card flex flex-col p-5">
           <div className="text-xs font-semibold uppercase tracking-wider text-mist">Play</div>
-          <div className="mt-1 font-display text-2xl font-semibold">Играем!</div>
-          <p className="mt-1 text-sm text-mist">Every move comes with Russian at your level.</p>
+          <div className="mt-1 font-display text-2xl font-semibold">Граймо!</div>
+          <p className="mt-1 text-sm text-mist">Every move comes with Ukrainian at your level.</p>
           <div className="mt-auto grid gap-2 pt-5">
             <Button onClick={() => navigate("/play/friend")}><Users className="size-4" /> Play With a Friend</Button>
             <Button variant="secondary" onClick={() => navigate("/play/solo")}><Bot className="size-4" /> Play Solo</Button>
@@ -150,10 +150,10 @@ export default function Home() {
           </div>
         </div>
 
-        {/* russian */}
+        {/* ukrainian */}
         <div className="card p-5">
           <div className="flex items-center justify-between">
-            <div className="text-xs font-semibold uppercase tracking-wider text-mist">Russian progress</div>
+            <div className="text-xs font-semibold uppercase tracking-wider text-mist">Ukrainian progress</div>
             <LevelBadge level={r.level} />
           </div>
           <div className="mt-4">
@@ -235,7 +235,7 @@ function ChessCard({ d }: { d: Dashboard }) {
   );
 }
 
-/** Home for a chess-only account: no Russian, just games. */
+/** Home for a chess-only account: no Ukrainian, just games. */
 function ChessHome({ d }: { d: Dashboard }) {
   const { profile } = useSession();
   const { inbox } = useLive();
@@ -267,7 +267,7 @@ function ChessHome({ d }: { d: Dashboard }) {
         </button>
       </div>
       <div className="mt-4"><ChessCard d={d} /></div>
-      <p className="mt-6 text-sm text-mist">Want to learn some Russian too? Turn on <button className="font-semibold text-accent-soft" onClick={() => navigate("/settings")}>Learn Russian</button> in Settings.</p>
+      <p className="mt-6 text-sm text-mist">Want to learn some Ukrainian too? Turn on <button className="font-semibold text-accent-soft" onClick={() => navigate("/settings")}>Learn Ukrainian</button> in Settings.</p>
     </div>
   );
 }

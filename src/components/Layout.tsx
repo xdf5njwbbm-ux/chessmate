@@ -5,11 +5,11 @@ import { useLive } from "../state/live";
 import { useLearner, useSession } from "../state/session";
 import { Initials, LevelBadge, Logo, Sheet } from "./ui";
 
-/** The four things you come here to do. Chess-only accounts don't see Learn Russian. */
+/** The four things you come here to do. Chess-only accounts don't see Learn Ukrainian. */
 export const NAV = [
   { to: "/play/solo", label: "Play Solo", short: "Play Solo", Icon: Bot, match: [/^\/play\/(solo|computer|blindfold)/] },
   { to: "/play/friend", label: "Play With a Friend", short: "With a Friend", Icon: Users, match: [/^\/play\/friend/, /^\/game\//, /^\/invite\//] },
-  { to: "/learn", label: "Learn Russian", short: "Learn Russian", Icon: BookOpen, learner: true, match: [/^\/learn/, /^\/practice/, /^\/vocabulary/] },
+  { to: "/learn", label: "Learn Ukrainian", short: "Learn Ukrainian", Icon: BookOpen, learner: true, match: [/^\/learn/, /^\/practice/, /^\/vocabulary/] },
   { to: "/stats", label: "My Progress", short: "My Progress", Icon: BarChart3, match: [/^\/stats/, /^\/analysis\//] },
 ];
 /** Everything else lives under More (and the logo goes home). */

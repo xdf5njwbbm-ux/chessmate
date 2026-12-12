@@ -4,7 +4,7 @@ export type Lvl = "A1" | "A2" | "B1" | "B2";
 export const LEVELS: Lvl[] = ["A1", "A2", "B1", "B2"];
 export const lvlRank = (l: Lvl) => LEVELS.indexOf(l);
 
-/** Russian + English. Russian may hold {m|f} (the learner's gender) and {{m|f}} (the speaker's). */
+/** Ukrainian + English. Ukrainian may hold {m|f} (the learner's gender) and {{m|f}} (the speaker's). */
 export type T = { ru: string; en: string };
 
 export type Cond =

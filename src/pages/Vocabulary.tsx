@@ -7,7 +7,7 @@ import type { SavedPhrase, VocabWord } from "../lib/types";
 import { useEntitlements } from "../state/session";
 import { useToast } from "../state/toast";
 import { AudioButtons } from "../components/Audio";
-import { WordSheet } from "../components/RussianText";
+import { WordSheet } from "../components/UkrainianText";
 import { Button, Chip, EmptyState, PageHeader, PageLoader, Segmented, Stat } from "../components/ui";
 
 const status = (w: { reps: number | null; interval_days: number | null }) =>
@@ -62,7 +62,7 @@ export default function Vocabulary() {
         <Segmented value={tab} onChange={setTab} options={[{ v: "words", l: `Words (${data.words.length})` }, { v: "phrases", l: `Phrases (${data.phrases.length})` }]} />
         <div className="relative min-w-56 flex-1">
           <Search className="absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-mist" />
-          <input className="field !py-2.5 pl-10" placeholder="Search Russian or English" value={q} onChange={(e) => setQ(e.target.value)} />
+          <input className="field !py-2.5 pl-10" placeholder="Search Ukrainian or English" value={q} onChange={(e) => setQ(e.target.value)} />
         </div>
       </div>
 

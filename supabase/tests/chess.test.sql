@@ -70,10 +70,10 @@ do $$ declare g public.games; begin
   assert g.rated and g.russian_chat and g.pool = 'blitz' and g.white_ms = 300000, 'game settings';
 end $$;
 
--- Russian-only chat
+-- Ukrainian-only chat
 select pg_temp.as_user('a'); set local role authenticated;
 do $$ begin
-  perform public.send_game_message((select id::uuid from t_game), 'Привет! Хороший ход e4, Nf3 и O-O.');
+  perform public.send_game_message((select id::uuid from t_game), 'Привіт! Гарний хід e4, Nf3 і O-O.');
   begin
     perform public.send_game_message((select id::uuid from t_game), 'hello there');
     raise exception 'latin chat should fail';

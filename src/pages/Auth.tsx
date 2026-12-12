@@ -132,9 +132,9 @@ export default function AuthPage() {
           {next?.startsWith("/invite/")
             ? mode === "forgot"
               ? "Enter your email and we'll send you a reset link."
-              : "A friend invited you to a game of chess. Sign in or create a free account to play — you don't need to learn Russian."
+              : "A friend invited you to a game of chess. Sign in or create a free account to play — you don't need to learn Ukrainian."
             : mode === "signup"
-              ? "Free to start. Play chess, learn Russian, or both."
+              ? "Free to start. Play chess, learn Ukrainian, or both."
               : mode === "signin"
                 ? "Your games and lessons are waiting."
                 : "Enter your email and we'll send you a reset link."}

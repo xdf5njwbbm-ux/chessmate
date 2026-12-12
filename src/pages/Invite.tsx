@@ -38,10 +38,10 @@ export default function Invite() {
         <div className="mt-4 flex flex-wrap justify-center gap-1.5">
           <span className="tag">{tcLabel(info.time_control)}</span>
           <span className="tag">{info.rated ? "Rated" : "Casual"}</span>
-          {learner && info.russian_chat && <span className="tag">Russian-only chat</span>}
+          {learner && info.russian_chat && <span className="tag">Ukrainian-only chat</span>}
         </div>
         <p className="mt-3 text-sm text-mist">{colorText}</p>
-        {learner ? <div className="ru mt-4 text-lg">Давай сыграем!</div> : <div className="mt-4 text-lg">Let's play!</div>}
+        {learner ? <div className="ru mt-4 text-lg">Зіграймо!</div> : <div className="mt-4 text-lg">Let's play!</div>}
         {info.mine ? (
           <p className="mt-5 text-sm text-mist">Share this page's link with a friend. It stays open for 24 hours.</p>
         ) : open ? (

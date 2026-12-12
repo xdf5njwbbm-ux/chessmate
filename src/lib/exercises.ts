@@ -1,5 +1,5 @@
 import type { Forms, Lesson, Line } from "./types";
-import { bare } from "./russian";
+import { bare } from "./ukrainian";
 
 export type Exercise =
   | { kind: "gap"; prompt: string; q: string; answer: string; options: string[]; en: string; why?: Record<string, string> }
@@ -51,11 +51,11 @@ export function buildExercises(lesson: Lesson, forms: Forms): Exercise[] {
       case 2: {
         const tokens = ru.split(" ");
         if (tokens.length >= 3 && tokens.length <= 9) out.push({ kind: "order", prompt: "Put the words in order", en: l.en, answer: ru, tokens: shuffle(tokens) });
-        else out.push({ kind: "en-ru", prompt: "How do you say this in Russian?", en: l.en, answer: ru, options: distract(rus, ru) });
+        else out.push({ kind: "en-ru", prompt: "How do you say this in Ukrainian?", en: l.en, answer: ru, options: distract(rus, ru) });
         break;
       }
       case 3:
-        out.push({ kind: "en-ru", prompt: "How do you say this in Russian?", en: l.en, answer: ru, options: distract(rus, ru) });
+        out.push({ kind: "en-ru", prompt: "How do you say this in Ukrainian?", en: l.en, answer: ru, options: distract(rus, ru) });
         break;
       case 4:
         out.push({ kind: "speak", prompt: "Say it out loud", ru, en: l.en });
@@ -82,7 +82,7 @@ export function buildExercises(lesson: Lesson, forms: Forms): Exercise[] {
   return [...shuffle(out.filter((e) => e.kind !== "speak")), ...speak];
 }
 
-/** The Russian and English of an exercise, for the "to review" list. */
+/** The Ukrainian and English of an exercise, for the "to review" list. */
 export function reviewPair(e: Exercise): { ru: string; en: string } {
   switch (e.kind) {
     case "gap": return { ru: e.q.replace("___", e.answer), en: e.en };

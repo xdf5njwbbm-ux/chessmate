@@ -37,7 +37,7 @@ end $$;
 do $$ declare c jsonb; l jsonb; r jsonb; d jsonb; first_id text; begin
   c := public.curriculum();
   assert jsonb_array_length(c->'levels') = 4, 'four levels';
-  assert jsonb_array_length(c->'levels'->0->'lessons') = 14, 'A1 lessons';
+  assert jsonb_array_length(c->'levels'->0->'lessons') = 22, 'A1 lessons';
   assert (c->'levels'->3->>'locked')::boolean = false, 'early access unlocks B2';
   first_id := c->'levels'->0->'lessons'->0->>'id';
   l := public.get_lesson(first_id);
@@ -74,12 +74,12 @@ end $$;
 
 -- phrases, practice, speech, vocabulary
 do $$ declare id bigint; v jsonb; p jsonb; begin
-  id := public.save_phrase('Твой ход.', 'Your move.', 'game');
-  assert public.save_phrase('Твой ход.', '', 'game') = id, 'saving twice is idempotent';
+  id := public.save_phrase('Твій хід.', 'Your move.', 'game');
+  assert public.save_phrase('Твій хід.', '', 'game') = id, 'saving twice is idempotent';
   perform public.record_practice('listening', true, 'x');
   perform public.record_practice('listening', false, 'y');
-  perform public.record_speech_attempt('Привет', 'pm:a1-phrases:0', 'привет', '[]', true, 1500);
-  perform public.record_speech_attempt('щи', 'pm:a1-hissing:3', 'щи', '[]', false, 900);
+  perform public.record_speech_attempt('Привіт', 'pm:a1-phrases:0', 'привіт', '[]', true, 1500);
+  perform public.record_speech_attempt('ще', 'pm:a1-hissing:4', 'ще', '[]', false, 900);
   v := public.my_vocabulary();
   assert jsonb_array_length(v->'phrases') = 1, 'phrase listed';
   p := public.pronunciation_overview();
@@ -94,10 +94,10 @@ end $$;
 -- scenarios & guided conversation
 do $$ declare s jsonb; cid uuid; begin
   s := public.scenarios();
-  assert jsonb_array_length(s) = 16, 'scenarios';
+  assert jsonb_array_length(s) = 32, 'scenarios';
   cid := public.start_conversation('a1-cafe', 'A1', 'guided');
-  perform public.log_conversation_turn(cid, 'tutor', 'Здравствуйте!', 'Hello!', null);
-  perform public.log_conversation_turn(cid, 'user', 'Кофе, пожалуйста.', '', null);
+  perform public.log_conversation_turn(cid, 'tutor', 'Добрий день!', 'Hello!', null);
+  perform public.log_conversation_turn(cid, 'user', 'Каву, будь ласка.', '', null);
   assert (select turns from public.tutor_conversations where id = cid) = 2, 'turns logged';
   assert jsonb_array_length(public.conversations()) = 1, 'conversation listed';
 end $$;

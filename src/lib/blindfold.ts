@@ -1,4 +1,4 @@
-// Blindfold chess: difficulty levels, move announcements in Russian (pitched
+// Blindfold chess: difficulty levels, move announcements in Ukrainian (pitched
 // at the learner's A1–B2 level) and English, position descriptions, and the
 // accuracy measure used for training stats. Pure functions, no I/O.
 import { Chess, type Move, type Square } from "chess.js";
@@ -40,12 +40,12 @@ export const CAPS: Record<BlindLevel, LevelCaps> = {
 
 type Forms = { nom: string; acc: string; ins: string; g: "m" | "f"; en: string; plural: string; enPlural: string };
 const P: Record<string, Forms> = {
-  p: { nom: "пешка", acc: "пешку", ins: "пешкой", g: "f", en: "pawn", plural: "пешки", enPlural: "pawns" },
-  n: { nom: "конь", acc: "коня", ins: "конём", g: "m", en: "knight", plural: "кони", enPlural: "knights" },
-  b: { nom: "слон", acc: "слона", ins: "слоном", g: "m", en: "bishop", plural: "слоны", enPlural: "bishops" },
-  r: { nom: "ладья", acc: "ладью", ins: "ладьёй", g: "f", en: "rook", plural: "ладьи", enPlural: "rooks" },
-  q: { nom: "ферзь", acc: "ферзя", ins: "ферзём", g: "m", en: "queen", plural: "ферзи", enPlural: "queens" },
-  k: { nom: "король", acc: "короля", ins: "королём", g: "m", en: "king", plural: "короли", enPlural: "kings" },
+  p: { nom: "пішак", acc: "пішака", ins: "пішаком", g: "m", en: "pawn", plural: "пішаки", enPlural: "pawns" },
+  n: { nom: "кінь", acc: "коня", ins: "конем", g: "m", en: "knight", plural: "коні", enPlural: "knights" },
+  b: { nom: "слон", acc: "слона", ins: "слоном", g: "m", en: "bishop", plural: "слони", enPlural: "bishops" },
+  r: { nom: "тура", acc: "туру", ins: "турою", g: "f", en: "rook", plural: "тури", enPlural: "rooks" },
+  q: { nom: "ферзь", acc: "ферзя", ins: "ферзем", g: "m", en: "queen", plural: "ферзі", enPlural: "queens" },
+  k: { nom: "король", acc: "короля", ins: "королем", g: "m", en: "king", plural: "королі", enPlural: "kings" },
 };
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -64,35 +64,35 @@ function facts(m: Move) {
   };
 }
 
-/** The opponent's (or any side's) move, third person, at the learner's Russian level. */
+/** The opponent's (or any side's) move, third person, at the learner's Ukrainian level. */
 export function announceRu(m: Move, level: Level): string {
   const f = facts(m);
-  const side = f.white ? "Белые" : "Чёрные";
-  const adj = (g: "m" | "f") => (f.white ? (g === "f" ? "Белая" : "Белый") : g === "f" ? "Чёрная" : "Чёрный");
+  const side = f.white ? "Білі" : "Чорні";
+  const adj = (g: "m" | "f") => (f.white ? (g === "f" ? "Біла" : "Білий") : g === "f" ? "Чорна" : "Чорний");
   const past = (g: "m" | "f", m_: string, f_: string) => (g === "f" ? f_ : m_);
   let s: string;
   if (f.castle) {
-    const kind = f.castle === "short" ? "короткую" : "длинную";
-    s = level === "A1" ? "Рокировка."
-      : level === "A2" ? `${side} делают рокировку.`
-      : level === "B1" ? `${side} сделали ${kind} рокировку.`
-      : `${side} рокировались в ${f.castle === "short" ? "короткую" : "длинную"} сторону.`;
+    const kind = f.castle === "short" ? "коротку" : "довгу";
+    s = level === "A1" ? "Рокіровка."
+      : level === "A2" ? `${side} роблять рокіровку.`
+      : level === "B1" ? `${side} зробили ${kind} рокіровку.`
+      : `${side} рокірувалися в ${f.castle === "short" ? "короткий" : "довгий"} бік.`;
   } else if (f.promoted) {
-    s = level === "A1" ? `Пешка на ${m.to}. ${cap(f.promoted.nom)}!`
-      : level === "A2" ? `Пешка идёт на ${m.to} и становится ${f.promoted.ins}.`
-      : level === "B1" ? `Пешка дошла до ${m.to} и стала ${f.promoted.ins}.`
-      : `${side} провели пешку на ${m.to} и превратили её в ${f.promoted.acc}.`;
-    if (f.captured) s = s.replace(/\.$/, `, взяв ${f.captured.acc}.`);
+    s = level === "A1" ? `Пішак на ${m.to}. ${cap(f.promoted.nom)}!`
+      : level === "A2" ? `Пішак іде на ${m.to} і стає ${f.promoted.ins}.`
+      : level === "B1" ? `Пішак дійшов до ${m.to} і став ${f.promoted.ins}.`
+      : `${side} провели пішака на ${m.to} і перетворили його на ${f.promoted.acc}.`;
+    if (f.captured) s = s.replace(/\.$/, `, взявши ${f.captured.acc}.`);
   } else if (f.captured) {
-    s = level === "A1" ? `${cap(f.piece.nom)} берёт на ${m.to}.`
-      : level === "A2" ? `${cap(f.piece.nom)} берёт ${f.captured.acc} на ${m.to}.`
-      : level === "B1" ? `${adj(f.piece.g)} ${f.piece.nom} ${past(f.piece.g, "взял", "взяла")} ${f.captured.acc} на ${m.to}.`
+    s = level === "A1" ? `${cap(f.piece.nom)} бере на ${m.to}.`
+      : level === "A2" ? `${cap(f.piece.nom)} бере ${f.captured.acc} на ${m.to}.`
+      : level === "B1" ? `${adj(f.piece.g)} ${f.piece.nom} ${past(f.piece.g, "взяв", "взяла")} ${f.captured.acc} на ${m.to}.`
       : `${side} взяли ${f.piece.ins} ${f.captured.acc} на ${m.to}.`;
   } else {
     s = level === "A1" ? `${cap(f.piece.nom)} на ${m.to}.`
-      : level === "A2" ? `${cap(f.piece.nom)} идёт на ${m.to}.`
-      : level === "B1" ? `${adj(f.piece.g)} ${f.piece.nom} ${past(f.piece.g, "пошёл", "пошла")} с ${m.from} на ${m.to}.`
-      : `${side} сыграли ${f.piece.ins} с ${m.from} на ${m.to}.`;
+      : level === "A2" ? `${cap(f.piece.nom)} іде на ${m.to}.`
+      : level === "B1" ? `${adj(f.piece.g)} ${f.piece.nom} ${past(f.piece.g, "пішов", "пішла")} з ${m.from} на ${m.to}.`
+      : `${side} зіграли ${f.piece.ins} з ${m.from} на ${m.to}.`;
   }
   if (f.mate) s += " Мат!";
   else if (f.check) s += " Шах!";
@@ -103,10 +103,10 @@ export function announceRu(m: Move, level: Level): string {
 export function myMoveRu(m: Move): string {
   const f = facts(m);
   let s: string;
-  if (f.castle) s = f.castle === "short" ? "Я рокируюсь." : "Я делаю длинную рокировку.";
-  else if (f.promoted) s = `Пешка идёт на ${m.to} и становится ${f.promoted.ins}.`;
+  if (f.castle) s = f.castle === "short" ? "Я рокіруюся." : "Я роблю довгу рокіровку.";
+  else if (f.promoted) s = `Пішак іде на ${m.to} і стає ${f.promoted.ins}.`;
   else if (f.captured) s = `Я беру ${f.captured.acc} на ${m.to}.`;
-  else s = `Я хожу ${f.piece.ins} на ${m.to}.`;
+  else s = `Я ходжу ${f.piece.ins} на ${m.to}.`;
   if (f.mate) s += " Мат!";
   else if (f.check) s += " Шах!";
   return s;
@@ -133,9 +133,9 @@ export function notationLine(m: Move): string {
   return `${m.color === "w" ? "White" : "Black"}: ${m.san}`;
 }
 
-const RU_FILES: Record<string, string> = { a: "а", b: "бэ", c: "цэ", d: "дэ", e: "е", f: "эф", g: "жэ", h: "аш" };
-const RU_RANKS = ["", "один", "два", "три", "четыре", "пять", "шесть", "семь", "восемь"];
-/** Russian text with board squares spelled out so a Russian voice reads them correctly («эф три»). */
+const RU_FILES: Record<string, string> = { a: "а", b: "бе", c: "це", d: "де", e: "е", f: "еф", g: "же", h: "аш" };
+const RU_RANKS = ["", "один", "два", "три", "чотири", "п'ять", "шість", "сім", "вісім"];
+/** Ukrainian text with board squares spelled out so a Ukrainian voice reads them correctly («еф три»). */
 export function speakableRu(text: string): string {
   return text.replace(/\b([a-h])([1-8])\b/g, (_, f: string, r: string) => `${RU_FILES[f]} ${RU_RANKS[+r]}`);
 }
@@ -148,7 +148,7 @@ function pieceGroups(chess: Chess, color: "w" | "b") {
   return ORDER.filter((t) => by[t]?.length).map((t) => ({ t, squares: by[t] }));
 }
 
-/** Every piece on the board, in English and Russian, side to move first. */
+/** Every piece on the board, in English and Ukrainian, side to move first. */
 export function describePosition(fen: string): { en: string; ru: string } {
   const chess = new Chess(fen);
   const side = (c: "w" | "b") => {
@@ -161,10 +161,10 @@ export function describePosition(fen: string): { en: string; ru: string } {
   const w = side("w");
   const b = side("b");
   const turnEn = chess.turn() === "w" ? "White to move." : "Black to move.";
-  const turnRu = chess.turn() === "w" ? "Ход белых." : "Ход чёрных.";
+  const turnRu = chess.turn() === "w" ? "Хід білих." : "Хід чорних.";
   return {
     en: `${turnEn} White: ${w.en}. Black: ${b.en}.${chess.inCheck() ? " The king is in check." : ""}`,
-    ru: `${turnRu} Белые: ${w.ru}. Чёрные: ${b.ru}.${chess.inCheck() ? " Шах!" : ""}`,
+    ru: `${turnRu} Білі: ${w.ru}. Чорні: ${b.ru}.${chess.inCheck() ? " Шах!" : ""}`,
   };
 }
 
