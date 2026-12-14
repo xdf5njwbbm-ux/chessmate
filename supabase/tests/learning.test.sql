@@ -94,7 +94,7 @@ end $$;
 -- scenarios & guided conversation
 do $$ declare s jsonb; cid uuid; begin
   s := public.scenarios();
-  assert jsonb_array_length(s) = 32, 'scenarios';
+  assert jsonb_array_length(s) = 33, 'scenarios';
   cid := public.start_conversation('a1-cafe', 'A1', 'guided');
   perform public.log_conversation_turn(cid, 'tutor', 'Добрий день!', 'Hello!', null);
   perform public.log_conversation_turn(cid, 'user', 'Каву, будь ласка.', '', null);

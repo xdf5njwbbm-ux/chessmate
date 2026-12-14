@@ -4,7 +4,7 @@ import fs from "node:fs";
 import { CONNECTORS, connectorsIn } from "./connectors.ts";
 
 type Side = { ru: string; ruF?: string; en: string; speaker?: string; words: { ru: string; en: string }[] };
-type X = { id: string; lesson: string; level: string; q: Side; a: Side; note: string; follow: { ru: string; en: string; link?: string }[]; next: string | null; connectors: string[] };
+type X = { id: string; lesson: string; section: string; level: string; q: Side; a: Side; note: string; follow: { ru: string; en: string; link?: string }[]; next: string | null; connectors: string[] };
 const bank = JSON.parse(fs.readFileSync(new URL("../generated/talk.json", import.meta.url), "utf8")) as { connectors: { ru: string }[]; exchanges: X[] };
 const xs = bank.exchanges;
 const ids = new Set(xs.map((x) => x.id));
@@ -34,13 +34,14 @@ for (const x of xs) {
   }
   assert.deepEqual(x.connectors, connectorsIn(x.a.ru).map((c) => c.ru), `${x.id}: linking words detected the same way`);
 }
-// every conversation is a chain: :1 → :2 → … with no gaps
+// a lesson's questions are numbered :1, :2, … with no gaps, and each of its conversations is a chain
 for (const lesson of new Set(xs.map((x) => x.lesson))) {
-  const chain = xs.filter((x) => x.lesson === lesson);
-  chain.forEach((x, k) => {
-    assert.equal(x.id, `${lesson}:${k + 1}`);
-    assert.equal(x.next, k < chain.length - 1 ? `${lesson}:${k + 2}` : null, `${x.id}: chain`);
-  });
+  const all = xs.filter((x) => x.lesson === lesson);
+  all.forEach((x, k) => assert.equal(x.id, `${lesson}:${k + 1}`));
+  for (const section of new Set(all.map((x) => x.section))) {
+    const chain = all.filter((x) => x.section === section);
+    chain.forEach((x, k) => assert.equal(x.next, k < chain.length - 1 ? chain[k + 1].id : null, `${x.id}: chain`));
+  }
 }
 for (const c of CONNECTORS) assert.ok(xs.filter((x) => x.connectors.includes(c.ru)).length >= 2, `«${c.ru}» taught at least twice`);
 assert.ok(xs.reduce((n, x) => n + x.follow.filter((f) => f.link).length, 0) >= 20, "conversations link into each other");

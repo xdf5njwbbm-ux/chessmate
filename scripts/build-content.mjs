@@ -401,7 +401,7 @@ console.log(
 );
 const linked = exchanges.reduce((n, x) => n + (x.a.follow ?? []).filter((f) => f.link).length, 0);
 console.log(
-  `conversations: ${exchanges.length} questions (A1 ${exchanges.filter((x) => x.level === "A1").length}, A2 ${exchanges.filter((x) => x.level === "A2").length}) · ` +
+  `conversations: ${exchanges.length} questions (${["A1", "A2", "B1", "B2"].map((lv) => [lv, exchanges.filter((x) => x.level === lv).length]).filter(([, n]) => n).map(([lv, n]) => `${lv} ${n}`).join(", ")}) · ` +
     `follow-ups ${exchanges.reduce((n, x) => n + (x.a.follow?.length ?? 0), 0)} (${linked} lead into another conversation)`,
 );
 if (process.argv.includes("--check")) process.exit(0);
@@ -415,7 +415,7 @@ fs.writeFileSync(
   JSON.stringify({
     connectors: CONNECTORS.map(([ru, en]) => ({ ru, en })),
     exchanges: exchanges.map((x) => ({
-      id: x.id, lesson: x.lesson, level: x.level, category: x.category, topic: x.topic, topicRu: x.topicRu, partner: x.partner,
+      id: x.id, lesson: x.lesson, section: x.section, level: x.level, category: x.category, topic: x.topic, topicRu: x.topicRu, partner: x.partner,
       q: strip(x.q), a: strip(x.a), note: x.a.note ?? "", follow: x.a.follow ?? [], next: x.next ?? null, connectors: x.connectors,
       vocab: vocab.filter((v) => v.lesson_id === x.lesson && (hasPhrase(x.q.ru, v.ru) || hasPhrase(x.a.ru, v.ru) || hasPhrase(x.a.ruF ?? "", v.ru))).map((v) => ({ ru: v.ru, stressed: v.stressed, en: v.en })),
     })),

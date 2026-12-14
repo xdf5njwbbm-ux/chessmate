@@ -740,3 +740,333 @@ ex: Вони часто дзвонять одне одному. = They often cal
 завждИ | always | adverb
 підтрИмувати | to support | verb
 ^новИй рік | New Year | phrase
+
+# lesson b1-15 | shopping | At the furniture store | У меблевому магазині
+summary: Fifty real furniture-store questions — first as a customer choosing a sofa, then as the salesperson answering on the floor.
+intro: Store Ukrainian is polite: ви, «будь ласка» and soft offers like «Вам щось підказати?». First you're the customer shopping for a sofa; then you switch sides and answer a customer's questions about prices, delivery and warranty.
+partner: Oksana, a salesperson at a Kyiv furniture store — then Taras, a customer, while you work the sales floor
+
+## conversation: Shopping for a sofa
+@formal Оксана: Доброго|good дня!|day Вам|to_you щось|anything підказати?|suggest = Hello! Can I help you find anything?
+Алекс: Так,|yes дякую.|thanks Я|I шукаю|am_looking_for новий|a_new диван|sofa для|for вітальні.|the_living_room = Yes, thanks. I'm looking for a new sofa for the living room.
+  > «Вам щось підказати?» is the classic Ukrainian shop greeting. Шукати takes the accusative: шукаю диван. Для + genitive: для вітальні.
+  + Ви вже були в нашому магазині? = Have you been to our store before?
+  + Ви шукаєте щось конкретне? = Are you looking for something specific?
+@formal Оксана: Який|what розмір|size вам|to_you потрібен?|needed = What size do you need?
+Алекс: Мені|to_me потрібен|is_needed диван|a_sofa на|for три|three місця,|seats не|not довший|longer за|than два|two метри.|meters = I need a three-seater, no longer than two meters.
+  > Диван на три місця = a three-seater. Потрібен agrees with диван (masculine). Довший за + accusative = longer than.
+  + Кутовий чи прямий? = Corner or straight?
+  + Ви виміряли кімнату? = Did you measure the room?
+@formal Оксана: Скільки|how_much місця|space у|in вашій|your вітальні?|living_room = How much space is there in your living room?
+Алекс: Уздовж|along стіни|the_wall приблизно|about чотири|four метри.|meters Я|I виміряв{виміряла}|measured її|it учора.|yesterday = About four meters along the wall. I measured it yesterday.
+  > Уздовж + genitive = along: уздовж стіни. After чотири, метр becomes метри.
+  + А яка ширина дверей? = And how wide is the doorway?
+  + Де стоїть телевізор? = Where's the TV?
+@formal Оксана: Вам|to_you більше|more подобаються|appeal прямі|straight чи|or кутові|corner дивани?|sofas = Do you prefer straight or corner sofas?
+Алекс: Чесно|honestly кажучи,|speaking кутовий|a_corner_one був|would би|— зручніший,|be_more_comfortable але|but для|for нашої|our кімнати|room він|it завеликий.|too_big = To be honest, a corner one would be more comfortable, but it's too big for our room.
+  > Був би + comparative = would be (more…). The prefix за- means "too": завеликий, задорогий, замалий.
+  + А якщо взяти маленький кутовий? = And what about a small corner one?
+  + Скільки людей зазвичай сидить на дивані? = How many people usually sit on the sofa?
+Оксана: Хто|who буде|will користуватися|use диваном?|the_sofa = Who's going to use the sofa?
+Алекс: Ми|we з|with другом|my_friend — ми|we разом|together винаймаємо|rent квартиру.|an_apartment Крім|besides того,|that у|by нас|us є|there_is кіт.|a_cat = My friend and I — we rent an apartment together. Besides that, we have a cat.
+  > Ми з другом = my friend and I. Користуватися takes the instrumental: користуватися диваном. Винаймати = to rent.
+  + Ваш кіт любить дряпати меблі? = Does your cat like to scratch furniture?
+  + У вас часто бувають гості? = Do you often have guests?
+@formal Оксана: Ви|you будете|will на|on ньому|it спати|sleep чи|or тільки|only сидіти?|sit = Will you sleep on it, or just sit?
+Алекс: Іноді|sometimes в|at нас|our_place ночують|stay_overnight гості,|guests тож|so мені|to_me потрібен|is_needed розкладний|a_fold-out диван.|sofa = Sometimes we have guests stay over, so I need a sofa bed.
+  > Тож = so. Розкладний диван = a sofa bed (literally "a fold-out sofa"). Ночувати = to spend the night.
+  + Як часто у вас ночують гості? = How often do guests stay over?
+  + Вам потрібне велике спальне місце? = Do you need a big sleeping area?
+@formal Оксана: Який|which механізм|mechanism розкладання|of_unfolding вам|for_you зручніший?|more_convenient = Which fold-out mechanism suits you better?
+@formal Алекс: Той,|the_one який|that легко|easy розкладати|to_unfold щодня.|every_day Покажіть,|show_me будь|be ласка,|kind як|how він|it працює.|works = One that's easy to unfold every day. Please show me how it works.
+  > Той, який… = the one that… Покажіть is the polite (ви) imperative of показати.
+  + Хочете спробувати розкласти його самі? = Would you like to try unfolding it yourself?
+  + Вам потрібна шухляда для білизни? = Do you need a drawer for bedding?
+@formal Оксана: Яку|which тканину|fabric ви|you хочете:|want велюр,|velour шкіру|leather чи|or шкірозамінник?|faux_leather = Which fabric would you like: velour, leather or faux leather?
+Алекс: Мабуть,|probably велюр,|velour тому|because що|(that) він|it м'який|soft і|and теплий.|warm А|and шкіра|leather влітку|in_summer липне.|sticks = Probably velour, because it's soft and warm. And leather sticks to you in summer.
+  > Тому що gives the reason. Влітку = in summer. Липнути = to stick.
+  + Ви колись мали шкіряний диван? = Have you ever had a leather sofa?
+  + Вам подобається на дотик ця тканина? = Do you like how this fabric feels?
+@formal Оксана: Вам|to_you важливо,|important щоб|that тканину|the_fabric було|was легко|easy чистити?|to_clean = Is it important to you that the fabric is easy to clean?
+Алекс: Дуже|very важливо,|important бо|because наш|our кіт|cat любить|likes дряпати|to_scratch меблі.|furniture = Very important, because our cat likes to scratch furniture.
+  > Важливо, щоб… = it's important that… Бо = because (shorter and more casual than тому що). Меблі is always plural.
+  + Ви пробували кігтеточку? = Have you tried a scratching post?
+  + Вам підійде тканина «антикіготь»? = Would an "anti-claw" fabric suit you?
+@formal Оксана: Який|what колір|colour вам|to_you до|to вподоби?|liking = What colour do you like?
+Алекс: Щось|something нейтральне|neutral — сірий|grey або|or бежевий,|beige щоб|so_that пасувало|it_matched до|— стін.|the_walls = Something neutral — grey or beige, to go with the walls.
+  > До вподоби = to your liking. Щоб + past form = so that. Пасувати до + genitive = to go with: до стін.
+  + Вам не подобаються яскраві кольори? = Don't you like bright colours?
+  + Ви додаватимете декоративні подушки? = Will you add decorative cushions?
+@formal Оксана: Які|what у|by вас|you стіни|walls та|and підлога?|floor = What are your walls and floor like?
+Алекс: Стіни|the_walls білі,|white а|and підлога|the_floor — темне|dark дерево.|wood = The walls are white, and the floor is dark wood.
+  > The dash stands in for "is": підлога — темне дерево. Підлога = the floor of a room; поверх = a storey.
+  + А штори якого кольору? = And what colour are the curtains?
+  + У вас є килим? = Do you have a rug?
+@formal Оксана: Ви|you бачили|saw наш|our новий|new диван|sofa «Мілан»?|"Milan" = Have you seen our new "Milan" sofa?
+Алекс: Ні,|no ще|yet не|not бачив{бачила}.|saw Де|where він|it стоїть?|stands = No, not yet. Where is it?
+  > Furniture "stands" in Ukrainian: диван стоїть біля вікна. Ще не = not yet.
+  + Хочете подивитися на нього зблизька? = Would you like to take a closer look at it?
+  + Вам показати його в іншому кольорі? = Shall I show it to you in another colour?
+@formal Оксана: Хочете|want на|on ньому|it посидіти?|to_sit = Would you like to sit on it?
+Алекс: Так,|yes із|with задоволенням.|pleasure О,|oh він|it досить|quite м'який,|soft але|but не|not занадто.|too = Yes, gladly. Oh, it's quite soft, but not too soft.
+  > Посидіти = to sit for a little while (по- adds "for a bit"). Досить = quite, fairly.
+  + Вам зручно? = Are you comfortable?
+  + Вам вистачає глибини сидіння? = Is the seat deep enough for you?
+Оксана: Наскільки|how жорстким|firm має|should бути|be сидіння?|the_seat = How firm should the seat be?
+Алекс: Середньої|medium жорсткості:|firmness я|I люблю,|like коли|when диван|the_sofa не|not провалюється.|sags = Medium firmness: I like it when a sofa doesn't sag.
+  > Середньої жорсткості is the genitive of description ("of medium firmness"). Мати бути + instrumental: має бути жорстким.
+  + А спинка має бути високою? = And should the back be high?
+  + Ви любите лежати на дивані? = Do you like lying on the sofa?
+@formal Оксана: Який|what у|by вас|you бюджет?|budget = What's your budget?
+Алекс: Я|I хотів{хотіла}|wanted би|would вкластися|to_stay_within в|in тридцять|thirty тисяч|thousand гривень.|hryvnias = I'd like to stay within thirty thousand hryvnias.
+  > Вкластися в + accusative = to stay within (a budget or a time). After тридцять: тисяч гривень (genitive plural).
+  + Це максимум чи можна трохи більше? = Is that the maximum, or could it be a bit more?
+  + Ви враховуєте доставку в бюджеті? = Does your budget include delivery?
+@formal Оксана: Вас|you цікавить|interests розстрочка?|an_installment_plan = Are you interested in an installment plan?
+Алекс: Можливо.|maybe На|for скільки|how_many місяців|months її|it можна|can_one оформити?|arrange = Maybe. For how many months can you get one?
+  > Цікавити + accusative: вас цікавить… (literally "does it interest you"). Оформити = to arrange, to set up (with paperwork).
+  + Вам розповісти про умови розстрочки? = Shall I explain the installment terms?
+  + Ви хотіли б платити щомісяця? = Would you like to pay monthly?
+@formal Оксана: Вам|for_you потрібна|is_needed доставка?|delivery = Do you need delivery?
+Алекс: Так,|yes звичайно.|of_course Я|I живу|live на|on п'ятому|the_fifth поверсі,|floor а|and ліфт|the_elevator у|in будинку|the_building маленький.|small = Yes, of course. I live on the fifth floor, and the building's elevator is small.
+  > На п'ятому поверсі uses the locative of the ordinal. Потрібна agrees with доставка (feminine).
+  + Ви живете в новому будинку? = Do you live in a new building?
+  + Сходи широкі? = Are the stairs wide?
+@formal Оксана: Коли|when вам|for_you зручно|convenient отримати|to_receive замовлення?|the_order = When is it convenient for you to receive the order?
+Алекс: Краще|best в|on суботу|Saturday зранку,|morning тому|because що|(that) в|on будні|weekdays я|I працюю|work до|until шостої.|six = Saturday morning is best, because on weekdays I work until six.
+  > У будні = on weekdays. До шостої = until six (до + the genitive of the ordinal).
+  + О котрій ви зазвичай вдома? = What time are you usually home?
+  + Хтось може прийняти доставку замість вас? = Can someone take the delivery instead of you?
+@formal Оксана: Вам|for_you потрібне|is_needed складання?|assembly = Do you need assembly?
+Алекс: Так,|yes будь|be ласка.|kind Сам{сама}|by_myself я|I точно|definitely не|not впораюся.|will_manage = Yes, please. I definitely won't manage it on my own.
+  > Складання = assembly (from складати, "to put together"). Сам (a woman: сама) = by myself. Впоратися = to cope, to manage.
+  + У вас є інструменти? = Do you have tools?
+  + Ви колись збирали меблі самі? = Have you ever assembled furniture yourself?
+Оксана: Старий|the_old диван|sofa треба|needs вивезти?|to_be_taken_away = Does the old sofa need to be taken away?
+Алекс: Було|it_would б|— чудово,|be_great якщо|if це|it можливо.|possible Скільки|how_much коштує|costs вивезення?|removal = That would be great, if it's possible. How much does removal cost?
+  > Було б чудово = it would be great. Якщо = if. Вивезти = to take away (by vehicle); вивезення = removal.
+  + Старий диван ще в доброму стані? = Is the old sofa still in good condition?
+  + Хочете віддати його на благодійність? = Would you like to give it to charity?
+@formal Оксана: Ви|you ще|also дивитеся|are_looking_at щось,|something крім|besides дивана?|the_sofa = Are you looking at anything else besides the sofa?
+Алекс: Так,|yes ще|also журнальний|a_coffee столик|table і,|and можливо,|maybe крісло|an_armchair в|in тому|the ж|same стилі.|style = Yes, a coffee table too, and maybe an armchair in the same style.
+  > Крім + genitive = besides: крім дивана. У тому ж стилі = in the same style.
+  + Вам потрібна полиця для книжок? = Do you need a bookshelf?
+  + Яке освітлення у вітальні? = What's the lighting like in the living room?
+@formal Оксана: Вам|to_you показати|show крісла|armchairs з|from цієї|this ж|same колекції?|collection = Shall I show you armchairs from the same collection?
+@formal Алекс: Так,|yes покажіть,|show_me будь|be ласка.|kind Добре,|it's_good коли|when все|everything пасує|matches одне|one до|to одного.|another = Yes, please show me. It's nice when everything matches.
+  > Вам показати? (the dative + an infinitive) = "Shall I show you?" Пасувати одне до одного = to go together.
+  + Яке крісло вам подобається найбільше? = Which armchair do you like most?
+  + Вам потрібен пуф? = Do you need a footstool?
+@formal Оксана: Як|how вам|to_you цей|this журнальний|coffee столик?|table = How do you like this coffee table?
+Алекс: Гарний,|nice але|but скло|glass нам|for_us не|not підходить:|suits на|on ньому|it видно|show всі|all сліди.|marks = Nice, but glass isn't right for us: it shows every mark.
+  > Як вам…? is the polite version of як тобі…? Видно = can be seen, visible. Підходити + dative = to suit.
+  + Показати вам дерев'яні столики? = Shall I show you wooden tables?
+  + Вам потрібен столик із шухлядою? = Do you need a table with a drawer?
+@formal Оксана: Ви|you хочете|want оформити|to_place замовлення|the_order сьогодні?|today = Would you like to place the order today?
+@formal Алекс: Я|I хотів{хотіла}|wanted би|would спочатку|first порадитися|to_talk_it_over з|with другом.|my_friend Можна|may_I взяти|take ваш|your каталог?|catalogue = I'd like to talk it over with my friend first. May I take your catalogue?
+  > Порадитися з + instrumental = to talk something over with. Спочатку = first.
+  + Ваш друг може прийти до нас? = Can your friend come to the store?
+  + Вам надіслати фото дивана? = Shall I send you photos of the sofa?
+@formal Оксана: Залишите|will_you_leave свій|your номер|number телефону?|phone = Will you leave your phone number?
+@formal Алекс: Так,|yes звичайно.|of_course Якщо|if буде|there's знижка,|a_discount напишіть|text мені,|me будь|be ласка.|kind = Yes, of course. If there's a discount, please text me.
+  > Якщо + future: якщо буде знижка. Напишіть is the polite imperative of написати.
+  + Вам зручніше дзвінок чи повідомлення? = Do you prefer a call or a message?
+  + Коли вам краще дзвонити? = When is it best to call you?
+
+## conversation: On the sales floor
+Тарас: Скільки|how_much коштує|costs цей|this диван?|sofa = How much is this sofa?
+Алекс: Двадцять|twenty вісім|eight тисяч|thousand гривень.|hryvnias Зараз|right_now на|on нього|it діє|applies знижка|a_discount десять|ten відсотків.|percent = Twenty-eight thousand hryvnias. Right now there's a ten percent discount on it.
+  > After вісім: тисяч гривень (genitive plural). Знижка діє = a discount applies. After десять: відсотків.
+  + До коли діє знижка? = Until when is the discount on?
+  + А без знижки скільки? = And how much without the discount?
+Тарас: Чи|(question) є|is_there ця|this модель|model в|in іншому|another кольорі?|colour = Is this model available in another colour?
+Алекс: Так,|yes вона|it є|comes в|in сірому,|grey синьому|blue і|and зеленому.|green Ось|here_are зразки|samples тканин.|of_fabric = Yes, it comes in grey, blue and green. Here are the fabric samples.
+  > Чи opens a yes/no question. У сірому (кольорі) uses the locative; кольорі is understood. Зразки тканин = fabric samples.
+  + Можна взяти зразок додому? = Can I take a sample home?
+  + Який колір найпрактичніший? = Which colour is the most practical?
+Тарас: Ця|this тканина|fabric не|not боїться|is_afraid_of кігтів?|claws = Does this fabric stand up to claws?
+Алекс: Так,|yes це|it's тканина|fabric «антикіготь»:|"anti-claw" її|it важко|hard подряпати,|to_scratch і|and вона|it легко|easily чиститься.|cleans = Yes, it's an "anti-claw" fabric: it's hard to scratch, and it's easy to clean.
+  > Не боятися + genitive = to stand up to, literally "not to be afraid of". Чиститися = to be cleaned, to clean.
+  + Її можна прати? = Can it be washed?
+  + Чим її краще чистити? = What's the best way to clean it?
+Тарас: З|of чого|what зроблений|made каркас?|the_frame = What's the frame made of?
+Алекс: Каркас|the_frame із|of масиву|solid сосни|pine і|and фанери,|plywood тож|so диван|the_sofa прослужить|will_last багато|many років.|years = The frame is solid pine and plywood, so the sofa will last for many years.
+  > З (із) + genitive = made of. Тож = so. Прослужити = to last, to serve (for a time).
+  + А ДСП там немає? = And there's no chipboard in it?
+  + Каркас не скрипить? = Doesn't the frame creak?
+Тарас: Який|what наповнювач|filling у|in сидінні?|the_seat = What's the filling in the seat?
+Алекс: Незалежний|independent пружинний|spring блок|unit і|and поролон|foam високої|high щільності.|density = Independent pocket springs and high-density foam.
+  > Високої щільності = high-density — the genitive of description again. Незалежний пружинний блок = pocket springs.
+  + Сидіння з часом не просяде? = Won't the seat sag over time?
+  + А спинка теж на пружинах? = Is the back sprung too?
+Тарас: Скільки|how_many років|years гарантії?|of_warranty = How many years of warranty?
+Алекс: Вісімнадцять|eighteen місяців|months на|on диван|the_sofa і|and п'ять|five років|years на|on каркас.|the_frame = Eighteen months on the sofa and five years on the frame.
+  > Гарантія на + accusative = a warranty on. After вісімнадцять and п'ять: місяців, років (genitive plural).
+  + Що покриває гарантія? = What does the warranty cover?
+  + Куди звертатися, якщо щось зламається? = Who do I contact if something breaks?
+Тарас: Чи|(question) можна|can_one замовити|order інший|a_different розмір?|size = Can I order a different size?
+Алекс: Так,|yes ця|this модель|model виготовляється|is_made на|to замовлення,|order тож|so розмір|the_size можна|can змінити.|be_changed Це|it займе|will_take на|— два|two тижні|weeks більше.|longer = Yes, this model is made to order, so the size can be changed. It'll take two weeks longer.
+  > На замовлення = made to order. На два тижні більше = two weeks longer (на + accusative shows the difference).
+  + А ціна від цього зміниться? = Will the price change because of that?
+  + Можна зробити його вужчим? = Can it be made narrower?
+Тарас: Як|how довго|long чекати|to_wait на|for доставку?|delivery = How long is the wait for delivery?
+Алекс: Якщо|if модель|the_model є|is на|in складі,|stock то|then три-п'ять|three_to_five днів.|days Якщо|if на|to замовлення|order — близько|about місяця.|a_month = If the model is in stock, three to five days. If it's made to order, about a month.
+  > Є на складі = in stock (literally "in the warehouse"). Чекати на + accusative = to wait for. Близько + genitive = about.
+  + Ви повідомите, коли буде доставка? = Will you let me know when the delivery is?
+  + Можна доставку на конкретний день? = Can I get delivery on a specific day?
+Тарас: Скільки|how_much коштує|costs доставка?|delivery = How much does delivery cost?
+@formal Алекс: По|within місту|the_city доставка|delivery безкоштовна,|free якщо|if ваше|your замовлення|order понад|over п'ятнадцять|fifteen тисяч.|thousand = Delivery within the city is free if your order is over fifteen thousand.
+  > По місту = around the city. Понад + accusative = over, more than.
+  + А якщо я живу за містом? = And what if I live outside the city?
+  + Доставка в той самий день можлива? = Is same-day delivery possible?
+@formal Тарас: Ви|you піднімаєте|carry_up меблі|furniture на|to поверх?|the_floor = Do you carry the furniture up to the apartment?
+Алекс: Так,|yes вантажники|the_movers піднімуть|will_carry_up на|to поверх.|the_floor Підйом|carrying_up без|without ліфта|an_elevator оплачується|is_paid_for окремо.|separately = Yes, the movers will carry it up. Carrying it up without an elevator is charged separately.
+  > Вантажник = mover. Оплачується окремо = is paid for separately (a -ся verb with a passive meaning).
+  + Скільки коштує підйом на п'ятий поверх? = How much is it to carry it up to the fifth floor?
+  + Вантажники заносять меблі в кімнату? = Do the movers bring the furniture into the room?
+Тарас: Чи|(question) входить|is_included складання|assembly у|in вартість?|the_price = Is assembly included in the price?
+Алекс: Ні,|no складання|assembly коштує|costs п'ять|five відсотків|percent від|of вартості,|the_price але|but дивану|the_sofa воно|it не|not потрібне.|needed = No, assembly costs five percent of the price, but the sofa doesn't need it.
+  > Входити у вартість = to be included in the price. Від + genitive: п'ять відсотків від вартості.
+  + А шафу треба збирати? = Does the wardrobe need assembling?
+  + Збирачі приїжджають разом із доставкою? = Do the assemblers come with the delivery?
+Тарас: Можна|can_one оплатити|pay карткою?|by_card = Can I pay by card?
+Алекс: Звичайно.|of_course Можна|you_can карткою,|by_card готівкою|in_cash або|or частинами|in_installments через|through банк.|the_bank = Of course. You can pay by card, in cash or in installments through the bank.
+  > Paying with something takes the instrumental: карткою, готівкою, частинами.
+  + Можна оплатити телефоном? = Can I pay with my phone?
+  + Ви даєте чек? = Do you give a receipt?
+Тарас: Як|how працює|works оплата|payment частинами?|in_installments = How does paying in installments work?
+@formal Алекс: Ви|you платите|pay щомісяця|every_month однакову|the_same суму|amount протягом|over шести|six або|or десяти|ten місяців,|months без|without переплати.|interest = You pay the same amount every month over six or ten months, with no interest.
+  > Протягом + genitive = during, over: протягом шести місяців. Переплата = overpayment (interest or fees).
+  + Що потрібно для оформлення? = What do I need to set it up?
+  + Можна погасити раніше? = Can I pay it off early?
+Тарас: Чи|(question) потрібна|is_needed передоплата?|a_deposit = Is a deposit required?
+@formal Алекс: Для|for товарів|items на|to замовлення|order — так,|yes тридцять|thirty відсотків.|percent Решту|the_rest ви|you платите|pay при|on доставці.|delivery = For made-to-order items, yes — thirty percent. You pay the rest on delivery.
+  > Решта = the rest (решту in the accusative). При доставці = on delivery.
+  + А якщо доставку перенесуть? = And what if the delivery gets rescheduled?
+  + Передоплату повертають, якщо я передумаю? = Is the deposit refunded if I change my mind?
+Тарас: А|and якщо|if диван|the_sofa не|not пройде|fits у|through двері?|the_door = And what if the sofa doesn't fit through the door?
+@formal Алекс: Саме|exactly тому|that's_why ми|we радимо|advise спочатку|first виміряти|to_measure двері|the_doors й|and ліфт.|elevator Наш|our замірник|measurer може|can приїхати|come до|to вас|you безкоштовно.|for_free = That's exactly why we advise measuring the doors and the elevator first. Our measurer can come to you for free.
+  > Пройти у двері = to fit through the door. Двері is always plural. Саме тому = that's exactly why.
+  + Коли замірник може приїхати? = When can the measurer come?
+  + А ніжки в дивана знімаються? = Do the sofa's legs come off?
+Тарас: Чи|(question) можна|can_one повернути|return меблі,|furniture якщо|if вони|they не|not підійдуть?|work_out = Can I return the furniture if it doesn't work out?
+Алекс: Так,|yes протягом|within чотирнадцяти|fourteen днів,|days якщо|if товар|the_item не|not був|was у|in використанні|use і|and є|there_is упаковка.|packaging = Yes, within fourteen days, if the item hasn't been used and you still have the packaging.
+  > Протягом чотирнадцяти днів = within fourteen days. Підійти = to suit, to fit (here, "to work out").
+  + Хто оплачує зворотну доставку? = Who pays for the return delivery?
+  + Гроші повертають на картку? = Is the money refunded to my card?
+Тарас: А|and меблі|furniture на|to замовлення|order теж|also можна|can повернути?|be_returned = Can made-to-order furniture be returned too?
+@formal Алекс: На|— жаль,|unfortunately ні,|no бо|because їх|it зроблено|was_made саме|specially для|for вас.|you Тому|that's_why ми|we все|everything погоджуємо|agree_on перед|before виробництвом.|production = Unfortunately not, because it's made specially for you. That's why we agree on everything before production.
+  > Зроблено is the impersonal -но form: їх зроблено = they were made. Перед + instrumental = before: перед виробництвом.
+  + А якщо буде брак? = And what if there's a defect?
+  + Можна побачити тканину перед виробництвом? = Can I see the fabric before production?
+Тарас: Є|are_there ще|any_other якісь|some знижки?|discounts = Are there any other discounts?
+@formal Алекс: Якщо|if ви|you купите|buy диван|the_sofa і|and крісло|armchair разом,|together отримаєте|you'll_get ще|another п'ять|five відсотків.|percent = If you buy the sofa and the armchair together, you'll get another five percent off.
+  > Якщо + future: якщо купите, отримаєте. Ще п'ять відсотків = another five percent.
+  + А для постійних клієнтів є знижка? = Is there a discount for regular customers?
+  + Знижки сумуються? = Do the discounts add up?
+@formal Тарас: Ви|you можете|can притримати|hold цей|this диван|sofa до|until вихідних?|the_weekend = Can you hold this sofa until the weekend?
+@formal Алекс: Я|I можу|can забронювати|reserve його|it для|for вас|you на|for три|three дні|days без|without передоплати.|a_deposit = I can reserve it for you for three days without a deposit.
+  > Притримати = to hold, to keep aside. Забронювати на три дні = to reserve for three days (на + accusative for a period).
+  + Що для цього потрібно? = What do you need for that?
+  + Можна продовжити бронь? = Can the reservation be extended?
+@formal Тарас: Який|which матрац|mattress ви|you порадите|recommend для|for спини?|the_back = Which mattress do you recommend for a bad back?
+@formal Алекс: Я|I б|would порадив{порадила}|recommend ортопедичний|an_orthopedic матрац|mattress середньої|medium жорсткості.|firmness Але|but краще|better полежіть|lie на|on кількох|several і|and порівняйте.|compare = I'd recommend a medium-firm orthopedic mattress. But it's best to lie on a few and compare.
+  > Я б порадив (a woman: порадила) = I'd recommend. Полежіть and порівняйте are polite imperatives.
+  + Матрац має чохол, який можна зняти? = Does the mattress have a removable cover?
+  + Скільки служить такий матрац? = How long does a mattress like that last?
+Тарас: Чим|in_what відрізняються|differ ці|these два|two ліжка?|beds = What's the difference between these two beds?
+Алекс: У|by цього|this_one є|there_is підйомний|a_lift-up механізм|mechanism і|and ящик|a_box для|for білизни,|bedding а|and те|that_one просто|just дешевше.|cheaper = This one has a lift-up mechanism and a storage box for bedding, and that one is simply cheaper.
+  > Відрізнятися = to differ: чим вони відрізняються? (literally "by what do they differ?"). After два, ліжко becomes ліжка.
+  + Механізм надійний? = Is the mechanism reliable?
+  + А матрац іде в комплекті? = Does the mattress come with it?
+Тарас: Ця|this шафа|wardrobe збирається|is_assembled на|on місці?|site = Is this wardrobe assembled on site?
+@formal Алекс: Так,|yes наші|our збирачі|assemblers привезуть|will_bring її|it частинами|in_parts і|and зберуть|will_put_together у|at вас|your удома|home за|in дві-три|two_or_three години.|hours = Yes, our assemblers bring it in parts and put it together at your place in two or three hours.
+  > За + accusative = within (how long it takes): за дві-три години. Збиратися = to be assembled (a -ся verb with a passive meaning).
+  + Після складання вони забирають сміття? = Do they take the trash away after assembly?
+  + Шафу кріплять до стіни? = Is the wardrobe fixed to the wall?
+Тарас: Чи|(question) є|is_there ця|this шафа|wardrobe з|with дзеркалом?|a_mirror = Is this wardrobe available with a mirror?
+Алекс: Так,|yes є|there's варіант|a_version із|with дзеркальними|mirrored дверцятами.|doors Він|it коштує|costs на|— дві|two тисячі|thousand дорожче.|more = Yes, there's a version with mirrored doors. It costs two thousand more.
+  > Дверцята (small furniture doors) is always plural. На дві тисячі дорожче = two thousand more expensive.
+  + Можна дзеркало тільки на одні дверцята? = Can the mirror go on just one door?
+  + Є шафа з розсувними дверима? = Is there a wardrobe with sliding doors?
+Тарас: Я|I можу|can прийти|come ще|again раз|once з|with дружиною?|my_wife = Can I come back again with my wife?
+@formal Алекс: Звичайно!|of_course Ми|we працюємо|are_open щодня|every_day з|from десятої|ten до|until восьмої.|eight Запитайте|ask_for мене,|me коли|when прийдете.|you_come = Of course! We're open every day from ten to eight. Ask for me when you come.
+  > З … до … + the genitive of ordinals: з десятої до восьмої. Запитайте мене = ask for me. Прийдете is the perfective future.
+  + У вихідні у вас багато людей? = Is it busy at the weekend?
+  + Ви працюєте в неділю? = Do you work on Sunday?
+@formal Тарас: Як|how вас|you звати,|call щоб|so_that я|I міг|could запитати|ask_for саме|specifically вас?|you = What's your name, so I can ask for you?
+@formal Алекс: Мене|me звати|they_call Алекс.|Alex Ось|here's моя|my візитка|card — телефонуйте,|call якщо|if будуть|you_have запитання.|questions = My name is Alex. Here's my card — call if you have any questions.
+  > Щоб + past form = so that: щоб я міг. Візитка = business card. Телефонуйте is the polite imperative of телефонувати.
+  + Можна написати вам у вайбер? = Can I message you on Viber?
+  + До котрої ви сьогодні працюєте? = Until what time are you working today?
+
+## grammar: Polite store Ukrainian
+Staff and customers use **ви**. Offers often use the dative + an infinitive: **Вам щось підказати?** (Can I help you?), **Вам показати?** (Shall I show you?). Polite requests use the ви imperative: **покажіть**, **напишіть**, **запитайте**, **телефонуйте**.
+**Вас цікавить…?** = "Are you interested in…?" — the thing is the subject, and the person is in the accusative.
+ex: Вам допомогти? = Can I help you?
+ex: Покажіть, будь ласка, цю шафу. = Please show me this wardrobe.
+
+## grammar: Describing furniture
+What it's made of: **з / із** + genitive — з дерева, із масиву сосни, зі скла. Qualities often use the genitive of description: **середньої жорсткості**, **високої щільності**, **великого розміру**.
+Colour options use у + locative: у сірому, у синьому (кольорі is understood).
+ex: Стіл зроблений з дуба. = The table is made of oak.
+ex: Мені потрібен матрац середньої жорсткості. = I need a medium-firm mattress.
+
+## grammar: Prices, time and differences
+**На** + accusative shows a difference: на два тижні більше, на дві тисячі дорожче. **Понад** + accusative = "over": понад п'ятнадцять тисяч. **Протягом** + genitive = "within, over": протягом чотирнадцяти днів. **За** + accusative = how long something takes: за дві години.
+ex: Ця шафа на тисячу дешевша. = This wardrobe is a thousand cheaper.
+ex: Ми зберемо ліжко за годину. = We'll assemble the bed in an hour.
+
+## drills
+? Мені потрібен диван ___ три місця. | на | для, з, в | I need a three-seater sofa.
+  > для: Для means "for (someone or something)". A sofa's size in seats uses на: диван на три місця.
+  > з: З means "with" or "from". Seats are counted with на: диван на три місця.
+  > в: В doesn't fit here. A sofa's size in seats uses на: диван на три місця.
+? Каркас зроблений із масиву ___. (сосна) | сосни | сосна, сосну, сосною | The frame is made of solid pine.
+  > сосна: Із ("made of") takes the genitive: із масиву сосни.
+  > сосну: Сосну is the accusative. After масиву: сосни.
+  > сосною: Сосною is the instrumental. After масиву: сосни.
+? Можна оплатити ___? (by card) | карткою | картка, картку, картці | Can I pay by card?
+  > картка: Paying with something uses the instrumental: оплатити карткою.
+  > картку: Картку is the accusative (дати картку). Paying with it: карткою.
+  > картці: Картці is the dative or locative. Paying with it: карткою.
+? Зараз діє знижка десять ___. | відсотків | відсоток, відсотки, відсотка | There's a ten percent discount right now.
+  > відсоток: Відсоток follows 1 (один відсоток). After десять: відсотків.
+  > відсотки: Відсотки follows 2–4 (два відсотки). After десять: відсотків.
+  > відсотка: Відсотка is the genitive singular (used with fractions). After десять: відсотків.
+? Вас ___ розстрочка? | цікавить | цікавлять, цікавите, цікаво | Are you interested in an installment plan?
+  > цікавлять: Цікавлять is plural. Розстрочка is one thing: цікавить.
+  > цікавите: Цікавите means "you interest (someone)". The installment plan is what interests you: вас цікавить.
+  > цікаво: Цікаво needs the dative (вам цікаво). With вас, use the verb: вас цікавить.
+? Шафа з дзеркалом коштує на дві тисячі ___. | дорожче | дорогий, дорожчий, найдорожче | The wardrobe with a mirror costs two thousand more.
+  > дорогий: Дорогий is the plain adjective "expensive". With на дві тисячі, use the comparative: дорожче.
+  > дорожчий: Дорожчий is an adjective. After коштує, use the adverb: дорожче.
+  > найдорожче: Найдорожче means "the most expensive". A difference of two thousand needs the comparative: дорожче.
+
+## vocab
+мЕблі | furniture | noun, plural
+дивАн | sofa | noun, m.
+розкладнИй | fold-out | adjective | розкладний диван = sofa bed
+крІсло | armchair | noun, n.
+журнАльний стОлик | coffee table | phrase
+шАфа | wardrobe, cabinet | noun, f.
+лІжко | bed | noun, n.
+матрАц | mattress | noun, m.
+вітАльня | living room | noun, f.
+тканИна | fabric | noun, f.
+каркАс | frame | noun, m.
+наповнЮвач | filling | noun, m.
+жОрсткість | firmness | noun, f. | середньої жорсткості = medium-firm
+знИжка | discount | noun, f.
+розстрОчка | installment plan | noun, f.
+передоплАта | deposit, prepayment | noun, f.
+достАвка | delivery | noun, f.
+складАння | assembly | noun, n.
+гарАнтія | warranty | noun, f.
+на склАді | in stock | phrase
+на замОвлення | made to order | phrase
+вИміряти | to measure | verb
+вантажнИк | mover | noun, m.
+двЕрцята | (furniture) doors | noun, plural
+пасувАти | to go with, to match | verb | пасувати до + genitive
+візИтка | business card | noun, f.

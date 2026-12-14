@@ -9,9 +9,9 @@ Live site: https://xdf5njwbbm-ux.github.io/chessmate/
 - **Chess.** Full rules (chess.js), clocks, draw offers, resignations, rematches, friend challenges, invite links, Elo matchmaking and leaderboards. There's a separate rating for each time-control pool (bullet, blitz, rapid, daily).
 - **Stockfish bot.** Stockfish 18 runs in the browser. You can pick its strength from 100 to 3000. Bot games are practice and never change your rating. Undo and analysis are available.
 - **Ukrainian on every move.** A learning panel next to the board, with three intensities (Quick, Standard, Deep). Each card has audio at 1×, 0.75× and 0.5×, a transliteration, an English translation, the vocabulary, a grammar note and a mini exercise.
-- **Course.** 72 lessons across 27 everyday topics plus chess talk, A1–B2. Every sentence has a word-by-word gloss, stress marks, masculine and feminine forms, and the ти/ви register. There's a placement test, level tests, SM‑2 spaced review, vocabulary, a listening drill and daily objectives.
+- **Course.** 73 lessons across 27 everyday topics plus chess talk, A1–B2. Every sentence has a word-by-word gloss, stress marks, masculine and feminine forms, and the ти/ви register. There's a placement test, level tests, SM‑2 spaced review, vocabulary, a listening drill and daily objectives.
 - **Speaking.** Neural Ukrainian voices (uk-UA Polina and Ostap) and pronunciation scoring through Azure Speech when it's configured. Otherwise the device's own voices and speech recognition are used, and they're labelled honestly: no invented scores.
-- **Conversation partner.** An AI tutor (Claude) that holds conversations in 32 scenarios and corrects you gently. Without an API key it falls back to scripted, guided conversations.
+- **Conversation partner.** An AI tutor (Claude) that holds conversations in 33 scenarios and corrects you gently. Without an API key it falls back to scripted, guided conversations.
 - **Two progressions, never mixed.** Your Ukrainian level and your chess rating are stored and shown separately.
 
 ## Stack

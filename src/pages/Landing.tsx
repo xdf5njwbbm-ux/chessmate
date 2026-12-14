@@ -12,7 +12,7 @@ const SAME_MOVE = {
 
 const FEATURES = [
   { Icon: Swords, title: "Ukrainian on every move", body: "Each move you play becomes a short phrase, its vocabulary and grammar — at your level, in a panel beside the board." },
-  { Icon: BookOpen, title: "A full A1–B2 course", body: "72 lessons across 27 everyday topics plus chess talk, with word-by-word breakdowns, grammar and level tests." },
+  { Icon: BookOpen, title: "A full A1–B2 course", body: "73 lessons across 27 everyday topics plus chess talk, with word-by-word breakdowns, grammar and level tests." },
   { Icon: Mic, title: "Listen and speak", body: "Hear every sentence at full or slow speed, record yourself, and see which words came through clearly." },
   { Icon: Trophy, title: "A real Elo ladder", body: "Placement games, provisional ratings, separate pools for each time control and leaderboards. Server-checked moves." },
   { Icon: AudioLines, title: "Conversation practice", body: "Order coffee, meet a friend, review a game with a coach — guided scenarios from A1 to B2." },
@@ -60,7 +60,7 @@ export default function Landing() {
             <div className="mt-6 grid grid-cols-3 gap-3 border-t border-white/[0.06] pt-5 text-center">
               <div><div className="text-2xl font-semibold">A1–B2</div><div className="text-xs text-mist">Ukrainian levels</div></div>
               <div><div className="text-2xl font-semibold">100–2500+</div><div className="text-xs text-mist">Elo brackets</div></div>
-              <div><div className="text-2xl font-semibold">775</div><div className="text-xs text-mist">glossed sentences</div></div>
+              <div><div className="text-2xl font-semibold">875</div><div className="text-xs text-mist">glossed sentences</div></div>
             </div>
           </div>
         </section>

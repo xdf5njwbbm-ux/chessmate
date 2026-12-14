@@ -33,7 +33,7 @@ export default function Talk() {
   const { uid, profile } = useSession();
   const navigate = useNavigate();
   const [bank, setBank] = useState<Bank | null>(null);
-  const [level, setLevel] = useState<"all" | "A1" | "A2">(() => (profile?.ru_level === "A1" ? "A1" : "all"));
+  const [level, setLevel] = useState<"all" | "A1" | "A2" | "B1">(() => (profile?.ru_level === "A1" ? "A1" : "all"));
   const [topic, setTopic] = useState<string | null>(null);
   const [q, setQ] = useState("");
   const [mode, setMode] = useState<null | { kind: "one" | "talk" | "review"; deck: Exchange[] }>(null);
@@ -94,7 +94,7 @@ export default function Talk() {
       </div>
 
       <div className="mt-6 flex flex-wrap items-center gap-2">
-        <Segmented value={level} onChange={(v) => { setLevel(v); setTopic(null); }} options={[{ v: "all", l: "All" }, { v: "A1", l: "A1" }, { v: "A2", l: "A2" }]} />
+        <Segmented value={level} onChange={(v) => { setLevel(v); setTopic(null); }} options={[{ v: "all", l: "All" }, { v: "A1", l: "A1" }, { v: "A2", l: "A2" }, { v: "B1", l: "B1" }]} />
         <div className="relative min-w-[200px] flex-1">
           <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-mist" />
           <input className="field !py-2.5 pl-9" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search a topic or word — робота, money…" />
@@ -294,8 +294,9 @@ function RandomConversation({ pool, byId, onMark, onExit }: { pool: Exchange[]; 
   };
 
   useEffect(() => {
-    // start at the beginning of a random conversation
-    const starts = pool.filter((x) => x.id.endsWith(":1"));
+    // start at the beginning of a random conversation (a lesson can hold more than one)
+    const continued = new Set(pool.map((x) => x.next));
+    const starts = pool.filter((x) => !continued.has(x.id));
     const first = (starts.length ? starts : pool)[Math.floor(Math.random() * (starts.length || pool.length))];
     if (first) ask(first);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
