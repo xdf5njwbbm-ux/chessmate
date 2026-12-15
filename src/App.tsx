@@ -28,6 +28,7 @@ const Talk = lazy(() => import("./pages/Talk"));
 const KakDela = lazy(() => import("./pages/KakDela"));
 const Roleplay = lazy(() => import("./pages/Roleplay"));
 const Vocabulary = lazy(() => import("./pages/Vocabulary"));
+const Verbs = lazy(() => import("./pages/Verbs"));
 const Stats = lazy(() => import("./pages/Stats"));
 const Leaderboards = lazy(() => import("./pages/Leaderboards"));
 const Profile = lazy(() => import("./pages/Profile"));
@@ -110,6 +111,8 @@ export default function App() {
                 <Route path="/learn/how-are-you" element={lazyPage(<KakDela />)} />
                 <Route path="/practice/conversation/:id" element={lazyPage(<Conversation />)} />
                 <Route path="/vocabulary" element={lazyPage(<Vocabulary />)} />
+                <Route path="/vocabulary/verbs" element={lazyPage(<Verbs />)} />
+                <Route path="/vocabulary/verbs/play" element={lazyPage(<Verbs />)} />
                 <Route path="/stats" element={lazyPage(<Stats />)} />
                 <Route path="/leaderboards" element={lazyPage(<Leaderboards />)} />
                 <Route path="/profile" element={lazyPage(<Profile />)} />

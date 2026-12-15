@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Library, Repeat2, Search, Trash2 } from "lucide-react";
+import { ChevronRight, Languages, Library, Repeat2, Search, Trash2 } from "lucide-react";
 import { api } from "../lib/api";
 import { ago } from "../lib/format";
 import type { SavedPhrase, VocabWord } from "../lib/types";
@@ -57,6 +57,17 @@ export default function Vocabulary() {
         <Stat label="Mastered" value={counts.mastered} tone="gold" sub="interval of 3+ weeks" />
         <Stat label="Saved phrases" value={data.phrases.length} sub={ent.saved_phrases != null ? `limit ${ent.saved_phrases}` : undefined} />
       </div>
+
+      <button onClick={() => navigate("/vocabulary/verbs")} className="card card-hover relative mt-4 flex w-full items-center gap-4 overflow-hidden border-gold/25 p-4 text-left" data-verbs-link>
+        <span className="pointer-events-none absolute inset-0 bg-gradient-to-r from-sky/[0.06] to-gold/[0.08]" />
+        <span className="relative grid size-11 shrink-0 place-items-center rounded-xl bg-gold/15"><Languages className="size-5 text-gold" /></span>
+        <span className="relative min-w-0 flex-1">
+          <span className="block text-[11px] font-semibold uppercase tracking-wider text-gold">Verbs · Дієслова</span>
+          <span className="block font-semibold">100 Essential Ukrainian Infinitive Verbs (A2–B1)</span>
+          <span className="block text-sm text-mist">Audio, examples and aspect · flashcards, quizzes, matching, sentence building, final assessment</span>
+        </span>
+        <ChevronRight className="relative size-5 shrink-0 text-mist" />
+      </button>
 
       <div className="mt-6 flex flex-wrap items-center gap-3">
         <Segmented value={tab} onChange={setTab} options={[{ v: "words", l: `Words (${data.words.length})` }, { v: "phrases", l: `Phrases (${data.phrases.length})` }]} />
