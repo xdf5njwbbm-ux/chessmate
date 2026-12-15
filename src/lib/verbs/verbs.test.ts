@@ -207,6 +207,13 @@ s = { ...s, cards: { 4: "hard", 9: "hard" } };
 assert.deepEqual(scopeIds("hard", s), [4, 9]);
 assert.deepEqual(scopeIds("g3", s), GROUPS[2].ids);
 assert.equal(scopeIds("all", s).length, 100);
+// aspect groups: every imperfective together, every perfective together; організувати (both) is in each
+const impfIds = scopeIds("impf", s), pfIds = scopeIds("pf", s);
+assert.ok(impfIds.every((n) => verb(n).aspect !== "pf") && pfIds.every((n) => verb(n).aspect !== "impf"), "groups by aspect");
+assert.deepEqual([...new Set([...impfIds, ...pfIds])].sort((a, b) => a - b), VERBS.map((v) => v.n), "together they cover all 100");
+assert.deepEqual(impfIds.filter((n) => pfIds.includes(n)), [87], "only організувати is in both");
+assert.equal(impfIds.length, 73);
+assert.equal(pfIds.length, 28);
 assert.equal(groupSummary(s, GROUPS[0].ids).mastered, 1);
 s = addResult(s, { kind: "mc", scope: "g1", right: 8, total: 10, at: 6 });
 assert.equal(s.results[0].right, 8);

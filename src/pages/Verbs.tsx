@@ -4,7 +4,7 @@ import { Award, BookOpenText, Blend, ChevronRight, Hammer, Layers, ListChecks, P
 import { VERBS, verb, type Aspect } from "../lib/verbs/data";
 import { ASPECT_PAIRS } from "../lib/verbs/aspect";
 import {
-  GROUPS, KIND_LABEL, MASTERY_LABEL, PASS_MARK, addResult, buildAspect, buildExam, buildFill, buildMC, buildMatchRounds, groupSummary, mastery, pairsFor,
+  ASPECT_GROUPS, GROUPS, KIND_LABEL, MASTERY_LABEL, PASS_MARK, addResult, buildAspect, buildExam, buildFill, buildMC, buildMatchRounds, groupSummary, mastery, pairsFor,
   scopeIds, scopeLabel, shuffle, ukLabel, type Kind, type Mastery, type Run, type ScopeKey,
 } from "../lib/verbs/logic";
 import { ago } from "../lib/format";
@@ -232,6 +232,8 @@ function Hub({ store, start, open, go, onContinue }: { store: VerbStore; start: 
         <Chip on={scope === "all"} onClick={() => setScope("all")}>All 100</Chip>
         <Chip on={scope === "A2"} onClick={() => setScope("A2")}>A2</Chip>
         <Chip on={scope === "B1"} onClick={() => setScope("B1")}>B1</Chip>
+        <Chip on={scope === "impf"} onClick={() => setScope("impf")}>Imperfective · {ASPECT_GROUPS[0].ids.length}</Chip>
+        <Chip on={scope === "pf"} onClick={() => setScope("pf")}>Perfective · {ASPECT_GROUPS[1].ids.length}</Chip>
         {GROUPS.map((g) => <Chip key={g.g} on={scope === `g${g.g}`} onClick={() => setScope(`g${g.g}`)}>{g.from}–{g.to}</Chip>)}
         <Chip on={scope === "hard"} disabled={!hard} onClick={() => setScope("hard")}>Difficult · {hard}</Chip>
         <Chip on={scope === "review"} disabled={!review} onClick={() => setScope("review")}>Review · {review}</Chip>
@@ -300,7 +302,74 @@ function Medal({ size = 44 }: { size?: number }) {
   );
 }
 
+function VerbPill({ n, store, open }: { n: number; store: VerbStore; open: (n: number) => void }) {
+  const v = verb(n);
+  const m = mastery(store.save.stats[n], store.save.cards[n]);
+  return (
+    <button onClick={() => open(n)} className="ru inline-flex items-center gap-1.5 rounded-lg bg-white/[0.04] px-2 py-1 text-[15px] hover:bg-white/[0.08]" title={`${v.en} · ${MASTERY_LABEL[m]}`} data-pill={n}>
+      <span className={`size-1.5 rounded-full ${MASTERY_DOT[m]}`} />{v.inf}
+      {v.hint && <span className="text-xs text-mist">({v.hint})</span>}
+      {v.aspect === "bi" && <span className="text-[11px] text-mist">· both</span>}
+    </button>
+  );
+}
+
 function Groups({ store, open, pickScope }: { store: VerbStore; open: (n: number) => void; pickScope: (s: ScopeKey) => void }) {
+  const { save, update } = store;
+  const by = save.groupView ?? "aspect";
+  return (
+    <div>
+      <div className="mb-3 flex items-center gap-2 text-sm">
+        <span className="text-mist">Group by</span>
+        <Chip on={by === "aspect"} onClick={() => update((x) => ({ ...x, groupView: "aspect" }))}>Aspect</Chip>
+        <Chip on={by === "number"} onClick={() => update((x) => ({ ...x, groupView: "number" }))}>Groups of 10</Chip>
+      </div>
+      {by === "aspect" ? <AspectGroups store={store} open={open} pickScope={pickScope} /> : <NumberGroups store={store} open={open} pickScope={pickScope} />}
+    </div>
+  );
+}
+
+/** Every imperfective in one group, every perfective in another, split by level. */
+function AspectGroups({ store, open, pickScope }: { store: VerbStore; open: (n: number) => void; pickScope: (s: ScopeKey) => void }) {
+  const { save } = store;
+  return (
+    <div className="grid gap-3 md:grid-cols-2">
+      {ASPECT_GROUPS.map((g) => {
+        const s = groupSummary(save, g.ids);
+        const impf = g.key === "impf";
+        return (
+          <div key={g.key} className={`card p-4 ${impf ? "border-sky/25" : "border-gold/25"}`} data-aspect-group={g.key}>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className={`font-display text-lg font-semibold ${impf ? "text-sky" : "text-gold-bright"}`}>{g.title}</span>
+              <span className="ru text-sm text-mist">{g.ru}</span>
+              <span className="ml-auto text-xs tabular-nums text-mist">{g.ids.length} verbs</span>
+            </div>
+            <p className="mt-1.5 text-sm text-fog">
+              {impf ? "Ongoing, repeated or habitual actions — the process. These have a present tense; their future is буду + infinitive." : "One completed action with a result. No present tense — their conjugated forms are the future."}
+            </p>
+            <div className="mt-2 flex items-center gap-2">
+              <Progress value={s.pct} tone={impf ? "accent" : "gold"} />
+              <span className="shrink-0 text-xs tabular-nums text-mist">{s.mastered}/{g.ids.length} mastered</span>
+            </div>
+            {(["A2", "B1"] as const).map((lvl) => {
+              const ids = g.ids.filter((n) => verb(n).level === lvl);
+              return (
+                <div key={lvl} className="mt-3">
+                  <div className="mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-mist">{lvl} · {ids.length}</div>
+                  <div className="flex flex-wrap gap-1.5">{ids.map((n) => <VerbPill key={n} n={n} store={store} open={open} />)}</div>
+                </div>
+              );
+            })}
+            <Button size="sm" variant="secondary" className="mt-4" onClick={() => pickScope(g.key)}>Practise all {g.ids.length} {impf ? "imperfectives" : "perfectives"}</Button>
+          </div>
+        );
+      })}
+      <p className="text-xs text-faint md:col-span-2">організувати works as both aspects, so it's in both groups.</p>
+    </div>
+  );
+}
+
+function NumberGroups({ store, open, pickScope }: { store: VerbStore; open: (n: number) => void; pickScope: (s: ScopeKey) => void }) {
   const { save } = store;
   return (
     <div className="grid gap-3 md:grid-cols-2">
@@ -320,15 +389,7 @@ function Groups({ store, open, pickScope }: { store: VerbStore; open: (n: number
               <span className="shrink-0 text-xs tabular-nums text-mist">{s.mastered}/10 mastered</span>
             </div>
             <div className="mt-3 flex flex-wrap gap-1.5">
-              {g.ids.map((n) => {
-                const v = verb(n);
-                const m = mastery(save.stats[n], save.cards[n]);
-                return (
-                  <button key={n} onClick={() => open(n)} className="ru inline-flex items-center gap-1.5 rounded-lg bg-white/[0.04] px-2 py-1 text-[15px] hover:bg-white/[0.08]" title={`${v.en} · ${MASTERY_LABEL[m]}`}>
-                    <span className={`size-1.5 rounded-full ${MASTERY_DOT[m]}`} />{v.inf}
-                  </button>
-                );
-              })}
+              {g.ids.map((n) => <VerbPill key={n} n={n} store={store} open={open} />)}
             </div>
             <Button size="sm" variant="secondary" className="mt-3" onClick={() => pickScope(`g${g.g}`)}>Practise group {g.g}</Button>
           </div>

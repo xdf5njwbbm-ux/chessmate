@@ -34,12 +34,20 @@ export const GROUPS: Group[] = Array.from({ length: 10 }, (_, k) => ({
 }));
 export const groupOf = (n: number) => Math.ceil(n / 10);
 
-export type ScopeKey = "all" | "A2" | "B1" | "hard" | "review" | `g${number}`;
+export type ScopeKey = "all" | "A2" | "B1" | "impf" | "pf" | "hard" | "review" | `g${number}`;
+
+/** All the imperfectives together and all the perfectives together. A biaspectual verb (організувати) is in both. */
+export const ASPECT_GROUPS: { key: "impf" | "pf"; title: string; ru: string; ids: number[] }[] = [
+  { key: "impf", title: "Imperfective", ru: "Недоконаний вид", ids: VERBS.filter((v) => v.aspect !== "pf").map((v) => v.n) },
+  { key: "pf", title: "Perfective", ru: "Доконаний вид", ids: VERBS.filter((v) => v.aspect !== "impf").map((v) => v.n) },
+];
 
 export function scopeLabel(s: ScopeKey): string {
   if (s === "all") return "All 100";
   if (s === "A2") return "A2 · 1–50";
   if (s === "B1") return "B1 · 51–100";
+  if (s === "impf") return "All imperfectives";
+  if (s === "pf") return "All perfectives";
   if (s === "hard") return "Marked difficult";
   if (s === "review") return "Review list";
   const g = GROUPS[Number(s.slice(1)) - 1];
@@ -50,6 +58,8 @@ export function scopeIds(s: ScopeKey, save: Pick<VerbSave, "cards" | "review">):
   if (s === "all") return VERBS.map((v) => v.n);
   if (s === "A2") return VERBS.filter((v) => v.level === "A2").map((v) => v.n);
   if (s === "B1") return VERBS.filter((v) => v.level === "B1").map((v) => v.n);
+  if (s === "impf") return ASPECT_GROUPS[0].ids;
+  if (s === "pf") return ASPECT_GROUPS[1].ids;
   if (s === "hard") return Object.entries(save.cards).filter(([, m]) => m === "hard").map(([n]) => Number(n)).sort((a, b) => a - b);
   if (s === "review") return Object.keys(save.review).map(Number).sort((a, b) => a - b);
   const g = GROUPS[Number(s.slice(1)) - 1];
@@ -253,6 +263,8 @@ export type VerbSave = {
   best: number | null;
   /** grammar section read */
   grammarRead?: boolean;
+  /** how the Groups tab is laid out */
+  groupView?: "aspect" | "number";
 };
 
 export const emptySave = (): VerbSave => ({ stats: {}, cards: {}, review: {}, results: [], run: null, scope: "g1", lastGroup: null, badge: null, best: null });
