@@ -14,17 +14,21 @@ import { AudioButtons, SpeakPractice } from "./Audio";
 import { Button, Progress, Segmented } from "./ui";
 
 /** What the panel next to the board shows between moves: a conversation, your current lesson, or quick questions. */
-export type BetweenMoves = "talk" | "lesson" | "mixed";
+export type BetweenMoves = "tutor" | "talk" | "lesson" | "mixed";
+/** The tutor is the default; the old quick-question mode ("mixed") became the tutor. */
 export function useBetweenMoves(): [BetweenMoves, (m: BetweenMoves) => void] {
-  const [mode, setMode] = useState<BetweenMoves>(() => pref<BetweenMoves>("betweenMoves2", "talk"));
-  return [mode, (m) => { setMode(m); setPref("betweenMoves2", m); }];
+  const [mode, setMode] = useState<BetweenMoves>(() => {
+    const m = pref<BetweenMoves>("betweenMoves3", "tutor");
+    return m === "mixed" ? "tutor" : m;
+  });
+  return [mode, (m) => { setMode(m); setPref("betweenMoves3", m); }];
 }
 
 export function BetweenMovesSwitch({ mode, onChange }: { mode: BetweenMoves; onChange: (m: BetweenMoves) => void }) {
   return (
     <div className="mb-3 flex items-center justify-between gap-2">
       <span className="text-[11px] font-semibold uppercase tracking-wider text-mist">Between moves</span>
-      <Segmented size="sm" value={mode} onChange={onChange} options={[{ v: "talk", l: "Talk" }, { v: "lesson", l: "Lesson" }, { v: "mixed", l: "Quiz" }]} />
+      <Segmented size="sm" value={mode} onChange={onChange} options={[{ v: "tutor", l: "Tutor" }, { v: "talk", l: "Talk" }, { v: "lesson", l: "Lesson" }]} />
     </div>
   );
 }
@@ -123,7 +127,7 @@ export function GameLessonCard({ gl, onMixed }: { gl: ReturnType<typeof useGameL
         <div className="text-mist">{status === "none" ? "You've finished every lesson at your level." : "Your lesson couldn't load right now."}</div>
         <div className="mt-2 flex flex-wrap gap-2">
           {status === "error" && <Button size="sm" variant="secondary" onClick={() => gl.load()}><RotateCcw className="size-4" /> Try again</Button>}
-          <Button size="sm" variant="secondary" onClick={onMixed}>Mixed questions instead</Button>
+          <Button size="sm" variant="secondary" onClick={onMixed}>Tutor questions instead</Button>
         </div>
       </div>
     );
@@ -137,7 +141,7 @@ export function GameLessonCard({ gl, onMixed }: { gl: ReturnType<typeof useGameL
         <div className="mt-3 flex flex-wrap gap-2">
           {done.passed && done.nextId && <Button size="sm" onClick={() => gl.load(done.nextId)}>Next lesson <ArrowRight className="size-4" /></Button>}
           {!done.passed && <Button size="sm" onClick={() => gl.load(lesson.id)}><RotateCcw className="size-4" /> Try again</Button>}
-          <Button size="sm" variant="secondary" onClick={onMixed}>Mixed questions</Button>
+          <Button size="sm" variant="secondary" onClick={onMixed}>Tutor questions</Button>
         </div>
       </div>
     );

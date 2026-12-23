@@ -15,15 +15,22 @@ import { Segmented } from "./ui";
 import { MoveQuestionCard, useMoveQuestions } from "./MoveQuestion";
 import { BetweenMovesSwitch, GameLessonCard, TalkTurnCard, useBetweenMoves, useGameLesson, useTalkTurns } from "./GameLesson";
 import { rpGet, rpMove, rpPending, useRp } from "../state/rpStore";
+import { TutorCard, useTutorSetup } from "./TutorCard";
+import { tutorGet, tutorMove, tutorPending, useTutor } from "../state/tutorStore";
 
 const RoleplayChat = lazy(() => import("./RoleplayChat"));
 
 /** Moves that need your full attention: the lesson doesn't pop up over the board after these. */
 const SHARP = new Set(["check", "capture", "en-passant", "promotion", "threat", "mate", "stalemate"]);
 
-/** A conversation, your lesson, or a quick question — whatever "between moves" is set to. */
+/** The tutor, a conversation, or your lesson — whatever "between moves" is set to. */
 function useBetween(oppPly: number | null, opp?: MoveCard, mine?: MoveCard | null) {
   const [mode, setMode] = useBetweenMoves();
+  useTutorSetup(mode === "tutor");
+  // the tutor's next question comes after the opponent's move (an unanswered one just waits)
+  useEffect(() => {
+    if (mode === "tutor" && oppPly != null) tutorMove(oppPly);
+  }, [oppPly, mode]);
   const gl = useGameLesson(mode === "lesson", oppPly);
   const talk = useTalkTurns(mode === "mixed");
   const { questionFor } = useMoveQuestions();
@@ -40,12 +47,14 @@ function useBetween(oppPly: number | null, opp?: MoveCard, mine?: MoveCard | nul
     if (mode === "talk" && oppPly != null && opp) rpMove({ ply: oppPly, key: opp.key, myKey: mine?.key ?? null, bot: opp.speaker === "ai" });
   }, [oppPly, mode]); // eslint-disable-line react-hooks/exhaustive-deps
   const node =
-    mode === "talk" ? (
+    mode === "tutor" ? (
+      <TutorCard />
+    ) : mode === "talk" ? (
       <Suspense fallback={<div className="rounded-2xl border border-white/10 p-3 text-sm text-mist">Starting the conversation…</div>}>
         <RoleplayChat inGame compact />
       </Suspense>
     ) : mode === "lesson" ? (
-      <GameLessonCard gl={gl} onMixed={() => setMode("mixed")} />
+      <GameLessonCard gl={gl} onMixed={() => setMode("tutor")} />
     ) : oppPly == null ? null : (() => {
       // every third reply is an everyday conversation question; the rest are quick questions
       const x = Math.floor(oppPly / 2) % 3 === 1 ? talk.turnFor(oppPly) : null;
@@ -70,6 +79,7 @@ export function LearningPanel({ cards, focus, onIntensity }: { cards: { ply: num
   const ent = useEntitlements();
   const [open, setOpen] = useState(true);
   const [history, setHistory] = useState(false);
+  const [moves, setMoves] = useState(false);
   const intensity: Intensity = profile?.learning_intensity === "deep" && !ent.deep_learning ? "standard" : profile?.learning_intensity ?? "standard";
   const latest = cards.at(-1);
   const lastOppIdx = cards.map((c) => c.card.speaker !== "me").lastIndexOf(true);
@@ -86,7 +96,7 @@ export function LearningPanel({ cards, focus, onIntensity }: { cards: { ply: num
     <section className="card overflow-hidden" aria-label="Ukrainian for this move">
       <div className="flex items-center gap-2 border-b border-white/[0.06] px-4 py-2.5">
         <GraduationCap className="size-[18px] text-accent" />
-        <div className="flex-1 text-sm font-semibold">Ukrainian for every move</div>
+        <div className="flex-1 text-sm font-semibold">{between.mode === "tutor" ? "Your Ukrainian tutor" : "Ukrainian for every move"}</div>
         {open && (
           <Segmented
             size="sm"
@@ -110,8 +120,13 @@ export function LearningPanel({ cards, focus, onIntensity }: { cards: { ply: num
         <div className="max-h-[60vh] overflow-y-auto px-4 py-4 lg:max-h-[calc(100dvh-260px)]">
           <BetweenMovesSwitch mode={between.mode} onChange={between.setMode} />
           {between.node && <div className="mb-4">{between.node}</div>}
-          {!latest ? (
-            <div className="text-sm text-mist">Make a move. Each move gives you a short Ukrainian phrase about what just happened on the board, pitched at your level ({profile?.ru_level}).</div>
+          {between.mode === "tutor" && latest && (
+            <button className="mb-2 flex items-center gap-1 text-xs font-semibold text-mist hover:text-fog" onClick={() => setMoves(!moves)} data-moves-toggle>
+              {moves ? <ChevronUp className="size-3.5" /> : <ChevronDown className="size-3.5" />} These moves in Ukrainian
+            </button>
+          )}
+          {between.mode === "tutor" && !moves ? null : !latest ? (
+            between.mode === "tutor" ? null : <div className="text-sm text-mist">Make a move. Each move gives you a short Ukrainian phrase about what just happened on the board, pitched at your level ({profile?.ru_level}).</div>
           ) : (
           <>
           <CardView key={latest.ply} ply={latest.ply} card={latest.card} intensity={intensity} focus={focus} />
@@ -165,6 +180,8 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
   const between = useBetween(oppPly, oppPly != null ? latest!.card : undefined, prev && prev.card.speaker === "me" ? prev.card : null);
   const rp = useRp();
   const talkLine = between.mode === "talk" ? rpPending(rp.s) : null;
+  const tq = tutorPending(useTutor());
+  const tutorLine = between.mode === "tutor" ? tq : null;
   // sharp moment on the board (check, a capture, a threat…): the lesson waits instead of popping up
   const sharp = !!latest && latest.card.speaker !== "me" && SHARP.has(latest.card.key);
 
@@ -177,8 +194,9 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
     setOpen(false);
     setMore(false);
     if (!latest || latest.card.speaker === "me" || !auto || paused || sharp) return;
-    // in a conversation, only pop up when they've asked you something
-    const t = setTimeout(() => (between.mode !== "talk" || rpPending(rpGet().s) ? setOpen(true) : null), 750);
+    // in a conversation, only pop up when they've asked you something; with the tutor, when a question is waiting
+    const waiting = () => (between.mode === "talk" ? !!rpPending(rpGet().s) : between.mode === "tutor" ? !!tutorPending(tutorGet()) : true);
+    const t = setTimeout(() => (waiting() ? setOpen(true) : null), 750);
     return () => clearTimeout(t);
   }, [latest?.ply, latest?.card.key, paused]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -234,7 +252,7 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
             <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-3">
               <BetweenMovesSwitch mode={between.mode} onChange={between.setMode} />
               {lesson}
-              {lesson && between.mode === "talk" ? (
+              {lesson && (between.mode === "talk" || between.mode === "tutor") ? (
                 <div className="mt-4 border-t border-white/[0.06] pt-2">
                   <button className="flex items-center gap-1 text-xs font-semibold text-mist hover:text-fog" onClick={() => setMore(!more)}>
                     {more ? <ChevronUp className="size-3.5" /> : <ChevronDown className="size-3.5" />} These moves in Ukrainian
@@ -277,13 +295,15 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
               <GraduationCap className="size-4 shrink-0 text-accent" />
               {talkLine ? (
                 <span className="ru min-w-0 flex-1 truncate text-base text-accent-soft">{talkLine.ru}</span>
+              ) : tutorLine && !(sharp && auto) ? (
+                <span className={`min-w-0 flex-1 truncate text-accent-soft ${tutorLine.askLang === "uk" ? "ru text-base" : "text-sm"}`}>{tutorLine.ask.replace("___", "…")}</span>
               ) : sharp && auto ? (
                 <span className="min-w-0 flex-1 truncate text-sm text-mist">Sharp position — your lesson waits. Tap when ready.</span>
               ) : (
                 <span className="ru min-w-0 flex-1 truncate text-base">{latest.card.phrase.ru}</span>
               )}
             </button>
-            <AudioButtons text={talkLine?.ru ?? latest.card.phrase.ru} compact />
+            {!(tutorLine && tutorLine.askLang === "en") && <AudioButtons text={talkLine?.ru ?? (tutorLine && !tutorLine.ask.includes("___") ? plain(tutorLine.ask) : latest.card.phrase.ru)} compact />}
             <button className="grid size-9 shrink-0 place-items-center rounded-lg text-mist hover:bg-white/5" onClick={() => setOpen(true)} aria-label="Show the Ukrainian for this move">
               <ChevronUp className="size-5" />
             </button>

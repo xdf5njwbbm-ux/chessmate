@@ -148,7 +148,7 @@ function sayLabel(q: MoveQuestion): string {
 }
 
 /** Scrolls `el` into view inside its own scrolling panel (never the page, so the board stays put). */
-function revealInPanel(el: HTMLElement) {
+export function revealInPanel(el: HTMLElement) {
   for (let p = el.parentElement; p; p = p.parentElement) {
     const oy = getComputedStyle(p).overflowY;
     if ((oy === "auto" || oy === "scroll") && p.scrollHeight > p.clientHeight) {

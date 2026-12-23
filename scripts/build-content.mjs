@@ -423,6 +423,34 @@ fs.writeFileSync(
 );
 console.log("wrote " + path.relative(ROOT, TALK_OUT));
 
+// ---------------------------------------------------------------- tutor bank (bundled with the app)
+// Every lesson's sentences, drills, vocabulary and grammar, for the chess tutor that quizzes
+// you between moves (src/lib/tutor). Compact keys keep the download small.
+const TUTOR_OUT = path.join(ROOT, "src/generated/tutor.json");
+const md = (t) => t.replace(/\*\*/g, "").replace(/\*/g, "");
+fs.writeFileSync(
+  TUTOR_OUT,
+  JSON.stringify({
+    lessons: lessons.map((l) => ({
+      id: l.id, level: l.level, cat: l.category, title: l.title, uk: l.titleRu, sort: l.sort,
+      grammar: l.content.sections.filter((s) => s.type === "grammar").map((s) => ({ t: s.title, p: s.paragraphs.map(md).join(" "), ex: s.examples.map((e) => [e.ru, e.en]) })),
+      lines: l.content.sections.flatMap((s, si) => (s.type === "lines" ? s.lines.map((ln) => {
+        // words line up with ru.split(" ") (and f.split(" ")), so only the glosses are stored
+        const o = { ru: ln.ru, en: ln.en, g: ln.words.map((w) => w.en), s: si, k: s.kind };
+        if (ln.ruF) o.f = ln.ruF;
+        if (ln.note) o.n = ln.note;
+        if (ln.speaker) o.sp = ln.speaker;
+        if (ln.tag) o.tag = ln.tag;
+        if (ln.role) o.r = ln.role;
+        return o;
+      }) : [])),
+      drills: l.content.drills.map((d) => ({ q: d.q, a: d.answer, o: d.options, en: d.en, why: d.why ?? {} })),
+      vocab: l.vocab.map((v) => ({ id: v.id, ru: v.ru, st: v.stressed, en: v.en, pos: v.pos })),
+    })),
+  }),
+);
+console.log("wrote " + path.relative(ROOT, TUTOR_OUT) + ` (${Math.round(fs.statSync(TUTOR_OUT).size / 1024)} KB)`);
+
 // ---------------------------------------------------------------- SQL
 const q = (v) => (v === null || v === undefined ? "null" : `'${String(v).replace(/'/g, "''")}'`);
 const j = (v) => `${q(JSON.stringify(v))}::jsonb`;

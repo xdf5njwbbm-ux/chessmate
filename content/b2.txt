@@ -747,3 +747,440 @@ ex: Обирати тобі. = It's your choice.
 спрАва в тОму, що | the thing is that | phrase
 прИнцип | principle | noun, m.
 урЕшті-решт | ultimately | adverb
+
+# lesson b2-15 | smalltalk | Talking naturally | Говоримо природно
+summary: Twenty natural B2 phrases for everyday conversation: hedging, clarifying, reacting and pushing back.
+intro: At B2 you sound fluent when you can soften, clarify and react: «до чого ти ведеш?», «тут уже нічого не вдієш». These phrases come up in almost every real conversation.
+
+## phrases: Everyday conversations
+Якщо|if чесно,|honestly я|I навіть|even не|not знаю,|know що|what тобі|to_you сказати.|to_say = Honestly, I don't even know what to tell you.
+  > The fixed phrase is «якщо чесно» (honestly).
+Я|I не|not зовсім|quite розумію,|understand до|to чого|what ти|you ведеш.|are_leading = I don't quite understand where you're going with this.
+  > До чого ти ведеш? = What are you getting at? (literally "to what are you leading?")
+Мені|to_me здається,|it_seems ми|we трохи|a_little не|not так|right одне|each одного|other зрозуміли.|understood = I think we slightly misunderstood each other.
+Я|I саме|just збирався{збиралася}|was_about тобі|to_you про|about це|it сказати.|to_tell = I was just about to tell you about that.
+  > Саме збирався = was just about to. A woman says збиралася.
+Не|not хотілося|one_would_like б|— робити|to_make поспішних|hasty висновків.|conclusions = I wouldn't want to jump to conclusions.
+  > Хотілося б (an impersonal "one would like") sounds softer than я б хотів. After не робити: висновків (genitive).
+Це|this зовсім|at_all не|not те,|what що|that я|I мав{мала}|had на|in увазі.|mind = That's not at all what I meant.
+Я|I ще|yet не|not встиг{встигла}|managed до|to цього|this звикнути.|get_used = I haven't gotten used to it yet.
+  > Звикнути до + genitive = to get used to.
+Мені|to_me потрібно|need трохи|a_little часу,|time щоб|to все|everything обдумати.|think_over = I need some time to think everything through.
+Не|not варто|worth сприймати|to_take все|everything так|so близько|close до|to серця.|heart = You shouldn't take everything so personally.
+  > Сприймати близько до серця = to take to heart.
+Зрештою,|after_all кожен|everyone має|has право|the_right на|to власну|own думку.|opinion = After all, everyone has the right to their own opinion.
+  > Право на + accusative = the right to.
+
+## phrases: Natural conversational expressions
+Та|oh годі|enough тобі,|you не|don't перебільшуй.|exaggerate = Oh, come on, don't exaggerate.
+  > Годі = enough! «Та годі тобі» is a friendly "oh, stop it".
+Я|I навіть|even не|not уявляю,|imagine як|how ти|you з|with цим|this упорався.|coped = I can't even imagine how you managed that.
+  > To a woman: як ти з цим упоралася.
+Тут|here уже|already нічого|nothing не|not вдієш.|can_do = There's nothing you can do about it now.
+Я|I б|would на|in твоєму|your місці|place вчинив{вчинила}|act трохи|a_little інакше.|differently = If I were you, I'd handle it a little differently.
+Не|don't хочу|want тебе|you розчаровувати,|to_disappoint але…|but = I don't want to disappoint you, but…
+Мені|to_me це|this здається|seems досить|rather дивним,|strange якщо|if чесно.|honestly = That seems pretty strange to me, honestly.
+  > Здаватися + instrumental: здається дивним.
+Ти|you навіть|even не|not уявляєш,|imagine наскільки|how це|this важливо.|important = You have no idea how important this is.
+Я|I не|not збираюся|am_going виправдовуватися|to_justify_myself за|for кожен|every свій|my вчинок.|action = I'm not going to justify every single thing I do.
+Звідки|how мені|to_me було|was знати,|to_know що|that так|so станеться?|would_happen = How was I supposed to know that would happen?
+Давай|let's не|not будемо|— ускладнювати|complicate те,|what що|that можна|can вирішити|be_solved простіше.|more_simply = Let's not complicate something that can be solved more simply.
+
+## grammar: Softening and clarifying
+**Хотілося б** (an impersonal "one would like") is softer than я б хотів: не хотілося б робити поспішних висновків.
+To check what someone means: **До чого ти ведеш?** · **Це не те, що я мав на увазі.** · **Ми не так одне одного зрозуміли.**
+ex: Не хотілося б тебе турбувати. = I wouldn't want to bother you.
+ex: Я не зовсім розумію, що ти маєш на увазі. = I don't quite understand what you mean.
+
+## grammar: Idioms worth knowing
+**Близько до серця** = to heart. **Тут нічого не вдієш** = nothing can be done. **Годі!** = enough! **Звідки мені було знати?** = how was I supposed to know?
+ex: Не бери це близько до серця. = Don't take it to heart.
+ex: Годі сперечатися! = Enough arguing!
+
+## drills
+? Я ще не встиг до ___ звикнути. | цього | це, цим, цьому | I haven't gotten used to it yet.
+  > це: Звикнути до takes the genitive: до цього.
+  > цим: Цим is the instrumental. Звикнути до needs цього.
+  > цьому: Цьому is the dative or locative. Звикнути до needs цього.
+? Мені це здається досить ___. | дивним | дивний, дивно, дивного | That seems pretty strange to me.
+  > дивний: Здаватися takes the instrumental: здається дивним.
+  > дивно: Дивно is an adverb (мені дивно). With це as the subject of здається: дивним.
+  > дивного: Дивного is the genitive. Здаватися needs the instrumental: дивним.
+? Я б на твоєму місці ___ трохи інакше. (a man) | вчинив | вчиню, вчинила, вчинити | If I were you, I'd act a little differently.
+  > вчиню: Вчиню is the future. After б, use the past form: вчинив.
+  > вчинила: Вчинила is what a woman says. A man says вчинив.
+  > вчинити: Вчинити is the infinitive. After б, use the past form: вчинив.
+? Зрештою, кожен має право на власну ___. | думку | думка, думки, думкою | After all, everyone has the right to their own opinion.
+  > думка: Право на takes the accusative: на власну думку.
+  > думки: Думки is the genitive or plural. Право на needs думку.
+  > думкою: Думкою is the instrumental. Право на needs думку.
+
+## vocab
+вестИ | to lead | verb | До чого ти ведеш? = What are you getting at?
+звИкнути | to get used to | verb | звикнути до + genitive
+сприймАти | to perceive, to take | verb
+сЕрце | heart | noun, n. | близько до серця = to heart
+прАво | right | noun, n. | право на + accusative
+гОді | enough | adverb | Та годі тобі! = Oh, stop it!
+перебІльшувати | to exaggerate | verb
+уявлЯти | to imagine | verb
+вдІяти | to do (about something) | verb | нічого не вдієш = nothing can be done
+вчинИти | to act, to do | verb
+розчарОвувати | to disappoint | verb
+вИправдовуватися | to justify oneself | verb
+вчИнок | action, deed | noun, m.
+усклАднювати | to complicate | verb
+
+# lesson b2-16 | opinions | Opinions, feelings & careful statements | Думки й обережні висловлювання
+summary: Say what you think and feel with nuance — and hedge carefully when you're not sure.
+intro: Measured speech is a B2 skill: «наскільки мені відомо», «я не виключаю», «важко заперечити». You'll also practise the cases these phrases need.
+
+## phrases: Opinions and feelings
+Я|I не|not можу|can сказати,|say що|that повністю|completely з|with тобою|you погоджуюся.|agree = I can't say I completely agree with you.
+З|from одного|one боку,|side ти|you маєш|have рацію,|right але|but з|from іншого…|the_other = On the one hand, you're right, but on the other…
+  > Leaving «з іншого…» hanging invites the other person to finish the thought.
+Я|I схильний{схильна}|inclined думати,|to_think що|that все|everything набагато|much складніше.|more_complicated = I'm inclined to think everything is much more complicated.
+  > Набагато + comparative = much more: набагато складніше.
+Мені|for_me важко|hard пояснити,|to_explain що|what саме|exactly я|I відчуваю.|feel = It's hard for me to explain exactly what I'm feeling.
+Я|I не|don't хочу|want створювати|to_create хибне|a_false враження.|impression = I don't want to create a false impression.
+Це|this змусило|made мене|me подивитися|look на|at ситуацію|the_situation інакше.|differently = It made me look at the situation differently.
+  > Змусити + accusative + infinitive = to make someone do something.
+Я|I давно|long_ago вже|already перестав{перестала}|stopped перейматися|worrying такими|such речами.|things = I stopped worrying about such things long ago.
+  > Перейматися + instrumental = to worry about: перейматися такими речами.
+Мені|to_me не|not байдуже,|indifferent що|what з|with тобою|you відбувається.|is_happening = I care about what's happening to you.
+  > Мені не байдуже (literally "it's not indifferent to me") = I care.
+Я|I не|don't бачу|see сенсу|the_point сперечатися|arguing через|over дрібниці.|little_things = I don't see the point in arguing over little things.
+  > After не бачу, the object goes into the genitive: сенсу.
+Чесно|honestly кажучи,|speaking я|I цього|this зовсім|at_all не|not очікував{очікувала}.|expected = To be honest, I didn't expect this at all.
+
+## phrases: Advanced everyday expressions
+Наскільки|as_far_as мені|to_me відомо,|known ситуація|the_situation ще|yet не|not змінилася.|has_changed = As far as I know, the situation hasn't changed yet.
+Я|I не|don't виключаю|rule_out такої|such можливості.|a_possibility = I don't rule out that possibility.
+Цілком|quite імовірно,|likely що|that все|everything складеться|will_turn_out інакше.|differently = It's quite possible that things will turn out differently.
+Важко|hard заперечити,|to_deny що|that це|this має|has свої|its переваги.|advantages = It's hard to deny that this has its advantages.
+Не|not варто|worth недооцінювати|underestimating наслідки|the_consequences такого|of_such рішення.|a_decision = You shouldn't underestimate the consequences of such a decision.
+Я|I не|not впевнений{впевнена},|sure що|that це|this найдоцільніший|the_most_sensible варіант.|option = I'm not sure this is the most sensible option.
+Залежно|depending від|on обставин|circumstances усе|everything може|can змінитися.|change = Depending on the circumstances, everything could change.
+Це|this питання|question потребує|requires окремої|separate уваги.|attention = This issue needs separate attention.
+  > Потребувати + genitive: потребує уваги.
+Я|I намагаюся|try дивитися|to_look на|at речі|things більш|more об'єктивно.|objectively = I'm trying to look at things more objectively.
+Не|not можна|can заперечувати,|deny що|that час|time має|has велике|great значення.|significance = There's no denying that time matters a great deal.
+
+## grammar: Careful statements
+Hedges make B2 speech sound measured: **наскільки мені відомо** (as far as I know), **цілком імовірно, що…** (it's quite likely that…), **я не виключаю…** (I don't rule out…), **важко заперечити, що…** (it's hard to deny that…).
+After a negated verb, an abstract object goes into the genitive: не виключаю можлив**ості**, не бачу сенс**у**.
+ex: Наскільки мені відомо, він уже приїхав. = As far as I know, he has already arrived.
+ex: Я не бачу іншого виходу. = I don't see another way out.
+
+## grammar: Verbs and the cases they need
+**Перейматися** + instrumental (to worry about) · **змусити** + accusative + infinitive (to make someone do) · **потребувати** + genitive (to need) · **залежно від** + genitive (depending on).
+ex: Це потребує часу. = This takes time.
+ex: Він змусив мене посміятися. = He made me laugh.
+
+## drills
+? Я не бачу ___ сперечатися через дрібниці. | сенсу | сенс, сенсом, сенсі | I don't see the point in arguing over little things.
+  > сенс: After a negated verb (не бачу), use the genitive: сенсу.
+  > сенсом: Сенсом is the instrumental. After не бачу: сенсу.
+  > сенсі: Сенсі is the locative. After не бачу: сенсу.
+? Я давно перестав перейматися такими ___. | речами | речі, речей, речам | I stopped worrying about such things long ago.
+  > речі: Перейматися takes the instrumental: такими речами.
+  > речей: Речей is the genitive plural. Перейматися needs речами.
+  > речам: Речам is the dative. Перейматися needs речами.
+? Це питання потребує окремої ___. | уваги | увага, увагу, увагою | This issue needs separate attention.
+  > увага: Потребувати takes the genitive: потребує уваги.
+  > увагу: Увагу is the accusative. Потребувати needs уваги.
+  > увагою: Увагою is the instrumental. Потребувати needs уваги.
+? Це змусило ___ подивитися на ситуацію інакше. | мене | мені, я, мною | It made me look at the situation differently.
+  > мені: Мені is the dative. Змусити takes the accusative: змусило мене.
+  > я: Я is the subject form. Змусити needs the object: мене.
+  > мною: Мною is the instrumental. Змусити needs мене.
+? Залежно від ___ усе може змінитися. | обставин | обставини, обставинам, обставинами | Depending on the circumstances, everything could change.
+  > обставини: Від takes the genitive: від обставин.
+  > обставинам: Обставинам is the dative. Від needs обставин.
+  > обставинами: Обставинами is the instrumental. Від needs обставин.
+
+## vocab
+повнІстю | completely | adverb
+схИльний | inclined | adjective | схильний думати = inclined to think
+набагАто | much (more) | adverb | набагато складніше
+відчувАти | to feel | verb
+хИбний | false | adjective
+врАження | impression | noun, n.
+змУсити | to make, to force | verb | змусити + accusative + infinitive
+переймАтися | to worry | verb | + instrumental
+байдУже | indifferent | adverb | мені не байдуже = I care
+дрібнИця | trifle, little thing | noun, f.
+відОмо | known | adverb | наскільки мені відомо = as far as I know
+виключАти | to rule out | verb
+імовІрно | likely | adverb
+недооцІнювати | to underestimate | verb
+доцІльний | sensible, appropriate | adjective
+обстАвини | circumstances | noun, plural
+потребувАти | to need, to require | verb | + genitive
+об'єктИвно | objectively | adverb
+значЕння | meaning, significance | noun, n. | мати значення = to matter
+
+# lesson b2-17 | emotions | Relationships & personal growth | Стосунки й особистий розвиток
+summary: Talk openly about relationships, what you value and how you've grown.
+intro: These phrases are for real conversations about people and life: «мені важливо відчувати, що мене розуміють», «головне — не втрачати віру в себе». Notice how often щоб appears.
+
+## phrases: Relationships and communication
+Я|I хотів{хотіла}|wanted б,|would щоб|that ми|we могли|could відкрито|openly говорити|talk одне|each з|with одним.|other = I'd like us to be able to talk openly with each other.
+  > Хотів би, щоб + past form = I'd like (someone) to…
+Для|for мене|me важливо|important відчувати,|to_feel що|that мене|me розуміють.|understand = It's important to me to feel understood.
+  > Мене розуміють ("they understand me") = I'm understood.
+Я|I не|don't хочу,|want щоб|that між|between нами|us виникало|arose непорозуміння.|misunderstanding = I don't want misunderstandings to arise between us.
+Мені|to_me здається,|it_seems нам|we варто|should обговорити|discuss це|this особисто.|in_person = I think we should discuss this in person.
+Я|I не|not збираюся|am_going змушувати|to_force тебе|you робити|to_do те,|what чого|— ти|you не|don't хочеш.|want = I'm not going to force you to do something you don't want to.
+  > Те, чого ти не хочеш — after a negated хотіти, use чого (genitive).
+Іноді|sometimes мовчання|silence говорить|says більше,|more ніж|than слова.|words = Sometimes silence speaks louder than words.
+Я|I ціную|appreciate те,|it що|that ти|you знаходиш|find для|for мене|me час.|time = I appreciate that you make time for me.
+Не|don't хочу,|want щоб|that ти|you відчувала|felt себе|yourself зобов'язаною.|obliged = I don't want you to feel obligated. (to a woman)
+  > To a man: щоб ти відчував себе зобов'язаним. Відчувати себе + instrumental.
+Мені|to_me важливо|important знати,|to_know що|that ми|we дивимося|look в|in одному|one напрямку.|direction = It's important to me to know we're heading in the same direction.
+Я|I готовий{готова}|ready вислухати|to_hear_out тебе,|you навіть|even якщо|if наші|our думки|opinions не|don't збігаються.|coincide = I'm willing to hear you out, even if our opinions differ.
+
+## phrases: Personal growth
+З|with роками|years я|I почав{почала}|began інакше|differently ставитися|to_regard до|— багатьох|many речей.|things = Over the years, I've started to see many things differently.
+  > Ставитися до + genitive = to regard, to treat.
+Я|I намагаюся|try не|not повторювати|to_repeat помилок,|mistakes яких|which уже|already припускався{припускалася}.|made = I try not to repeat mistakes I've already made.
+  > Припускатися помилки = to make a mistake (formal). After не повторювати: помилок.
+Іноді|sometimes потрібно|necessary вийти|to_step_out із|of зони|zone комфорту,|comfort щоб|in_order чогось|something досягти.|to_achieve = Sometimes you need to leave your comfort zone to achieve something.
+  > Досягти + genitive: досягти чогось, досягти мети.
+Я|I не|don't хочу|want прожити|to_live життя,|life постійно|constantly про|about щось|something шкодуючи.|regretting = I don't want to live my life constantly regretting things.
+Кожен|every досвід,|experience навіть|even негативний,|negative чогось|something нас|us навчає.|teaches = Every experience, even a negative one, teaches us something.
+Я|I поступово|gradually розумію,|understand що|what для|for мене|me справді|truly важливо.|important = I'm gradually realizing what truly matters to me.
+Не|not завжди|always все|everything відбувається|happens так,|the_way як|as ми|we собі|ourselves уявляємо.|imagine = Things don't always happen the way we imagine.
+Головне|the_main_thing — не|not втрачати|to_lose віру|faith в|in себе.|yourself = The main thing is not to lose faith in yourself.
+Я|I хочу|want досягти|to_achieve більшого,|more ніж|than маю|I_have зараз.|now = I want to achieve more than I have now.
+Зрештою,|ultimately наше|our майбутнє|future багато|much в|in чому|what залежить|depends від|on наших|our рішень.|decisions = Ultimately, our future depends largely on our decisions.
+  > Багато в чому = in many ways, largely.
+
+## grammar: Щоб + past form or infinitive
+When you want **someone else** to do something, use **щоб** + the past form: я хотів би, щоб ми **могли**…; не хочу, щоб ти **відчувала**….
+When there's **no new subject**, use **щоб** + infinitive: щоб чогось **досягти**.
+ex: Я хочу, щоб ти був щасливий. = I want you to be happy.
+ex: Я вчуся, щоб краще розуміти людей. = I study to understand people better.
+
+## grammar: Verbs with the genitive
+**Досягти** чогось (to achieve), **припускатися** помилки (to make a mistake), **ставитися до** когось (to regard), and a negated verb: не повторювати помил**ок**.
+ex: Вона досягла своєї мети. = She achieved her goal.
+ex: Як ти ставишся до цієї ідеї? = What do you think of this idea?
+
+## drills
+? Я хотів би, щоб ми ___ відкрито говорити. | могли | можемо, зможемо, могти | I'd like us to be able to talk openly.
+  > можемо: After щоб about someone else, use the past form: щоб ми могли.
+  > зможемо: Зможемо is the future. After щоб: могли.
+  > могти: Могти is the infinitive, but щоб has a new subject (ми), so: могли.
+? Іноді потрібно вийти із зони комфорту, щоб чогось ___. | досягти | досягнув, досягаю, досягнення | Sometimes you need to leave your comfort zone to achieve something.
+  > досягнув: With no new subject, щоб takes the infinitive: щоб досягти.
+  > досягаю: Досягаю is the я form. With no new subject, щоб takes the infinitive: досягти.
+  > досягнення: Досягнення is the noun "an achievement". Here you need the verb: досягти.
+? Я намагаюся не повторювати ___, яких уже припускався. | помилок | помилки, помилками, помилкам | I try not to repeat mistakes I've already made.
+  > помилки: After a negated verb (не повторювати), use the genitive plural: помилок (see яких).
+  > помилками: Помилками is the instrumental. After не повторювати: помилок.
+  > помилкам: Помилкам is the dative. After не повторювати: помилок.
+? Головне — не втрачати віру в ___. | себе | собі, собою, сам | The main thing is not to lose faith in yourself.
+  > собі: Собі is the dative or locative. Faith in yourself is віра в себе (в + accusative).
+  > собою: Собою is the instrumental. The phrase is віра в себе.
+  > сам: Сам is the emphatic "yourself". After в: себе.
+? Я поступово ___, що для мене справді важливо. | розумію | розуміти, зрозумів, розуміння | I'm gradually realizing what matters to me.
+  > розуміти: Розуміти is the infinitive. With я: розумію.
+  > зрозумів: Зрозумів is one completed realisation. Поступово (gradually) needs the ongoing form: розумію.
+  > розуміння: Розуміння is the noun "understanding". You need the verb: розумію.
+
+## vocab
+відкрИто | openly | adverb
+виникАти | to arise | verb
+особИсто | in person, personally | adverb
+змУшувати | to force | verb
+мовчАння | silence | noun, n.
+цінувАти | to appreciate, to value | verb
+зобов'Язаний | obliged | adjective
+нАпрямок | direction | noun, m.
+вИслухати | to hear out | verb
+збігАтися | to coincide, to match | verb
+стАвитися | to regard, to treat | verb | ставитися до + genitive
+припускАтися | to make (a mistake) | verb | припускатися помилки
+комфОрт | comfort | noun, m. | зона комфорту
+досягтИ | to achieve | verb | + genitive
+постУпово | gradually | adverb
+вІра | faith | noun, f. | віра в себе
+
+# lesson b2-18 | work | Work, responsibilities & daily life | Робота, обов'язки й побут
+summary: Talk about workload, effort and priorities — and the small chaos of everyday life.
+intro: Two everyday worlds, one set of tools: доводиться (have to), докладати зусиль (put in effort), розібратися з (sort out). These phrases are for busy weeks.
+
+## phrases: Work and responsibilities
+Я|I намагаюся|try не|not відкладати|to_put_off важливі|important справи|things на|for потім.|later = I try not to put off important things.
+Останнім|lately часом|— у|by мене|me накопичилося|has_piled_up чимало|quite_a_lot роботи.|of_work = I've had quite a lot of work pile up lately.
+  > Чимало + genitive = quite a lot of: чимало роботи. Останнім часом = lately.
+Мені|to_me доводиться|have_to розставляти|to_set пріоритети.|priorities = I have to prioritize.
+  > Доводиться (impersonal, with the dative) = I have to, because circumstances make me.
+Я|I не|don't хочу|want брати|to_take на|on себе|myself більше,|more ніж|than можу|I_can виконати.|carry_out = I don't want to take on more than I can handle.
+Зараз|now я|I зосереджений{зосереджена}|focused на|on досягненні|achieving конкретної|a_specific мети.|goal = Right now I'm focused on achieving a specific goal.
+  > Зосереджений на + locative = focused on.
+Це|this вимагає|requires набагато|much більше|more зусиль,|effort ніж|than я|I очікував{очікувала}.|expected = This takes much more effort than I expected.
+Я|I поступово|gradually набираюся|gain досвіду|experience в|in цій|this сфері.|field = I'm gradually gaining experience in this field.
+  > Набиратися + genitive = to gain, to build up: набиратися досвіду.
+Не|not все|everything залежить|depends виключно|exclusively від|on мене.|me = Not everything depends only on me.
+Я|I намагаюся|try знайти|to_find баланс|a_balance між|between роботою|work та|and особистим|personal життям.|life = I'm trying to find a balance between work and personal life.
+Зрештою,|ultimately результат|the_result залежить|depends від|on того,|that скільки|how_much зусиль|effort ти|you докладаєш.|put_in = Ultimately, the result depends on how much effort you put in.
+  > Докладати зусиль = to make an effort, to put in effort.
+
+## phrases: Daily life
+Я|I зовсім|completely забув{забула},|forgot що|that мав{мала}|was_supposed сьогодні|today це|this зробити.|to_do = I completely forgot I was supposed to do this today.
+  > Мав зробити = was supposed to do.
+Мені|to_me довелося|had_to змінити|to_change свої|my плани|plans в|at останню|the_last мить.|moment = I had to change my plans at the last minute.
+Я|I ніяк|just не|not можу|can знайти|find на|for це|this час.|time = I just can't find the time for this.
+  > Ніяк не можу = I just can't (however I try).
+Схоже,|looks_like ми|we трохи|a_little недооцінили,|underestimated скільки|how_much це|this займе|will_take часу.|time = Looks like we underestimated how long this would take.
+Я|I краще|would_rather зроблю|do це|it сам{сама},|myself щоб|to бути|be впевненим{впевненою}|sure у|of результаті.|the_result = I'd rather do it myself to be sure of the result.
+  > Бути впевненим (a woman: впевненою) — the instrumental after бути.
+Мені|to_me потрібно|need розібратися|to_sort_out з|— кількома|a_few справами.|matters = I need to sort out a few things.
+  > Розібратися з + instrumental = to deal with, to sort out.
+Не|don't знаю,|know чи|whether встигну|I'll_manage повернутися|to_return до|by цього|that часу.|time = I don't know if I'll manage to get back by then.
+  > Чи = whether (in indirect questions).
+Доведеться|will_have_to якось|somehow пристосуватися|to_adapt до|to нових|new умов.|conditions = I'll have to adapt to the new circumstances somehow.
+Я|I не|don't хочу|want витрачати|to_waste час|time на|on те,|what що|that не|doesn't має|have значення.|significance = I don't want to waste time on things that don't matter.
+Виявилося,|it_turned_out що|that все|everything було|was набагато|much простіше,|simpler ніж|than я|I думав{думала}.|thought = It turned out that everything was much simpler than I thought.
+
+## grammar: Have to: доводиться, довелося, доведеться
+With the dative: **мені доводиться** (I have to, now), **мені довелося** (I had to), **мені доведеться** (I'll have to). It means circumstances force you.
+**Мав** (a woman: мала) + infinitive = "was supposed to": я мав подзвонити.
+ex: Нам довелося чекати дві години. = We had to wait two hours.
+ex: Я мав подзвонити тобі вчора. = I was supposed to call you yesterday.
+
+## grammar: Effort and experience
+Quantity words and these verbs take the genitive: **чимало** роботи, **докладати** зусиль, **набиратися** досвіду.
+ex: Він доклав багато зусиль. = He put in a lot of effort.
+ex: У мене чимало справ. = I've got quite a lot to do.
+
+## drills
+? Мені ___ змінити свої плани в останню мить. | довелося | доводиться, доведеться, довести | I had to change my plans at the last minute.
+  > доводиться: Доводиться is the present ("I keep having to"). This happened once in the past: довелося.
+  > доведеться: Доведеться is the future ("I'll have to"). It already happened: довелося.
+  > довести: Довести means "to prove" or "to bring to". "I had to" is мені довелося.
+? Останнім часом у мене накопичилося чимало ___. | роботи | робота, роботу, роботою | I've had quite a lot of work pile up lately.
+  > робота: Чимало ("quite a lot of") takes the genitive: чимало роботи.
+  > роботу: Роботу is the accusative. After чимало: роботи.
+  > роботою: Роботою is the instrumental. After чимало: роботи.
+? Я поступово набираюся ___ в цій сфері. | досвіду | досвід, досвідом, досвідові | I'm gradually gaining experience in this field.
+  > досвід: Набиратися takes the genitive: набиратися досвіду.
+  > досвідом: Досвідом is the instrumental. Набиратися needs досвіду.
+  > досвідові: Досвідові is the dative. Набиратися needs досвіду.
+? Мені потрібно розібратися з кількома ___. | справами | справи, справ, справам | I need to sort out a few things.
+  > справи: Розібратися з takes the instrumental: з кількома справами.
+  > справ: Справ is the genitive plural. With з: справами.
+  > справам: Справам is the dative. With з: справами.
+? Не знаю, ___ встигну повернутися до цього часу. | чи | що, якщо, коли | I don't know if I'll manage to get back by then.
+  > що: Що means "that". For "whether", use чи.
+  > якщо: Якщо is "if" for conditions. "I don't know if…" (whether) uses чи.
+  > коли: Коли means "when". "Whether" is чи.
+
+## vocab
+накопИчитися | to pile up | verb
+чимАло | quite a lot | adverb | + genitive
+доводИтися | to have to | verb | мені доводиться
+пріоритЕт | priority | noun, m.
+вИконати | to carry out, to do | verb
+зосерЕджений | focused | adjective | зосереджений на + locative
+метА | goal | noun, f.
+вимагАти | to require | verb
+зусИлля | effort | noun, n. | докладати зусиль
+набирАтися | to gain, to build up | verb | набиратися досвіду
+сфЕра | field, sphere | noun, f.
+вИключно | exclusively | adverb
+доклАдати | to put in | verb | докладати зусиль
+мить | moment | noun, f. | в останню мить
+нІяк | in no way | adverb | ніяк не можу
+розібрАтися | to sort out | verb | розібратися з + instrumental
+пристосувАтися | to adapt | verb | пристосуватися до + genitive
+умОви | conditions | noun, plural
+
+# lesson b2-19 | plans | Plans, decisions & advanced expressions | Плани, рішення й складні вирази
+summary: Weigh options, make decisions carefully and use advanced B2–C1 linking expressions.
+intro: Decisions need precise language: «я ще не визначився», «розглядаю кілька варіантів», «як би там не було». The second half brings in C1-level structures like «не лише…, а й…».
+
+## phrases: Plans and decisions
+Я|I ще|yet остаточно|finally не|not визначився{визначилася}|decided зі|on своїми|my планами.|plans = I haven't completely settled on my plans yet.
+  > Визначитися з + instrumental = to make up your mind about.
+Було|it_would б|— добре|be_good заздалегідь|in_advance усе|everything узгодити.|to_agree_on = It would be good to agree on everything in advance.
+Я|I не|don't хочу|want ухвалювати|to_make рішення|decisions під|under впливом|the_influence емоцій.|of_emotions = I don't want to make decisions under the influence of emotions.
+  > Standard Ukrainian says ухвалювати рішення (to make a decision); приймати рішення is common in speech too.
+Давай|let's повернемося|return до|to цього|this питання|question трохи|a_little пізніше.|later = Let's come back to this question a little later.
+Я|I розглядаю|am_considering кілька|several можливих|possible варіантів.|options = I'm considering several possible options.
+Поки|so що|far я|I не|don't бачу|see кращого|a_better рішення.|solution = For now, I don't see a better solution.
+Можливо,|perhaps нам|we варто|should змінити|change підхід.|approach = Perhaps we should change our approach.
+Я|I хотів{хотіла}|wanted б|would заздалегідь|in_advance знати,|to_know чого|what очікувати.|to_expect = I'd like to know in advance what to expect.
+  > Очікувати + genitive for something abstract: чого очікувати.
+Не|don't хочу|want поспішати|to_rush з|with остаточним|a_final рішенням.|decision = I don't want to rush into a final decision.
+Як|however би|— там|there не|not було,|it_may_be нам|we потрібно|need рухатися|to_move далі.|on = Be that as it may, we need to move on.
+  > Як би там не було = be that as it may, regardless.
+
+## phrases: Advanced B2 and C1 expressions
+Попри|despite всі|all труднощі,|the_difficulties я|I не|not збираюся|am_going здаватися.|to_give_up = Despite all the difficulties, I'm not going to give up.
+Я|I усвідомлюю,|realize наскільки|how важливо|important не|not втрачати|to_waste час.|time = I realize how important it is not to waste time.
+Мені|to_me довелося|had_to переглянути|to_reconsider свої|my погляди|views на|on це|this питання.|question = I had to reconsider my views on this matter.
+Не|not можна|can виключати,|rule_out що|that обставини|circumstances зміняться.|will_change = We can't rule out that circumstances will change.
+Я|I б|would не|not став{стала}|— робити|draw висновки,|conclusions не|not знаючи|knowing всіх|all подробиць.|the_details = I wouldn't draw conclusions without knowing all the details.
+  > Не знаючи всіх подробиць — a negated verbal adverb takes the genitive.
+Чим|the більше|more я|I про|about це|it думаю,|think тим|the менше|less розумію.|I_understand = The more I think about it, the less I understand.
+  > Чим…, тим… is common in speech; careful written Ukrainian prefers що більше…, то менше….
+Незалежно|regardless від|of того,|that що|what станеться,|happens я|I дотримаюся|will_keep свого|my слова.|word = Regardless of what happens, I'll keep my word.
+  > Дотримуватися + genitive = to keep, to stick to: дотримаюся слова.
+Це|this далеко|far не|not так|as просто,|simple як|as може|it_may здатися|seem на|at перший|first погляд.|glance = It's far from being as simple as it might seem at first glance.
+Я|I неодноразово|repeatedly переконувався{переконувалася}|became_convinced в|of тому,|that що|that терпіння|patience має|has значення.|significance = I've seen again and again that patience matters.
+Зрештою,|ultimately важливо|important не|not лише|only те,|what чого|— ми|we досягаємо,|achieve а|but й|also те,|what яким|by_which шляхом|path ми|we до|to цього|it йдемо.|go = Ultimately, what matters is not only what we achieve, but also the path we take to get there.
+
+## grammar: Making decisions
+**Визначитися з** + instrumental (to settle on), **ухвалити рішення** (to make a decision), **розглядати варіанти** (to consider options), **переглянути погляди** (to reconsider your views).
+ex: Ти вже визначився з датою? = Have you settled on a date yet?
+ex: Ми ухвалили рішення разом. = We made the decision together.
+
+## grammar: Linking big ideas
+**Попри** + accusative (despite) · **незалежно від того, що…** (regardless of what…) · **як би там не було** (be that as it may) · **не лише…, а й…** (not only…, but also…) · **чим…, тим…** / **що…, то…** (the more…, the more…).
+ex: Він не лише розумний, а й добрий. = He's not only smart but also kind.
+ex: Попри втому, вона закінчила роботу. = Despite being tired, she finished the work.
+
+## drills
+? Я ще остаточно не визначився зі своїми ___. | планами | плани, планів, планам | I haven't settled on my plans yet.
+  > плани: Визначитися з takes the instrumental: зі своїми планами.
+  > планів: Планів is the genitive plural. With з: планами.
+  > планам: Планам is the dative. With з: планами.
+? Попри всі ___, я не збираюся здаватися. | труднощі | трудність, труднощів, труднощами | Despite all the difficulties, I'm not going to give up.
+  > трудність: Труднощі (difficulties) is a plural-only word, and попри takes the accusative: попри всі труднощі.
+  > труднощів: Труднощів is the genitive. Попри needs the accusative: труднощі.
+  > труднощами: Труднощами is the instrumental. Попри needs труднощі.
+? Я б не став робити висновки, не знаючи всіх ___. | подробиць | подробиці, подробицями, подробицям | I wouldn't draw conclusions without knowing all the details.
+  > подробиці: A negated verbal adverb (не знаючи) takes the genitive: всіх подробиць.
+  > подробицями: Подробицями is the instrumental. After не знаючи: подробиць.
+  > подробицям: Подробицям is the dative. After не знаючи: подробиць.
+? Незалежно від того, що станеться, я дотримаюся свого ___. | слова | слово, словом, слову | Regardless of what happens, I'll keep my word.
+  > слово: Дотримуватися takes the genitive: свого слова.
+  > словом: Словом is the instrumental. Дотримуватися needs слова.
+  > слову: Слову is the dative. Дотримуватися needs слова.
+? Важливо не лише те, чого ми досягаємо, ___ й те, яким шляхом ми йдемо. | а | але, і, та | What matters is not only what we achieve, but also the path we take.
+  > але: The pair is не лише…, а й… ("not only…, but also…").
+  > і: The pair needs а before й: а й.
+  > та: The fixed pair is не лише…, а й….
+
+## vocab
+остАточно | finally, completely | adverb
+вИзначитися | to decide, to settle on | verb | визначитися з + instrumental
+заздалЕгідь | in advance | adverb
+узгОдити | to agree on, to coordinate | verb
+ухвАлювати | to make (a decision), to adopt | verb | ухвалювати рішення
+вплив | influence | noun, m. | під впливом = under the influence
+розглядАти | to consider | verb
+рУхатися | to move | verb
+трУднощі | difficulties | noun, plural
+здавАтися | to give up; to seem | verb
+усвідОмлювати | to realize | verb
+переглЯнути | to reconsider; to review | verb
+пОгляд | view; glance | noun, m.
+подрОбиця | detail | noun, f.
+незалЕжно від | regardless of | phrase
+дотрИмуватися | to keep, to stick to | verb | + genitive
+неодноразОво | repeatedly | adverb
+шлях | path, way | noun, m.
