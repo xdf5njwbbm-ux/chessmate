@@ -1070,3 +1070,104 @@ ex: Ми зберемо ліжко за годину. = We'll assemble the bed i
 двЕрцята | (furniture) doors | noun, plural
 пасувАти | to go with, to match | verb | пасувати до + genitive
 візИтка | business card | noun, f.
+
+# lesson b1-16 | smalltalk | Learning, compliments & finding the words | Як це сказати?
+summary: Talk about learning Ukrainian, pay a compliment, and handle the moments when you can't find the right words.
+intro: Learners need their own phrases: asking someone to repeat, saying you're searching for a word, checking that everything is right. You'll also learn a few warm ones for friends and dates.
+
+## phrases: Learning, school & language
+Я|I розмовляю|speak тільки|only українською.|Ukrainian = I only speak Ukrainian.
+  > Розмовляти + the language in the instrumental: українською (мовою).
+Як|how минув|went урок?|the_lesson = How was class?
+Було|was_it важко|hard чи|or легко?|easy = Was it hard or easy?
+Ти|you вивчила|learned щось|something нове?|new = Did you learn something new? (to a woman)
+  > To a man: Ти вивчив щось нове?
+Я|I навчаю|teach її.|her = I teach her.
+  > Навчати + accusative = to teach someone. Вчити and вивчати usually mean "to learn".
+Моя|my українська|Ukrainian краща,|is_better ніж|than її.|hers = My Ukrainian is better than hers.
+  > Українська is feminine, so "better" is краща. Краще is the adverb: вона говорить краще.
+Здається,|it_seems я|I застудився{застудилася}.|caught_a_cold = I think I've caught a cold.
+
+## phrases: Social & compliments
+Ти|you така|so гарна!|beautiful = You're so beautiful! (to a woman)
+  > To a man: Ти такий гарний!
+Ти|you готова?|ready = Are you ready? (to a woman)
+  > To a man: Ти готовий?
+Хочеш|want подивитися|to_watch фільм?|a_film = Do you want to watch a movie?
+Який|what жанр:|genre жахи,|horror комедія|comedy чи|or бойовик?|action = What kind: horror, comedy or action?
+Мені|to_me дуже|really подобається|like це|this вино.|wine = I really like this wine.
+Без|without тебе|you — як|like чай|tea без|without меду.|honey = Without you, it's like tea without honey.
+  > Без takes the genitive: мед → без меду.
+На|— добраніч!|good_night = Good night!
+
+## phrases: Finding the right words
+@formal Перепрошую,|excuse_me я|I пропустив{пропустила}|missed останню|the_last думку.|thought Могли|could б|— ви|you повторити?|repeat = Sorry, I missed that last point. Could you repeat it?
+  > Перепрошую is a polite "excuse me, sorry". Могли б ви…? is a soft, polite request.
+Я|I намагаюся|am_trying придумати,|to_figure_out як|how це|it сказати.|to_say = I'm trying to figure out how to say it.
+Я|I не|not знаю,|know які|which слова|words використати.|to_use = I don't know which words to use.
+Я|I хочу|want переконатися,|to_make_sure що|that все|everything правильно.|is_correct = I want to make sure everything is correct.
+Я|I змінив{змінила}|changed свою|my думку.|mind = I changed my mind.
+  > A shorter everyday way: Я передумав (a woman: передумала).
+Так|like_that жартувати|to_joke зараз|now недоречно.|inappropriate = Joking like that right now is inappropriate.
+Я|I не|not мав{мала}|had такого|such наміру.|intention = I didn't mean to. / I had no such intention.
+  > After a negated verb the object goes into the genitive: не мав наміру.
+Я|I задоволений{задоволена}|satisfied своїм|with_my прогресом|progress в|in українській.|Ukrainian = I'm happy with my progress in Ukrainian.
+  > Задоволений + instrumental = satisfied with: задоволений своїм прогресом.
+
+## grammar: His form or hers?
+Past-tense verbs and adjectives agree with the person they describe: застудився / застудилася, готовий / готова, гарний / гарна. About yourself, use your own form; to someone else, use theirs.
+ex: Ти готовий? — Так, готовий. = Are you ready? — Yes, I am. (to a man)
+ex: Ти готова? — Так, готова. = Are you ready? — Yes, I am. (to a woman)
+
+## grammar: Thoughts, intentions and checking
+**Думка** = a thought or an opinion: змінити думку (to change your mind), пропустити думку (to miss a point). **Намір** = an intention: не мати наміру.
+**Переконатися, що…** = to make sure that…; **придумати, як…** = to figure out how…. Keep the comma before що and як.
+ex: Я передумала. = I changed my mind. (a woman speaking)
+ex: Переконайся, що двері зачинені. = Make sure the door is shut.
+
+## drills
+? Моя українська ___, ніж її. | краща | краще, кращий, кращі | My Ukrainian is better than hers.
+  > краще: Краще is the adverb ("speaks better"). Українська is a feminine noun: краща.
+  > кращий: Кращий is masculine. Українська is feminine: краща.
+  > кращі: Кращі is plural. One українська: краща.
+? Я розмовляю тільки ___. | українською | українська, українську, української | I only speak Ukrainian.
+  > українська: After розмовляти, the language is in the instrumental: українською.
+  > українську: Українську is the accusative (вчу українську). After розмовляти: українською.
+  > української: Української is the genitive. After розмовляти: українською.
+? Без тебе — як чай без ___. | меду | мед, медом, медові | Without you, it's like tea without honey.
+  > мед: Без takes the genitive: без меду.
+  > медом: Медом is the instrumental (з медом — with honey). Без needs меду.
+  > медові: Медові is the dative. Без needs меду.
+? Я не мав такого ___. | наміру | намір, наміром, намірі | I had no such intention.
+  > намір: After a negated verb (не мав), use the genitive: такого наміру.
+  > наміром: Наміром is the instrumental. After не мав: наміру.
+  > намірі: Намірі is the locative. After не мав: наміру.
+? Я задоволений своїм ___. | прогресом | прогрес, прогресу, прогресі | I'm happy with my progress.
+  > прогрес: Задоволений takes the instrumental: своїм прогресом.
+  > прогресу: Прогресу is the genitive. Задоволений needs прогресом.
+  > прогресі: Прогресі is the locative. Задоволений needs прогресом.
+
+## vocab
+розмовлЯти | to speak, to talk | verb | розмовляти українською
+урОк | lesson, class | noun, m.
+вИвчити | to learn (perfective) | verb
+навчАти | to teach | verb | навчати когось
+крАщий | better | adjective | краща (f.)
+застудИтися | to catch a cold | verb
+гАрний | beautiful, nice | adjective
+жанр | genre | noun, m.
+жАхи | horror (films) | noun, plural
+винО | wine | noun, n.
+мед | honey | noun, m.
+на добрАніч | good night | phrase
+перепрОшую | excuse me, sorry | phrase
+пропустИти | to miss | verb
+дУмка | thought; opinion | noun, f.
+придУмати | to think up, to figure out | verb
+вИкористати | to use | verb
+переконАтися | to make sure | verb | переконатися, що…
+передУмати | to change one's mind | verb
+недорЕчно | inappropriate | adverb
+нАмір | intention | noun, m.
+задовОлений | satisfied | adjective | + instrumental
+прогрЕс | progress | noun, m.

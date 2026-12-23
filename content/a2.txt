@@ -1418,3 +1418,170 @@ ex: Це досить дорого. = That's fairly expensive.
 позичАти | to lend; to borrow | verb | позичати комусь = to lend
 сУма | sum, amount | noun, f.
 щАстя | happiness | noun, n.
+
+# lesson a2-23 | emotions | Everyday reactions | Щоденні реакції
+summary: The little words Ukrainians use all day — agreeing, reacting, complaining, teasing and joking.
+intro: These are the phrases that make you sound real: «Навзаєм!», «От халепа!», «Просто жартую». Most of them are casual, so save them for friends.
+
+## phrases: Everyday basics & politeness
+Навзаєм!|same_to_you = Same to you!
+  > The reply to a wish: «Гарного дня!» — «Навзаєм!»
+Правда?|truth = Really? / Is that true?
+Справді.|truly = Really. / Truly.
+  > As a statement, справді means "truly, indeed". With a question mark it also means "really?"
+Точно!|exactly = Exactly! / Definitely!
+Можна?|may_I = May I? / Is it okay?
+Це|it неважливо.|doesn't_matter = It doesn't matter.
+  > Неважливо is written as one word when it means "it doesn't matter".
+Мені|to_me все|all одно.|the_same = I don't care. / It's all the same to me.
+Що|what ще?|else = What else?
+
+## phrases: Feelings & reactions
+Я|I втомився{втомилася}.|got_tired = I'm tired.
+Я|I такий{така}|so схвильований{схвильована}!|excited = I'm so excited!
+  > Схвильований means stirred up — excited or nervous, depending on the situation. For pure joy you can also say «Я в захваті!»
+Гидко!|gross = Gross!
+Який|what жах!|horror = How awful!
+От|oh халепа!|trouble = Oh no! / Oh damn!
+  > Халепа = a mess, trouble. A mild and very Ukrainian "oh damn".
+Та|well вже|already так.|so = Oh well, it is what it is.
+  > A resigned "ugh, fine": you accept something you don't like.
+Це|it's весело!|fun = It's fun!
+Ти|you мене|me лякаєш.|are_scaring = You're scaring me.
+Заспокойся.|calm_down = Calm down.
+Та|oh ну,|come_on перестань!|stop_it = Oh, come on, stop it!
+Могло|it_could бути|be краще.|better = Could be better.
+Мій|my день|day міг|could би|— бути|be кращим,|better але|but тепер|now я|I маю|have справу|business з|with тобою.|you = My day could have been better, but now I have to deal with you.
+  > Мати справу з + instrumental = to deal with. A playful tease between friends.
+
+## phrases: Honesty, trust & drama
+Це|that's брехня!|a_lie = That's a lie!
+Я|I не|not брешу!|am_lying = I'm not lying!
+Ти|you брехун!|liar = You're a liar! (to a man)
+  > To a woman: Ти брехуха! It's harsh — save it for friends who are joking too.
+Як|how тобі|to_you не|not соромно!|ashamed = Shame on you!
+@formal Я|I вам|you довіряю.|trust = I trust you.
+  > Довіряти takes the dative: довіряю вам, довіряю тобі.
+Просто|just жартую.|kidding = Just kidding.
+Ти|you жартуєш?|are_joking = Are you joking?
+
+## grammar: Two ways to react
+Some reactions are one neuter word ending in -о: гидко, весело, соромно. Add мені for "to me": мені соромно, мені весело.
+Others agree with the speaker: я втомився (a woman: втомилася), я схвильований (схвильована).
+**Довіряти** takes the dative: я тобі довіряю, я вам довіряю.
+ex: Мені соромно. = I'm embarrassed.
+ex: Ти мені довіряєш? = Do you trust me?
+
+## drills
+? Мені все ___. (I don't care) | одно | одна, один, одні | I don't care.
+  > одна: Одна is feminine. The fixed phrase is мені все одно.
+  > один: Один is masculine. The fixed phrase is мені все одно.
+  > одні: Одні is plural. The fixed phrase is мені все одно.
+? Я вам ___. (trust) | довіряю | довіряєш, довіряє, довіра | I trust you.
+  > довіряєш: Довіряєш is the ти form. With я use довіряю.
+  > довіряє: Довіряє is the він/вона form. With я use довіряю.
+  > довіра: Довіра is the noun "trust". "I trust" is я довіряю.
+? Ти мене ___. (are scaring) | лякаєш | лякаю, лякає, страшно | You're scaring me.
+  > лякаю: Лякаю is the я form. With ти use лякаєш.
+  > лякає: Лякає is the він/вона form. With ти use лякаєш.
+  > страшно: Страшно means "scary" (мені страшно). "You're scaring me" uses the verb: лякаєш.
+? Як тобі не ___! | соромно | сором, соромитися, соромишся | Shame on you!
+  > сором: Сором is the noun "shame". With тобі, use the -о form: як тобі не соромно!
+  > соромитися: Соромитися is the infinitive "to be shy". With тобі, use соромно.
+  > соромишся: Соромишся means "you're shy". With тобі, use соромно.
+
+## vocab
+навзАєм | same to you | adverb
+спрАвді | really, truly | adverb
+неважлИво | it doesn't matter | adverb
+схвильОваний | excited, nervous | adjective
+гИдко | gross, disgusting | adverb
+жах | horror | noun, m. | Який жах! = How awful!
+хАлепа | trouble, mess | noun, f.
+лякАти | to scare | verb
+заспокОїтися | to calm down | verb
+перестАти | to stop | verb
+брехнЯ | lie | noun, f.
+брехАти | to lie | verb | я брешу, ти брешеш
+брехУн | liar | noun, m. | брехуха (f.)
+довірЯти | to trust | verb | Takes the dative.
+жартувАти | to joke | verb | я жартую
+
+# lesson a2-24 | plans | Plans, directions & staying in the conversation | Плани, дорога й розмова
+summary: Say what you want and plan, ask the way, hurry someone up — and rescue yourself when you lose the thread.
+intro: «Я теж» or «Мені теж»? «Почекай, про що ми говоримо?» These phrases keep a conversation going when you're hungry, lost or running late.
+
+## phrases: Wants, needs & plans
+Я|I хочу|want їсти.|to_eat = I'm hungry.
+Я|I хочу|want пити.|to_drink = I'm thirsty.
+Може,|maybe наступного|next разу.|time = Maybe next time.
+Що|what ти|you робиш|are_doing завтра?|tomorrow = What are you doing tomorrow?
+Подзвоню|I'll_call пізніше.|later = I'll call later.
+  > Ukrainian often drops я: the ending of подзвоню already shows who.
+Пізніше|later чи|or зараз?|now = Later or now?
+Мені|to_me зараз|now треба|need йти|to_go плакати.|to_cry = I have to go cry now.
+  > Мені треба + infinitive = I need to. A dramatic joke — say it with a smile.
+
+## phrases: Conversation control
+Що|what сталося?|happened = What happened?
+Почекай,|wait про|about що|what ми|we говоримо?|are_talking = Wait, what are we talking about?
+Я|I зовсім|completely забув{забула}.|forgot = I completely forgot.
+Те|the саме.|same = Same.
+Я|I теж.|too = Me too.
+  > Use я теж when you do the same thing: Я люблю каву. — Я теж.
+Мені|to_me теж.|too = Me too.
+  > Use мені теж after a мені phrase: Мені подобається. — Мені теж.
+Ніби|kind_of так.|yes = Kind of. / Sort of, yes.
+Дивись|watch мені!|me = Watch it! / You'd better be careful!
+  > The мені adds a warning tone, like a parent wagging a finger.
+Краще|better навіть|even не|not думай|think про|about це.|it = You'd better not even think about it.
+
+## phrases: Directions & movement
+Куди|where_to ми|we йдемо?|are_going = Where are we going?
+Туди.|that_way = That way. / Over there.
+Направо.|to_the_right = To the right.
+Наліво.|to_the_left = To the left.
+Можеш|can_you поспішити?|hurry = Can you hurry up?
+Чому|why ти|you так|so довго?|long = Why are you taking so long?
+Це|it було|was дуже|very довго.|long = That took so long.
+
+## grammar: Я теж or мені теж?
+Answer in the same form as the other person's sentence. After **я** + verb, say **я теж**. After a **мені** phrase (мені подобається, мені треба, мені холодно), say **мені теж**.
+**Куди?** asks "where to?" with motion verbs; **де?** asks "where?" about a place: Куди ми йдемо? — Туди. Де ти? — Тут.
+ex: Я втомився. — Я теж. = I'm tired. — Me too.
+ex: Мені холодно. — Мені теж. = I'm cold. — Me too.
+
+## drills
+? Мені подобається це місто. — ___ теж. | Мені | Я, Мене, Моє | I like this city. — Me too.
+  > Я: Я теж answers a sentence with я. This one starts with мені: мені теж.
+  > Мене: Мене is the accusative. Match the мені: мені теж.
+  > Моє: Моє means "my". "Me too" here is мені теж.
+? Я хочу кави. — ___ теж. | Я | Мені, Мене, Мій | I want coffee. — Me too.
+  > Мені: Мені теж answers a мені sentence. This one starts with я: я теж.
+  > Мене: Мене is the accusative. Match the я: я теж.
+  > Мій: Мій means "my". "Me too" here is я теж.
+? ___ ми йдемо? | Куди | Де, Коли, Звідки | Where are we going?
+  > Де: Де asks about a place. With a motion verb like йти, ask куди (where to).
+  > Коли: Коли means "when". "Where to?" is куди.
+  > Звідки: Звідки means "where from". "Where to?" is куди.
+? Почекай, про ___ ми говоримо? | що | чого, чому, чим | Wait, what are we talking about?
+  > чого: Чого is the genitive. Про takes the accusative: про що.
+  > чому: Чому is the dative — or "why". Про needs що.
+  > чим: Чим is the instrumental. Про needs що.
+
+## vocab
+Їсти | to eat | verb | я їм, ти їси
+пИти | to drink | verb
+наступного рАзу | next time | phrase
+плАкати | to cry | verb
+почекАй | wait | verb | почекайте (formal)
+те сАме | the same | phrase
+теж | too, also | adverb
+нІби | kind of; as if | adverb
+дивИтися | to look, to watch | verb | Дивись мені! = Watch it!
+нАвіть | even | adverb
+кудИ | where (to) | adverb
+тудИ | there, that way | adverb
+напрАво | to the right | adverb
+налІво | to the left | adverb
+поспішИти | to hurry | verb
