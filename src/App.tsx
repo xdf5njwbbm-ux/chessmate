@@ -1,5 +1,5 @@
-import { lazy, Suspense, useEffect, type ReactNode } from "react";
-import { HashRouter, Navigate, Route, Routes, useNavigate } from "react-router-dom";
+import { lazy, Suspense, useEffect, useLayoutEffect, type ReactNode } from "react";
+import { HashRouter, Navigate, Route, Routes, useLocation, useNavigate } from "react-router-dom";
 import { SessionProvider, useSession } from "./state/session";
 import { ToastProvider } from "./state/toast";
 import { LiveProvider } from "./state/live";
@@ -73,6 +73,16 @@ function RecoveryWatcher() {
   return null;
 }
 
+/** Every screen opens at the top. Rendered before the routes so a page can still scroll itself afterwards. */
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useLayoutEffect(() => {
+    // braces matter: newer browsers return a promise from scrollTo, which React would try to call as a cleanup
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
+
 const lazyPage = (el: ReactNode) => <Suspense fallback={<PageLoader />}>{el}</Suspense>;
 
 export default function App() {
@@ -82,6 +92,7 @@ export default function App() {
         <SessionProvider>
           <LiveProvider>
             <RecoveryWatcher />
+            <ScrollToTop />
             <Routes>
               <Route path="/" element={<Root />} />
               <Route path="/auth" element={<AuthPage />} />

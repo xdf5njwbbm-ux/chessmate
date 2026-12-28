@@ -231,7 +231,7 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
         <div className="fixed inset-0 z-50 animate-fade-in bg-ink-950/60 px-3 lg:hidden" onClick={close} data-learning-popup="open">
           <section
             onClick={(e) => e.stopPropagation()}
-            style={{ marginTop: top, maxHeight: `calc(100dvh - ${top + 12}px)` }}
+            style={{ marginTop: `max(${top}px, calc(env(safe-area-inset-top, 0px) + 8px))`, maxHeight: `calc(100dvh - max(${top}px, calc(env(safe-area-inset-top, 0px) + 8px)) - 12px)` }}
             className="mx-auto flex max-w-[560px] animate-pop flex-col overflow-hidden rounded-2xl border border-white/10 bg-ink-900 shadow-[0_24px_64px_-12px_rgba(0,0,0,0.9)]"
             role="dialog"
             aria-label="Ukrainian for this move"

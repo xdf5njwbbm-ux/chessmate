@@ -58,6 +58,12 @@
   }
 }
 
+/* pt-safe-5 = the usual pt-5 plus the iPhone status bar / notch, so nothing at the top hides under it.
+   Use this instead of pairing .safe-top with pt-* or py-*: those override .safe-top's padding. */
+@utility pt-safe-* {
+  padding-top: calc(env(safe-area-inset-top, 0px) + --spacing(--value(integer)));
+}
+
 @layer base {
   :root {
     color-scheme: dark;
@@ -77,6 +83,17 @@
     min-height: 100dvh;
     background-image: radial-gradient(1000px 520px at 85% -8%, rgb(63 191 127 / 0.05), transparent 60%);
     background-attachment: fixed;
+  }
+
+  /* Solid strip behind the iPhone clock and battery, so scrolled content never shows through them. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: env(safe-area-inset-top, 0px);
+    background: var(--color-ink-950);
+    z-index: 70;
+    pointer-events: none;
   }
 
   button { cursor: pointer; }

@@ -86,7 +86,7 @@ export default function Welcome() {
 
   if (placing) {
     return (
-      <div className="safe-top mx-auto min-h-dvh max-w-3xl px-5 py-8">
+      <div className="pt-safe-8 mx-auto min-h-dvh max-w-3xl px-5 pb-8">
         <div className="mb-6 flex items-center justify-between">
           <h1 className="font-display text-2xl font-semibold">Placement test</h1>
           <Button variant="ghost" size="sm" onClick={() => setPlacing(false)}>Cancel</Button>
@@ -105,7 +105,7 @@ export default function Welcome() {
   }
 
   return (
-    <div className="safe-top mx-auto flex min-h-dvh max-w-2xl flex-col px-5 py-8">
+    <div className="pt-safe-8 mx-auto flex min-h-dvh max-w-2xl flex-col px-5 pb-8">
       <Logo size={32} />
       <div className="mt-8 flex items-center gap-3">
         <Progress value={((stepIndex + 1) / STEPS.length) * 100} />

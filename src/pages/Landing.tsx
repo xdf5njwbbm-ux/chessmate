@@ -24,7 +24,7 @@ export default function Landing() {
   const [lvl, setLvl] = useState<keyof typeof SAME_MOVE>("A1");
   return (
     <div className="min-h-dvh">
-      <header className="safe-top mx-auto flex max-w-6xl items-center justify-between px-5 py-5 md:px-8">
+      <header className="pt-safe-5 mx-auto flex max-w-6xl items-center justify-between px-5 pb-5 md:px-8">
         <Logo size={34} />
         <div className="flex gap-2">
           <Button variant="ghost" size="sm" onClick={() => navigate("/auth?mode=signin")}>Sign in</Button>

@@ -55,7 +55,7 @@ export function Shell() {
   return (
     <div data-docked-nav={immersive ? undefined : ""} className={immersive ? "min-h-dvh" : "fixed inset-0 flex flex-col lg:static lg:block lg:min-h-dvh"}>
       {/* desktop sidebar */}
-      <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 flex-col border-r border-white/[0.06] bg-ink-900/80 px-4 py-6 backdrop-blur lg:flex">
+      <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 flex-col border-r border-white/[0.06] bg-ink-900/80 px-4 pt-safe-6 pb-6 backdrop-blur lg:flex">
         <button className="px-2 text-left" onClick={() => navigate("/home")} aria-label="Home">
           <Logo size={34} />
         </button>
@@ -97,7 +97,7 @@ export function Shell() {
       </aside>
 
       <div ref={scroller} className={immersive ? "lg:pl-64" : "min-h-0 flex-1 overflow-y-auto overscroll-y-contain lg:overflow-visible lg:pl-64"}>
-        <main className={`mx-auto w-full max-w-6xl px-4 pt-5 md:px-8 md:pt-8 ${immersive ? "pb-8" : "pb-8 lg:pb-12"}`}>
+        <main className={`mx-auto w-full max-w-6xl px-4 pt-safe-5 md:px-8 md:pt-safe-8 ${immersive ? "pb-8" : "pb-8 lg:pb-12"}`}>
           <Outlet />
         </main>
       </div>

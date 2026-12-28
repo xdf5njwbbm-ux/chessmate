@@ -28,7 +28,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
     <Ctx.Provider value={push}>
       {children}
       {createPortal(
-        <div className="safe-top pointer-events-none fixed inset-x-0 top-0 z-[60] mx-auto flex max-w-md flex-col gap-2 px-3 pt-3 md:left-auto md:right-4 md:mx-0 md:w-96">
+        <div className="pt-safe-3 pointer-events-none fixed inset-x-0 top-0 z-[60] mx-auto flex max-w-md flex-col gap-2 px-3 md:left-auto md:right-4 md:mx-0 md:w-96">
           {toasts.map((t) => (
             <div
               key={t.id}
