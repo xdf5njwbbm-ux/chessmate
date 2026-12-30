@@ -12,6 +12,7 @@ import { useLive } from "../state/live";
 import { useToast } from "../state/toast";
 import { Button, Chip, Confirm, Initials, LevelBadge, PageHeader, RatingBadge, SectionTitle, Segmented, Sheet, Spinner, Toggle } from "../components/ui";
 import { ResumeBotGames } from "../components/Resume";
+import { TrainingChoice } from "../components/TrainingPicker";
 
 export const inviteUrl = (code: string) => `${window.location.origin}${import.meta.env.BASE_URL}#/invite/${code}`;
 
@@ -127,6 +128,7 @@ export default function Play({ mode }: { mode: "solo" | "friend" }) {
               <div className="text-sm text-mist">Unrated practice · undo allowed{learner ? " · Ukrainian on every move" : ""}</div>
             </div>
           </div>
+          {learner && <div className="mt-5"><TrainingChoice disabled={botBlind} /></div>}
           <div className="mt-6">
             <div className="flex items-end justify-between">
               <div className="text-sm text-mist">Bot strength</div>

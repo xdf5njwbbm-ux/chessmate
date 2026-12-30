@@ -6,6 +6,7 @@ import { api } from "../lib/api";
 import { bare, plain } from "../lib/ukrainian";
 import { INTENSITY } from "../lib/constants";
 import { pref, setPref } from "../lib/format";
+import type { ChosenLesson } from "../lib/training";
 import { useEntitlements, useSession } from "../state/session";
 import { useLive } from "../state/live";
 import { useToast } from "../state/toast";
@@ -62,7 +63,7 @@ function useBetween(oppPly: number | null, opp?: MoveCard, mine?: MoveCard | nul
       const q = questionFor(oppPly);
       return q ? <MoveQuestionCard key={q.key} q={q} /> : null;
     })();
-  return { mode, setMode, node };
+  return { mode, setMode, node, openLesson: (l: ChosenLesson | null) => void gl.load(l?.id) };
 }
 
 const toLine = (p: Phrase): Line => ({ ru: p.ru, en: p.en, words: p.words });
@@ -118,7 +119,7 @@ export function LearningPanel({ cards, focus, onIntensity }: { cards: { ply: num
         )
       ) : (
         <div className="max-h-[60vh] overflow-y-auto px-4 py-4 lg:max-h-[calc(100dvh-260px)]">
-          <BetweenMovesSwitch mode={between.mode} onChange={between.setMode} />
+          <BetweenMovesSwitch mode={between.mode} onChange={between.setMode} onLesson={between.openLesson} />
           {between.node && <div className="mb-4">{between.node}</div>}
           {between.mode === "tutor" && latest && (
             <button className="mb-2 flex items-center gap-1 text-xs font-semibold text-mist hover:text-fog" onClick={() => setMoves(!moves)} data-moves-toggle>
@@ -250,7 +251,7 @@ export function LearningPopup({ cards, focus, collapse, avoid, paused }: { cards
               </button>
             </div>
             <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-3">
-              <BetweenMovesSwitch mode={between.mode} onChange={between.setMode} />
+              <BetweenMovesSwitch mode={between.mode} onChange={between.setMode} onLesson={between.openLesson} />
               {lesson}
               {lesson && (between.mode === "talk" || between.mode === "tutor") ? (
                 <div className="mt-4 border-t border-white/[0.06] pt-2">

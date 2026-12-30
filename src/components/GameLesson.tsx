@@ -1,34 +1,43 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { ArrowRight, BookOpen, Check, Eye, MessagesSquare, RotateCcw } from "lucide-react";
+import { ArrowRight, BookOpen, Check, ChevronDown, Eye, MessagesSquare, RotateCcw } from "lucide-react";
 import { api } from "../lib/api";
 import { buildExercises } from "../lib/exercises";
 import { lessonInProgress, lessonSlot, practiceScore, savePractice, validPractice, type LessonSave, type PracticeSave } from "../lib/lessonRun";
 import { loadSave } from "../lib/saved";
-import { pref, setPref } from "../lib/format";
+import { betweenMoves, chosenLesson, setBetweenMoves, setChosenLesson, type BetweenMoves, type ChosenLesson } from "../lib/training";
 import type { Lesson } from "../lib/types";
 import { useSession } from "../state/session";
 import { useLive } from "../state/live";
 import { ExerciseView, isCorrect } from "./ExerciseView";
 import { AudioButtons, SpeakPractice } from "./Audio";
+import { TrainingSheet } from "./TrainingPicker";
 import { Button, Progress, Segmented } from "./ui";
 
-/** What the panel next to the board shows between moves: a conversation, your current lesson, or quick questions. */
-export type BetweenMoves = "tutor" | "talk" | "lesson" | "mixed";
-/** The tutor is the default; the old quick-question mode ("mixed") became the tutor. */
 export function useBetweenMoves(): [BetweenMoves, (m: BetweenMoves) => void] {
-  const [mode, setMode] = useState<BetweenMoves>(() => {
-    const m = pref<BetweenMoves>("betweenMoves3", "tutor");
-    return m === "mixed" ? "tutor" : m;
-  });
-  return [mode, (m) => { setMode(m); setPref("betweenMoves3", m); }];
+  const [mode, setMode] = useState<BetweenMoves>(betweenMoves);
+  return [mode, (m) => { setMode(m); setBetweenMoves(m); }];
 }
 
-export function BetweenMovesSwitch({ mode, onChange }: { mode: BetweenMoves; onChange: (m: BetweenMoves) => void }) {
+/** Switch between the tutor, a conversation and your lesson, or pick which lesson to train. */
+export function BetweenMovesSwitch({ mode, onChange, onLesson }: { mode: BetweenMoves; onChange: (m: BetweenMoves) => void; onLesson: (l: ChosenLesson | null) => void }) {
+  const { uid } = useSession();
+  const [open, setOpen] = useState(false);
   return (
     <div className="mb-3 flex items-center justify-between gap-2">
-      <span className="text-[11px] font-semibold uppercase tracking-wider text-mist">Between moves</span>
+      <button className="flex items-center gap-1 whitespace-nowrap text-xs font-semibold text-accent-soft" onClick={() => setOpen(true)} data-pick-lesson>
+        <BookOpen className="size-3.5" /> Pick lesson <ChevronDown className="size-3.5" />
+      </button>
       <Segmented size="sm" value={mode} onChange={onChange} options={[{ v: "tutor", l: "Tutor" }, { v: "talk", l: "Talk" }, { v: "lesson", l: "Lesson" }]} />
+      <TrainingSheet
+        open={open}
+        onClose={() => setOpen(false)}
+        now={{ mode, lesson: chosenLesson(uid) }}
+        onPick={(t) => {
+          onChange(t.mode);
+          if (t.mode === "lesson") onLesson(t.lesson);
+        }}
+      />
     </div>
   );
 }
@@ -50,21 +59,27 @@ export function useGameLesson(enabled: boolean, turn: number | null) {
   const [done, setDone] = useState<Done | null>(null);
   const [finishing, setFinishing] = useState(false);
   const lastTurn = useRef(turn);
+  const request = useRef(0);
 
+  /** Opens the given lesson, else the one you picked, else the one you're on, else your next new one. */
   const load = useCallback(async (id?: string | null) => {
+    const req = ++request.current;
     setStatus("loading");
     setDone(null);
     try {
-      let target = id ?? lessonInProgress(uid);
+      let target = id ?? chosenLesson(uid)?.id ?? lessonInProgress(uid);
       if (!target) target = (await api.dashboard()).russian.next_lesson?.id ?? null;
+      if (req !== request.current) return;
       if (!target) return setStatus("none");
       const l = await api.lesson(target);
+      if (req !== request.current) return; // you've picked another one since
+      if (id) setChosenLesson(uid, l);
       const saved = loadSave<LessonSave>(uid, lessonSlot(target));
       setLesson(l);
       setRun(validPractice(saved?.practice) ? saved!.practice! : { exercises: buildExercises(l, profile?.ru_forms ?? "m"), i: 0, right: 0, wrong: [], picked: null });
       setStatus("ready");
     } catch {
-      setStatus("error");
+      if (req === request.current) setStatus("error");
     }
   }, [uid, profile?.ru_forms]);
 
@@ -101,6 +116,8 @@ export function useGameLesson(enabled: boolean, turn: number | null) {
       setFinishing(false);
     }
     savePractice(uid, lesson.id, null);
+    // a finished lesson isn't your pick any more; the next game carries on with the course
+    if (score >= 60 && chosenLesson(uid)?.id === lesson.id) setChosenLesson(uid, null);
     setDone({ score, passed: score >= 60, title: lesson.title, nextId: lesson.next_id ?? null });
   };
 
