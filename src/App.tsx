@@ -26,6 +26,7 @@ const Pronunciation = lazy(() => import("./pages/Pronunciation"));
 const Conversation = lazy(() => import("./pages/Conversation"));
 const Talk = lazy(() => import("./pages/Talk"));
 const KakDela = lazy(() => import("./pages/KakDela"));
+const Expressions = lazy(() => import("./pages/Expressions"));
 const Roleplay = lazy(() => import("./pages/Roleplay"));
 const Vocabulary = lazy(() => import("./pages/Vocabulary"));
 const Verbs = lazy(() => import("./pages/Verbs"));
@@ -120,6 +121,8 @@ export default function App() {
                 <Route path="/practice/talk" element={lazyPage(<Talk />)} />
                 <Route path="/practice/roleplay" element={lazyPage(<Roleplay />)} />
                 <Route path="/learn/how-are-you" element={lazyPage(<KakDela />)} />
+                <Route path="/learn/expressions" element={lazyPage(<Expressions />)} />
+                <Route path="/learn/expressions/play" element={lazyPage(<Expressions />)} />
                 <Route path="/practice/conversation/:id" element={lazyPage(<Conversation />)} />
                 <Route path="/vocabulary" element={lazyPage(<Vocabulary />)} />
                 <Route path="/vocabulary/verbs" element={lazyPage(<Verbs />)} />

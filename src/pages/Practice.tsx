@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { AudioLines, Headphones, Languages, MessagesSquare, Mic, Repeat2, Smile, Sparkles } from "lucide-react";
+import { AudioLines, Headphones, Languages, MessageCircleHeart, MessagesSquare, Mic, Repeat2, Smile, Sparkles } from "lucide-react";
 import { api } from "../lib/api";
 import type { Dashboard } from "../lib/types";
 import { useSession } from "../state/session";
@@ -16,6 +16,7 @@ export default function Practice() {
 
   const tiles = [
     { to: "/practice/roleplay", Icon: AudioLines, title: "Real conversations", ru: "Розмова", body: "Talk with a Ukrainian speaker who remembers what you said, asks follow-ups and corrects you — 20 role-plays, quick answers, a 10-reply challenge.", stat: "A1–B2" },
+    { to: "/learn/expressions", Icon: MessageCircleHeart, title: "Natural expressions", ru: "Природні вислови", body: "32 everyday, professional and advanced expressions — flashcards, translation with explained mistakes, speaking, five sentence structures and eight role-plays.", stat: "A2–C1" },
     { to: "/learn/how-are-you", Icon: Smile, title: "How are you?", ru: "Як справи?", body: "100 ways to answer plus 100 quick lines for walking past someone — listen and repeat, flashcards, quizzes, a simulator and a timed walking-by drill.", stat: "A1–B2" },
     { to: "/vocabulary/verbs", Icon: Languages, title: "100 essential verbs", ru: "Дієслова", body: "The A2–B1 verbs you need every day — flashcards, multiple choice, matching, fill in the blank, sentence building and perfective vs imperfective, with a final assessment.", stat: "A2–B1" },
     { to: "/practice/talk", Icon: MessagesSquare, title: "Conversations", ru: "Питання і відповіді", body: "Everyday questions from the conversation lessons — one by one, as a random conversation, or just the ones you missed.", stat: "A1–A2" },

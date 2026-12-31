@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { AudioLines, CheckCircle2, ClipboardCheck, Languages, Library, Lock, MessagesSquare, Mic, Smile } from "lucide-react";
+import { AudioLines, CheckCircle2, ClipboardCheck, Languages, Library, Lock, MessageCircleHeart, MessagesSquare, Mic, Smile } from "lucide-react";
 import { api } from "../lib/api";
 import type { Curriculum, Level } from "../lib/types";
 import { Button, Chip, PageHeader, PageLoader, Progress, Segmented } from "../components/ui";
@@ -47,6 +47,7 @@ export default function Learn() {
       <div className="mb-6 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
         {[
           { to: "/practice/roleplay", Icon: AudioLines, title: "Real conversations · Розмова", body: "Role-play with a Ukrainian speaker · 20 situations · corrections" },
+          { to: "/learn/expressions", Icon: MessageCircleHeart, title: "Natural expressions · Природні вислови", body: "32 expressions for friends, work and B2–C1 talk · explained, practised, role-played" },
           { to: "/learn/how-are-you", Icon: Smile, title: "How are you? · Як справи?", body: "200 phrases · answers + quick lines for walking by · audio, flashcards, quiz, simulators" },
           { to: "/vocabulary/verbs", Icon: Languages, title: "100 essential verbs · Дієслова", body: "A2–B1 infinitives · audio, aspect, flashcards, quizzes, sentence building" },
           { to: "/practice/talk", Icon: MessagesSquare, title: "Conversations", body: "112 everyday questions · answer, listen, repeat" },
