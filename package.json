@@ -12,7 +12,7 @@
     "content:check": "node scripts/build-content.mjs --check",
     "test:chess": "node --experimental-strip-types --no-warnings supabase/functions/game/logic.test.ts",
     "test:phrases": "node --experimental-strip-types --no-warnings src/lib/movePhrases.test.ts",
-    "test": "npm run content:check && npm run test:chess && npm run test:phrases && npm run test:blindfold && npm run test:questions && npm run test:talk && npm run test:kakdela && npm run test:roleplay && npm run test:practice && npm run test:verbs && npm run test:tutor && npm run test:expressions",
+    "test": "npm run content:check && npm run test:chess && npm run test:phrases && npm run test:blindfold && npm run test:questions && npm run test:talk && npm run test:kakdela && npm run test:roleplay && npm run test:practice && npm run test:verbs && npm run test:tutor && npm run test:expressions && npm run test:course",
     "test:blindfold": "node --experimental-strip-types --no-warnings src/lib/blindfold.test.ts",
     "test:questions": "node --experimental-strip-types --no-warnings src/lib/moveQuestions.test.ts",
     "test:talk": "node --experimental-strip-types --no-warnings src/lib/talk.test.ts",
@@ -21,6 +21,7 @@
     "test:practice": "node --experimental-strip-types --no-warnings src/lib/roleplay/practice.test.ts",
     "test:verbs": "node --experimental-strip-types --no-warnings src/lib/verbs/verbs.test.ts",
     "test:expressions": "node --experimental-strip-types --no-warnings src/lib/expressions/expressions.test.ts",
+    "test:course": "node --experimental-strip-types --no-warnings src/lib/course/course.test.ts",
     "test:tutor": "node --experimental-strip-types --no-warnings src/lib/tutor/tutor.test.ts"
   },
   "dependencies": {

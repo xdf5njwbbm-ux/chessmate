@@ -6,6 +6,7 @@ import { api } from "../../lib/api";
 import { pref, setPref } from "../../lib/format";
 import { hasDeviceVoice } from "../../lib/speech";
 import { normalizeRu } from "../../lib/ukrainian";
+import { courseGet, courseUpdate, ensureCourse } from "../../state/courseStore";
 import { useSession } from "../../state/session";
 import { useToast } from "../../state/toast";
 import { AudioButtons, SpeakPractice, useSpeaking } from "../Audio";
@@ -17,6 +18,7 @@ const key = (uid: string | null) => `expressions:${uid}`;
 
 export function useExprStore() {
   const { uid } = useSession();
+  ensureCourse(uid);
   const [save, setSave] = useState<Save>(() => {
     const old = pref<Partial<Save> | null>(key(uid), null);
     const base = emptySave();
@@ -30,6 +32,11 @@ export function useExprStore() {
   };
   const mark = (n: number, ok: boolean, kind: Kind | null) => {
     update((s) => markSave(s, n, ok, kind));
+    // anything already met in the course: a miss here brings it back there too, and producing it counts
+    if ((kind === "translate" || kind === "speak") && courseGet().items[n]) {
+      import("../../lib/course/engine").then(({ record }) =>
+        courseUpdate((c) => record(c, n, { ok, how: kind === "speak" ? "say" : "recall", now: Date.now(), sid: `expr-${new Date().toDateString()}` })));
+    }
     // counts towards today's objectives and the streak, like every other practice
     api.recordPractice(kind === "speak" ? "speaking" : "phrase", ok, `expressions:${n}`).catch(() => {});
   };
@@ -47,12 +54,12 @@ export function useForms(): "m" | "f" {
 // ---------------------------------------------------------------- small pieces
 
 /** Ukrainian text that lights up word by word while it's being spoken. */
-export function Uk({ text, className = "" }: { text: string; className?: string }) {
+export function Uk({ text, className = "", gold }: { text: string; className?: string; gold?: (word: string) => boolean }) {
   const playing = useSpeaking();
   const on = playing.text != null && normalizeRu(playing.text) === normalizeRu(text);
   return (
     <span className={`ru ${className}`} lang="uk">
-      {text.split(" ").map((w, i) => <span key={i}>{i > 0 && " "}<span className="word" data-active={on && playing.word === i}>{w}</span></span>)}
+      {text.split(" ").map((w, i) => <span key={i}>{i > 0 && " "}<span className={`word ${gold?.(w) ? "text-gold-bright" : ""}`} data-active={on && playing.word === i}>{w}</span></span>)}
     </span>
   );
 }
@@ -128,7 +135,7 @@ export function Pair({ uk, en, size = "text-xl" }: { uk: string; en?: string; si
   );
 }
 
-function Fold({ title, children, open: first = false }: { title: string; children: ReactNode; open?: boolean }) {
+export function Fold({ title, children, open: first = false }: { title: string; children: ReactNode; open?: boolean }) {
   const [open, setOpen] = useState(first);
   return (
     <div className="border-b border-white/[0.06] last:border-0">

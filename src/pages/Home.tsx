@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { ArrowRight, BookOpen, Bot, Check, Flame, Gamepad2, Headphones, Mic, Repeat2, Sparkles, Swords, Users } from "lucide-react";
 import { api } from "../lib/api";
@@ -9,6 +9,8 @@ import { useLearner, useSession } from "../state/session";
 import { useLive } from "../state/live";
 import { ResumeBotGames } from "../components/Resume";
 import { Button, LevelBadge, PageLoader, Progress, Ring, SectionTitle, Stat, TierIcon } from "../components/ui";
+
+const CourseCard = lazy(() => import("./Course").then((m) => ({ default: m.CourseCard })));
 
 function greeting() {
   const h = new Date().getHours();
@@ -78,6 +80,8 @@ export default function Home() {
       )}
 
       <ResumeBotGames className="mb-6" />
+
+      <Suspense fallback={<div className="card mb-4 h-[104px]" />}><CourseCard className="mb-4" /></Suspense>
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
         {/* continue learning */}

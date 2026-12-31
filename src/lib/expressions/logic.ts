@@ -2,7 +2,7 @@
 // explaining the differences, progress, scopes and practice runs. No React here, so the
 // tests can run it directly.
 
-import { CATEGORIES, EXPRESSIONS, expr, sayAs, type CatId, type Expression, type Reg } from "./data.ts";
+import { CATEGORIES, EXPRESSIONS, sayAs, type CatId, type Reg, type Sentence } from "./data.ts";
 import type { SceneTurn } from "./scenarios.ts";
 import { check, type Fix } from "../roleplay/correct.ts";
 import { low, script, sim, tokens } from "../roleplay/understand.ts";
@@ -39,11 +39,13 @@ export function expand(p: string): string[] {
 }
 
 /** Spellings that alternate freely count as the same word: у/в, і/й, з/із/зі, усе/все, би/б, -ся/-сь. */
-const SAME: Record<string, string> = { у: "в", й: "і", із: "з", зі: "з", усе: "все", усі: "всі", усього: "всього", б: "би", щоби: "щоб", увечері: "ввечері", кожний: "кожен" };
+const SAME: Record<string, string> = { у: "в", й: "і", із: "з", зі: "з", усе: "все", усі: "всі", усього: "всього", б: "би", щоби: "щоб", увечері: "ввечері", учора: "вчора", удома: "вдома", кожний: "кожен" };
 const canon = (w: string) => {
   const x = SAME[w] ?? w;
-  return x.length > 4 && /(те|ю|ла|ли|ло)сь$/.test(x) ? x.slice(0, -2) + "ся" : x;
+  return x.length > 4 && /(те|ю|мо|ла|ли|ло)сь$/.test(x) ? x.slice(0, -2) + "ся" : x;
 };
+/** One word, ready to compare. */
+export const canonWord = (w: string) => canon(low(w));
 /** Words for comparing: no case, punctuation or free spelling variants. */
 export const words = (s: string) => tokens(s).map(canon);
 
@@ -51,7 +53,7 @@ type Variant = { w: string[]; reg: Reg; note?: string };
 const cache = new Map<number, Variant[]>();
 
 /** Every accepted way to say an expression, the lesson's own sentences first. */
-export function variants(e: Expression): Variant[] {
+export function variants(e: Sentence): Variant[] {
   let v = cache.get(e.n);
   if (!v) {
     const seen = new Set<string>();
@@ -107,14 +109,25 @@ export function register(ws: string[]): Reg | "mixed" {
   return t && v ? "mixed" : t ? "ty" : v ? "vy" : "any";
 }
 
-const GENDER: [m: string, f: string][] = [["готовий", "готова"], ["радий", "рада"], ["вдячний", "вдячна"], ["хотів", "хотіла"], ["зрозумів", "зрозуміла"]];
+const GENDER: [m: string, f: string][] = [["готовий", "готова"], ["радий", "рада"], ["вдячний", "вдячна"], ["хотів", "хотіла"], ["зрозумів", "зрозуміла"], ["загубив", "загубила"], ["втратив", "втратила"], ["помилився", "помилилася"], ["запізнився", "запізнилася"]];
+
+/** The wrong forms from the exercises: real words, so never "just a typo". */
+let realForms: Set<string> | null = null;
+/** Sentences beyond the 32 expressions (the course adds its own), so the checker knows their words too. */
+const extra = new Map<number, Sentence>();
+export function addSentences(list: readonly Sentence[]) {
+  for (const s of list) extra.set(s.n, s);
+  lex = null;
+  realForms = null;
+}
+const sentence = (n: number): Sentence => EXPRESSIONS[n - 1] ?? extra.get(n)!;
 
 /** Every word in the lesson, for reading Latin-letter answers ("dai meni znaty"). */
 let lex: Set<string> | null = null;
 export function lexicon(): Set<string> {
   if (!lex) {
     lex = new Set();
-    for (const e of EXPRESSIONS) for (const v of variants(e)) for (const w of v.w) lex.add(w);
+    for (const e of [...EXPRESSIONS, ...extra.values()]) for (const v of variants(e)) for (const w of v.w) lex.add(w);
     for (const w of ["у", "усе", "і", "й", "привіт", "вітаю", "добрий", "день", "доброго", "дня", "так", "звичайно", "дякую", "будь", "ласка", "вибач", "вибачте", "прошу", "добре", "завтра", "сьогодні"]) lex.add(w);
   }
   return lex;
@@ -176,7 +189,7 @@ export type Result = {
 };
 
 /** "готовий/готова" and "я" → the entry that explains this exact word. */
-function explainWord(e: Expression, w: string): [string, string] | null {
+export function explainWord(e: Sentence, w: string): [string, string] | null {
   for (const [form, en, g] of e.words) if (form.split("/").some((f) => canon(low(f)) === w)) return [en, g];
   return GLOSS[w] ?? null;
 }
@@ -187,11 +200,9 @@ function endingOnly(m: string, a: string): boolean {
   while (k < m.length && k < a.length && m[k] === a[k]) k++;
   return k >= Math.max(2, Math.min(m.length, a.length) - 4) && k >= Math.ceil(Math.min(m.length, a.length) * 0.4) && (k >= m.length - 3 || k >= a.length - 3);
 }
-/** The wrong forms from the exercises: real words, so never "just a typo". */
-let realForms: Set<string> | null = null;
 /** A slip inside the word that leaves its ending alone: a typo, not grammar. */
 function typo(m: string, a: string): boolean {
-  realForms ??= new Set(EXPRESSIONS.flatMap((e) => e.blanks.flatMap((b) => b.no.map((w) => canon(low(w))))));
+  realForms ??= new Set([...EXPRESSIONS, ...extra.values()].flatMap((e) => e.blanks.flatMap((b) => b.no.map((w) => canon(low(w))))));
   // the ending of a reflexive verb sits before -ся: знадоб-ить-ся / знадобл-ять-ся
   const core = (w: string) => w.replace(/ся$/, "");
   const [x, y] = [core(m), core(a)];
@@ -202,7 +213,7 @@ function typo(m: string, a: string): boolean {
 const FAMILY = ["я мене мені мною", "ти тебе тобі тобою", "ви вас вам вами", "твій твоя твоє твої твого твоєї твою твоєму твоїй", "ваш ваша ваше ваші вашу вашого вашої вашим", "свій своя своє свої свою своїм", "є був була було були буду будеш буде будете", "час часу часом"].map((x) => new Set(x.split(" ")));
 const sameFamily = (a: string, b: string) => FAMILY.some((f) => f.has(a) && f.has(b));
 
-function noteFor(e: Expression, op: Op): Note {
+function noteFor(e: Sentence, op: Op): Note {
   const g = op.m ? explainWord(e, op.m) : null;
   const m = op.m ?? "";
   const a = op.a ?? "";
@@ -225,7 +236,7 @@ function joinSplit(ans: string[], known: Set<string>): { w: string[]; joined: st
   return { w: ans, joined: null };
 }
 
-function sideNotes(e: Expression, ans: string[], v: Variant, forms: Forms): Note[] {
+function sideNotes(e: Sentence, ans: string[], v: Variant, forms: Forms): Note[] {
   const out: Note[] = [];
   if (v.note) out.push({ kind: "tip", why: v.note });
   if (e.reg !== "any" && v.reg !== "any" && v.reg !== e.reg)
@@ -241,7 +252,7 @@ function sideNotes(e: Expression, ans: string[], v: Variant, forms: Forms): Note
  * Checks a Ukrainian answer against every accepted translation of an expression and explains
  * the differences. `need` insists on ти or ви when the situation calls for one of them.
  */
-export function checkAnswer(e: Expression, text: string, forms: Forms, need?: "ty" | "vy"): Result {
+export function checkAnswer(e: Sentence, text: string, forms: Forms, need?: "ty" | "vy"): Result {
   const target0 = sayAs(e, forms);
   const s = script(text, lexicon());
   const base = { target: target0, read: s.text, translit: s.translit };
@@ -303,7 +314,7 @@ export function checkAnswer(e: Expression, text: string, forms: Forms, need?: "t
 }
 
 /** An accepted variant as a readable sentence. The lesson's own wording is returned untouched. */
-export function pretty(w: string[], e: Expression): string {
+export function pretty(w: string[], e: Sentence): string {
   const k = w.join(" ");
   if (k === words(e.uk).join(" ")) return e.uk;
   if (e.ukF && k === words(e.ukF).join(" ")) return e.ukF;
@@ -318,13 +329,18 @@ export function pretty(w: string[], e: Expression): string {
   // commas: before a new clause…
   s = s.replace(/ (якщо|щоб|що|як|наскільки) /g, ", $1 ").replace(/ (не (?:соромся|соромтеся))$/, ", $1");
   // …after a clause that opened the sentence…
-  if (/^якщо /.test(s)) s = s.replace(/ (дай|дайте|скажи|скажіть|повідом|повідомте|запитуй|запитуйте|питай|питайте|запитай|запитайте|спитай|спитайте|звертайся|звертайтеся|звернися|зверніться|напиши|напишіть|пиши|пишіть|будь ласка)(?= |$)/, ", $1").replace(/(зрозумі(?:в|ла)) /, "$1, ");
+  if (/^якщо /.test(s)) s = s.replace(/ (дай|дайте|скажи|скажіть|повідом|повідомте|запитуй|запитуйте|питай|питайте|запитай|запитайте|спитай|спитайте|звертайся|звертайтеся|звернися|зверніться|напиши|напишіть|пиши|пишіть|подзвони|подзвоніть|зателефонуй|зателефонуйте|дзвони|дзвоніть|телефонуй|телефонуйте|будь ласка)(?= |$)/, ", $1").replace(/(зрозумі(?:в|ла)) /, "$1, ");
   s = s.replace(/^(наскільки (?:мені відомо|я знаю)) /, "$1, ").replace(/^(зрештою|врешті-решт|врешті|кінець кінцем|у кінцевому підсумку) /, "$1, ").replace(/^((?:я )?(?:сподіваюся|надіюся)) /, "$1, ");
   s = s.replace(/^(не (?:поспішай|поспішайте|квапся|кваптеся)) /, "$1, ").replace(/^(не (?:соромся|соромтеся|вагайся|вагайтеся)) (?=звертайся|звертайтеся)/, "$1, ");
   // …and around «будь ласка»
   s = s.replace(/,? будь ласка,? /g, ", будь ласка, ").replace(/^будь ласка,? /, "будь ласка, ").replace(/,? будь ласка$/, ", будь ласка");
   s = s.replace(/цікаво, (знати|дізнатися|почути)/g, "цікаво $1").replace(/,,+/g, ",").replace(/, ,/g, ",");
-  return s[0].toUpperCase() + s.slice(1) + (e.open ? "…" : ".");
+  s = s.replace(/^(алло|добрий день|вітаю|на жаль|може|можливо|вибач|вибачте|пробач|пробачте) (?!мені)/, "$1, ").replace(/^((?:вибач|пробач|вибачте|пробачте) мені) /, "$1, ")
+    .replace(/^з одного боку (.*?) (а|але) з іншого( боку)? /, "з одного боку, $1, $2 з іншого$3 — ").replace(/ (в чому|яка|коли) (?=\S+)/, (m, w: string) => (/^(я )?не розумію$|^(дай|дайте|скажи|скажіть|напиши|напишіть|повідом|повідомте)( |$)/.test(s.slice(0, s.indexOf(m))) ? `, ${w} ` : m))
+    .replace(/(пам'ятаю) /, "$1, ").replace(/ з мною/, " зі мною").replace(/львова/g, "Львова").replace(/києв(а|і)/g, "Києв$1");
+  if (/^(?:я )?(?:тебе|вас|погано)[^,]* (?:чути|чую) (?=повтори|скажи|скажіть)/.test(s)) s = s.replace(/ (чути|чую) /, " $1, ");
+  s = s.replace(/,,+/g, ",");
+  return s[0].toUpperCase() + s.slice(1) + (e.open ? "…" : e.uk.endsWith("?") ? "?" : ".");
 }
 
 // ---------------------------------------------------------------- free replies (role-play)
@@ -370,10 +386,10 @@ export function checkReply(turn: Pick<SceneTurn, "target" | "replies">, text: st
 
   // did they use one of the lesson expressions that fit, whole and correct?
   for (const n of turn.target) {
-    const hit = variants(expr(n)).filter((v) => v.w.length >= 3 && (v.reg === "any" || v.reg === need)).find((v) => containsRun(ans, v.w));
+    const hit = variants(sentence(n)).filter((v) => v.w.length >= 3 && (v.reg === "any" || v.reg === need)).find((v) => containsRun(ans, v.w));
     if (!hit) continue;
     if (general.length) return { ...base, used: n, corrected, verdict: "fix", headline: "Right expression, with something to fix", notes: general };
-    return { ...base, used: n, verdict: "natural", headline: "Natural and correct", notes: sideNotes(expr(n), ans, hit, o.forms).filter((x) => x.kind !== "register") };
+    return { ...base, used: n, verdict: "natural", headline: "Natural and correct", notes: sideNotes(sentence(n), ans, hit, o.forms).filter((x) => x.kind !== "register") };
   }
   // or the same words as a suggested reply?
   for (const r of turn.replies) for (const uk of [r.uk, r.ukF]) if (uk && words(uk).join(" ") === ans.join(" "))
@@ -383,7 +399,7 @@ export function checkReply(turn: Pick<SceneTurn, "target" | "replies">, text: st
   const parts = [s.text, ...s.text.split(/(?<=[.!?])\s+/)].filter((x) => words(x).length >= 2);
   let near: { n: number; r: Result } | null = null;
   for (const n of turn.target) for (const p of parts) {
-    const r = checkAnswer(expr(n), p, o.forms, need);
+    const r = checkAnswer(sentence(n), p, o.forms, need);
     if (r.verdict === "correct") {
       if (general.length) return { ...base, used: n, corrected, verdict: "fix", headline: "Right expression, with something to fix", notes: general };
       return { ...base, used: n, verdict: "natural", headline: "Natural and correct", notes: r.notes };
@@ -394,8 +410,8 @@ export function checkReply(turn: Pick<SceneTurn, "target" | "replies">, text: st
     const seen = new Set(near.r.notes.map((n) => n.from));
     const hasReg = near.r.notes.some((n) => n.kind === "register");
     const rest = general.filter((n) => (!n.from || !seen.has(low(n.from))) && !(hasReg && n.kind === "register"));
-    const polite = variants(expr(near.n)).find((v) => v.reg === "any" || v.reg === need);
-    return { ...base, used: near.n, corrected: hasReg && polite ? pretty(polite.w, expr(near.n)) : near.r.target, verdict: "fix", headline: "Close, with something to fix", notes: [...near.r.notes, ...rest].slice(0, 5) };
+    const polite = variants(sentence(near.n)).find((v) => v.reg === "any" || v.reg === need);
+    return { ...base, used: near.n, corrected: hasReg && polite ? pretty(polite.w, sentence(near.n)) : near.r.target, verdict: "fix", headline: "Close, with something to fix", notes: [...near.r.notes, ...rest].slice(0, 5) };
   }
   if (general.length) return { ...base, corrected, verdict: "fix", headline: "Something to fix", notes: general.slice(0, 5) };
   return {
@@ -512,7 +528,7 @@ export function makeRun(kind: Kind, scope: Scope, save: Save, ids = scopeIds(sco
 
 export type Gap = { before: string; answer: string; options: string[]; why: string };
 /** The sentence cut at its blanks (in order), with the options for each and the text after the last one. */
-export function gaps(e: Expression, forms: Forms): { gaps: Gap[]; tail: string } {
+export function gaps(e: Sentence, forms: Forms): { gaps: Gap[]; tail: string } {
   const text = sayAs(e, forms);
   const at = e.blanks
     .map((b) => {

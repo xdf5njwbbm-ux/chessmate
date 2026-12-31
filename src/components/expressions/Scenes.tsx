@@ -38,14 +38,14 @@ const Avatar = ({ s }: { s: Scene }) => <span className="grid size-10 shrink-0 p
 type Said = { uk: string; en?: string };
 type Verdict = { tone: "good" | "ok" | "bad"; title: string; notes: Note[]; corrected?: string | null; by: "choice" | "ai" | "local"; said: Said };
 
-type AiReply = { correction: { corrected: string; explanation: string; natural: string; why: string } | null; understood: boolean };
+export type AiReply = { correction: { corrected: string; explanation: string; natural: string; why: string } | null; understood: boolean };
 
 /** Claude's opinion of a reply the learner wrote themselves (only when the AI tutor is on). */
-function useAiCheck() {
+export function useAiCheck() {
   const conv = useRef<string | null>(null);
   const { profile } = useSession();
   const forms = useForms();
-  return async (s: Scene, t: SceneTurn, text: string): Promise<AiReply> => {
+  return async (s: Pick<Scene, "who" | "g" | "setting" | "vy" | "title">, t: Pick<SceneTurn, "goal" | "uk">, text: string): Promise<AiReply> => {
     conv.current ??= await api.startConversation(null, profile?.ru_level ?? "B1", "ai");
     const { reply } = await callFunction<{ reply: AiReply }>("tutor", {
       action: "roleplay", conversation_id: conv.current, message: text,
