@@ -1028,7 +1028,10 @@ export const EXPRESSIONS: Expression[] = [
   },
 ];
 
+/** The part of an expression the answer checker needs. The course's extra sentences have just this. */
+export type Sentence = Pick<Expression, "n" | "uk" | "ukF" | "en" | "reg" | "vocab" | "words" | "accept" | "blanks" | "open">;
+
 export const expr = (n: number) => EXPRESSIONS[n - 1];
 /** The version this learner says about themselves. */
-export const sayAs = (e: Expression, forms: "m" | "f") => (forms === "f" && e.ukF ? e.ukF : e.uk);
+export const sayAs = (e: Pick<Expression, "uk" | "ukF">, forms: "m" | "f") => (forms === "f" && e.ukF ? e.ukF : e.uk);
 export const REG_LABEL: Record<Reg, string> = { ty: "ти · informal", vy: "ви · formal", any: "neutral" };

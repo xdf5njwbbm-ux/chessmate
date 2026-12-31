@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from "react";
 import { ArrowLeftRight, Check, Eye, Lightbulb, Mic, RotateCcw, Square, X } from "lucide-react";
-import { expr, sayAs, type Expression } from "../../lib/expressions/data";
+import { expr, sayAs, type Expression, type Sentence } from "../../lib/expressions/data";
 import { KIND_LABEL, checkAnswer, expand, gaps, pretty, scopeLabel, shuffle, words, type Result, type Run } from "../../lib/expressions/logic";
 import { canRecognize, listen, stopSpeaking, type Listening } from "../../lib/speech";
 import { useToast } from "../../state/toast";
@@ -104,7 +104,7 @@ function Card({ e, rev, again, onRev, onAnswer }: { e: Expression; rev: boolean;
 const TITLE: Record<Result["verdict"], string> = { correct: "Правильно!", almost: "Almost. Here's what to fix:", wrong: "Not yet. Here's why:", english: "In Ukrainian, please", empty: "" };
 
 /** A couple of other correct ways to say it, each a word or two away from the lesson's version. */
-function others(e: Expression, said: string): string[] {
+function others(e: Sentence, said: string): string[] {
   const own = new Set(words(e.uk));
   const away = (w: string[]) => Math.abs(w.filter((x) => !own.has(x)).length - 1.5);
   const skip = new Set([words(e.uk).join(" "), words(said).join(" "), ...(e.ukF ? [words(e.ukF).join(" ")] : [])]);
@@ -116,7 +116,7 @@ function others(e: Expression, said: string): string[] {
   return out;
 }
 
-function Explained({ e, r, said, label = "Correct answer", onRetry }: { e: Expression; r: Result; said: string; label?: string; onRetry: () => void }) {
+export function Explained({ e, r, said, label = "Correct answer", onRetry }: { e: Sentence; r: Result; said: string; label?: string; onRetry: () => void }) {
   const forms = useForms();
   const ok = r.verdict === "correct";
   const model = sayAs(e, forms);
@@ -139,7 +139,7 @@ function Explained({ e, r, said, label = "Correct answer", onRetry }: { e: Expre
   );
 }
 
-function AnswerBox({ value, onChange, onSubmit, disabled, placeholder }: { value: string; onChange: (v: string) => void; onSubmit: () => void; disabled?: boolean; placeholder: string }) {
+export function AnswerBox({ value, onChange, onSubmit, disabled, placeholder }: { value: string; onChange: (v: string) => void; onSubmit: () => void; disabled?: boolean; placeholder: string }) {
   return (
     <textarea className="field ru min-h-20 resize-none !text-lg" rows={2} lang="uk" autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={value} disabled={disabled} placeholder={placeholder}
       onChange={(x) => onChange(x.target.value)}
@@ -232,7 +232,7 @@ function Fill({ e, first }: QProps) {
 // ---------------------------------------------------------------- F. speaking
 
 /** Tap, speak Ukrainian, get the text back. Shared by speaking practice and the role-plays. */
-export function useMic(onHeard: (text: string) => void) {
+export function useMic(onHeard: (text: string, alternatives: string[]) => void) {
   const toast = useToast();
   const rec = useRef<Listening | null>(null);
   const [on, setOn] = useState(false);
@@ -244,8 +244,8 @@ export function useMic(onHeard: (text: string) => void) {
     try {
       rec.current = listen(setInterim);
       setOn(true);
-      const { transcript } = await rec.current.result;
-      if (transcript) onHeard(transcript);
+      const { transcript, alternatives } = await rec.current.result;
+      if (transcript) onHeard(transcript, alternatives);
       else toast({ title: "Nothing came through. Try again closer to the mic, or type it." });
     } catch (e) {
       toast({ title: (e as Error).message, tone: "error" });

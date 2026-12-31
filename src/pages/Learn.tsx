@@ -3,7 +3,8 @@ import { useNavigate } from "react-router-dom";
 import { AudioLines, CheckCircle2, ClipboardCheck, Languages, Library, Lock, MessageCircleHeart, MessagesSquare, Mic, Smile } from "lucide-react";
 import { api } from "../lib/api";
 import type { Curriculum, Level } from "../lib/types";
-import { Button, Chip, PageHeader, PageLoader, Progress, Segmented } from "../components/ui";
+import { Button, Chip, PageHeader, PageLoader, Progress, SectionTitle, Segmented } from "../components/ui";
+import { CourseCard } from "./Course";
 
 const GROUPS = [
   { v: "all", l: "All" },
@@ -44,6 +45,9 @@ export default function Learn() {
     <div>
       <PageHeader title="Learn Ukrainian" subtitle="Everyday conversation and chess Ukrainian, from A1 to B2. Every sentence has audio, a word-by-word breakdown and grammar notes." />
 
+      <CourseCard className="mb-6" />
+
+      <SectionTitle>More practice</SectionTitle>
       <div className="mb-6 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
         {[
           { to: "/practice/roleplay", Icon: AudioLines, title: "Real conversations · Розмова", body: "Role-play with a Ukrainian speaker · 20 situations · corrections" },
